@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.sites-runtime/
+.env*
+*.tsbuildinfo
+qa/screenshots/
+
+!.env.example
+
+public/ETC-STUDY-source.zip
+public/api/
+public/.nojekyll

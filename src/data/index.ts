@@ -1,0 +1,14 @@
+import {englishVocabulary,englishGrammarTopics,englishGrammarQuestions,englishGrammarConceptQuestions,englishListeningTopics} from './english/index';
+import {toeicLCQuestions} from './english/toeicLC';
+import {koreanTopics,koreanQuestions} from './korean/index';
+import {historyTopics,historyQuestions} from './history/index';
+import {philosophyTopics,philosophyQuestions} from './philosophy/index';
+import {architectureTopics,architectureQuestions} from './architecture/index';
+import {musicTopics,musicQuestions} from './music/index';
+import {artTopics,artQuestions} from './art/index';
+import {filmTopics,filmQuestions} from './film/index';
+import {scienceTopics,scienceQuestions} from './science/index';
+import {businessTopics,businessQuestions} from './business/index';
+import {normalizeTopic,normalizeQuestion} from '../lib/content';
+export const topics=[...koreanTopics,...historyTopics,...philosophyTopics,...englishVocabulary,...englishGrammarTopics,...englishListeningTopics,...scienceTopics,...businessTopics,...musicTopics,...artTopics,...filmTopics,...architectureTopics].map(normalizeTopic);
+export const questions=[...koreanQuestions,...historyQuestions,...philosophyQuestions,...englishGrammarQuestions,...englishGrammarConceptQuestions,...toeicLCQuestions,...scienceQuestions,...businessQuestions,...musicQuestions,...artQuestions,...filmQuestions,...architectureQuestions].map(normalizeQuestion);

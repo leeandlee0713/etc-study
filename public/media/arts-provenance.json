@@ -1,0 +1,664 @@
+{
+  "verifiedAt": "2026-12-04",
+  "note": "원본은 각 sourceUrl의 파일별 권리 표시를 참조. 표시용 크기 조정 및 WebP 변환. 사보아는 원본 필름의 두 번째 프레임 발췌. 일부 미국 퍼블릭 도메인 파일은 지역별 권리가 다름. 인물 사진과 작품·건물 도판은 캡션으로 구분.",
+  "assets": {
+    "lascaux": {
+      "url": "/media/arts-lascaux.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lascaux_painting.jpg",
+      "title": "프랑스 라스코 동굴 · 구석기 동굴벽화",
+      "credit": "Prof saxx / Wikimedia Commons · 표시용 크기 조정",
+      "license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "pyramids": {
+      "url": "/media/arts-pyramids.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pyramidsofgiza.JPG",
+      "title": "이집트 기자의 피라미드 · 고대 이집트 제4왕조",
+      "credit": "Heksamarre / Wikimedia Commons · 표시용 크기 조정",
+      "license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "lumiere": {
+      "url": "/media/arts-lumiere.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sortieusinelumiere.jpg",
+      "title": "뤼미에르 · 공장을 나서는 노동자들 (1895), 스틸",
+      "credit": "Louis Lumière / Wikimedia Commons · 표시용 크기 조정",
+      "license": "Public domain · Commons의 파일별 권리 설명 참조"
+    },
+    "starry": {
+      "url": "/media/arts-starry.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_Starry_Night.jpg",
+      "title": "빈센트 반 고흐 · 별이 빛나는 밤 (1889)",
+      "credit": "Vincent van Gogh / Wikimedia Commons · 표시용 크기 조정",
+      "license": "Public domain"
+    },
+    "mona": {
+      "url": "/media/arts-mona.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg",
+      "title": "레오나르도 다 빈치 · 모나리자 (약 1503–1519)",
+      "credit": "Leonardo da Vinci; reproduction C2RMF / Wikimedia Commons · 표시용 크기 조정",
+      "license": "Public domain"
+    },
+    "wave": {
+      "url": "/media/arts-wave.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Great_Wave_off_Kanagawa.jpg",
+      "title": "가쓰시카 호쿠사이 · 가나가와 해변의 높은 파도 아래 (약 1830–1832)",
+      "credit": "Katsushika Hokusai / Wikimedia Commons · 표시용 크기 조정",
+      "license": "Public domain"
+    },
+    "pearl": {
+      "url": "/media/arts-pearl.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Girl_with_a_Pearl_Earring.jpg",
+      "title": "요하네스 베르메르 · 진주 귀걸이를 한 소녀 (약 1665)",
+      "credit": "Johannes Vermeer / Wikimedia Commons · 표시용 크기 조정",
+      "license": "Public domain"
+    },
+    "impression": {
+      "url": "/media/arts-impression.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression%2C_Sunrise.jpg",
+      "title": "클로드 모네 · 인상, 해돋이 (1872)",
+      "credit": "Claude Monet / Wikimedia Commons · 표시용 크기 조정",
+      "license": "Public domain"
+    },
+    "scream": {
+      "url": "/media/arts-scream.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Scream_by_Edvard_Munch%2C_1893_-_Nasjonalgalleriet.png",
+      "title": "에드바르 뭉크 · 절규 (1893)",
+      "credit": "Edvard Munch / Wikimedia Commons · 표시용 크기 조정",
+      "license": "Public domain"
+    },
+    "mondrian": {
+      "url": "/media/arts-mondrian.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mondrian_-_Composition%2C_1929%2C_53.1347.jpg",
+      "title": "피트 몬드리안 · 구성 (1929)",
+      "credit": "Piet Mondrian / Wikimedia Commons · 표시용 크기 조정",
+      "license": "Public domain"
+    },
+    "seurat": {
+      "url": "/media/arts-seurat.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_A_Sunday_on_La_Grande_Jatte_--_1884_-_Google_Art_Project.jpg",
+      "title": "조르주 쇠라 · 그랑드 자트섬의 일요일 오후 (1884–1886)",
+      "credit": "Georges Seurat / Art Institute of Chicago / Wikimedia Commons · 표시용 크기 조정",
+      "license": "Public domain"
+    },
+    "moon": {
+      "url": "/media/arts-moon.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Trip_to_the_Moon_(Le_Voyage_dans_la_Lune).jpg",
+      "title": "조르주 멜리에스 · 달세계 여행 (1902), 스틸",
+      "credit": "Georges Méliès / Breve Storia del Cinema / Wikimedia Commons · 표시용 크기 조정",
+      "license": "Public domain"
+    },
+    "caligari": {
+      "url": "/media/arts-caligari.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Cabinet_of_Dr_Caligari_Holstenwall.jpg",
+      "title": "로베르트 비네 · 칼리가리 박사의 밀실 (1920), 스틸",
+      "credit": "Robert Wiene / Wikimedia Commons · 표시용 크기 조정",
+      "license": "Public domain"
+    },
+    "nosferatu": {
+      "url": "/media/arts-nosferatu.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nosferatu.jpg",
+      "title": "F. W. 무르나우 · 노스페라투 (1922), 스틸",
+      "credit": "Prana Film / Wikimedia Commons · 표시용 크기 조정",
+      "license": "Public domain · Commons의 파일별 권리 설명 참조"
+    },
+    "kid": {
+      "url": "/media/arts-kid.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CC_The_Kid_1921.jpg",
+      "title": "찰리 채플린 · 키드 (1921), 포스터",
+      "credit": "작자 미상 / Wikimedia Commons · 표시용 크기 조정",
+      "license": "Public domain in the United States"
+    },
+    "safety": {
+      "url": "/media/arts-safety.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Safetylast-1.jpg",
+      "title": "프레드 뉴마이어·샘 테일러 · 마침내 안전! (1923), 시계탑 장면",
+      "credit": "Harold Lloyd and Wesley Stout, An American Comedy (1928) / Wikimedia Commons · 표시용 크기 조정",
+      "license": "Public domain in the United States"
+    },
+    "potemkin": {
+      "url": "/media/arts-potemkin.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Potemkinmarch.jpg",
+      "title": "세르게이 에이젠슈테인 · 전함 포템킨 (1925), 스틸",
+      "credit": "Sergei Eisenstein / Wikimedia Commons · 표시용 크기 조정",
+      "license": "Public domain · Commons의 파일별 권리 설명 참조"
+    },
+    "metropolis": {
+      "url": "/media/arts-metropolis.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Set_photograph_from_%E2%80%9CMetropolis%E2%80%9D_(1927).jpg",
+      "title": "프리츠 랑 · 메트로폴리스 (1927), 제작 현장 사진",
+      "credit": "Horst von Harbou / Wikimedia Commons · 표시용 크기 조정",
+      "license": "Public domain"
+    },
+    "general": {
+      "url": "/media/arts-general.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_General_01.jpg",
+      "title": "버스터 키튼·클라이드 브루크먼 · 제너럴 (1926), 스틸",
+      "credit": "Buster Keaton / Wikimedia Commons · 표시용 크기 조정",
+      "license": "Public domain in the United States"
+    },
+    "bauhaus": {
+      "url": "/media/arts-bauhaus.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bauhaus_Dessau.jpg",
+      "title": "발터 그로피우스 · 데사우 바우하우스 (1926)",
+      "credit": "Hjochheim / Wikimedia Commons · 표시용 크기 조정",
+      "license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "parthenon": {
+      "url": "/media/arts-parthenon.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parthenon.jpg",
+      "title": "아테네 파르테논 (기원전 5세기)",
+      "credit": "Tbc / Wikimedia Commons · 표시용 크기 조정",
+      "license": "Public domain"
+    },
+    "pantheon": {
+      "url": "/media/arts-pantheon.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pantheon%2C_Rome.jpg",
+      "title": "로마 판테온 (현재 건물 약 2세기)",
+      "credit": "Emilio Labrador / Wikimedia Commons · 표시용 크기 조정",
+      "license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/"
+    },
+    "savoye": {
+      "url": "/media/arts-savoye.webp",
+      "sourceUrl": "https://www.loc.gov/pictures/item/2020714937/",
+      "title": "르 코르뷔지에·피에르 잔레 · 빌라 사보아 (1952년경 촬영)",
+      "credit": "Balthazar Korab / Library of Congress · 필름의 두 번째 프레임 발췌 · 표시용 크기 조정",
+      "license": "미국 의회도서관: 알려진 출판 제한 없음 · https://www.loc.gov/rr/print/res/598_kora.html"
+    },
+    "sydney": {
+      "url": "/media/arts-sydney.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House.jpg",
+      "title": "요른 웃손 · 시드니 오페라 하우스 (1973)",
+      "credit": "Michael elwazer / Wikimedia Commons · 표시용 크기 조정",
+      "license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "chartres": {
+      "url": "/media/arts-chartres.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chartres_Cathedral.jpg",
+      "title": "샤르트르 대성당 (주요 부분 12–13세기)",
+      "credit": "Tony Hisgett / Wikimedia Commons · 표시용 크기 조정",
+      "license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/"
+    },
+    "palace": {
+      "url": "/media/arts-palace.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gyeongbokgung_Palace.jpg",
+      "title": "서울 경복궁 · 조선 왕궁",
+      "credit": "Janine Dupree / Wikimedia Commons · 표시용 크기 조정",
+      "license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/"
+    },
+    "taj": {
+      "url": "/media/arts-taj.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Taj_Mahal_of_India.jpg",
+      "title": "아그라 타지마할 (17세기)",
+      "credit": "Snidaria / Wikimedia Commons · 표시용 크기 조정",
+      "license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "falling": {
+      "url": "/media/arts-falling.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fallingwater%2C_the_classic_view.jpg",
+      "title": "프랭크 로이드 라이트 · 낙수장 (1930년대)",
+      "credit": "AaronBarlow / Wikimedia Commons · 표시용 크기 조정",
+      "license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "egypt": {
+      "url": "/media/arts-egypt.webp",
+      "title": "고대 이집트 · 네바문 무덤의 습지 사냥 벽화",
+      "credit": "anonymous / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tomb_of_Nebamun.jpg",
+      "license": "Public domain"
+    },
+    "greek": {
+      "url": "/media/arts-greek.webp",
+      "title": "라오콘과 두 아들 · 바티칸 소장 조각",
+      "credit": "Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laoco%C3%B6n_and_his_sons_group.jpg",
+      "license": "CC0 · http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "byzantine": {
+      "url": "/media/arts-byzantine.webp",
+      "title": "산 비탈레 성당 · 유스티니아누스와 수행원 모자이크",
+      "credit": "Steven Zucker / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Justinian_mosaic,_San_Vitale,_consecrated_547,_Ravenna,_Italy.jpg",
+      "license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0"
+    },
+    "mannerism": {
+      "url": "/media/arts-mannerism.webp",
+      "title": "파르미자니노 · 목이 긴 성모",
+      "credit": "Parmigianino / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parmigianino_-_Madonna_and_Child_with_Angels,_known_as_the_Madonna_with_the_Long_Neck.jpg",
+      "license": "Public domain"
+    },
+    "rococo": {
+      "url": "/media/arts-rococo.webp",
+      "title": "장 오노레 프라고나르 · 그네",
+      "credit": "Jean-Honoré Fragonard / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jean-Honor%C3%A9_Fragonard_-_The_Swing_-_Google_Art_Project.jpg",
+      "license": "Public domain"
+    },
+    "neoclassic": {
+      "url": "/media/arts-neoclassic.webp",
+      "title": "자크루이 다비드 · 호라티우스 형제의 맹세",
+      "credit": "Jacques-Louis David / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David,_Le_Serment_des_Horaces.jpg",
+      "license": "Public domain"
+    },
+    "goya": {
+      "url": "/media/arts-goya.webp",
+      "title": "프란시스코 고야 · 1808년 5월 3일",
+      "credit": "Francisco Goya / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_in_Google_Earth.jpg",
+      "license": "Public domain"
+    },
+    "realism": {
+      "url": "/media/arts-realism.webp",
+      "title": "귀스타브 쿠르베 · 돌 깨는 사람들",
+      "credit": "Gustave Courbet / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_018.jpg",
+      "license": "Public domain"
+    },
+    "giotto": {
+      "url": "/media/arts-giotto.webp",
+      "title": "조토 · 그리스도의 죽음을 애도함",
+      "credit": "Giotto / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-36-_-_Lamentation_(The_Mourning_of_Christ)_adj.jpg",
+      "license": "Public domain"
+    },
+    "venus": {
+      "url": "/media/arts-venus.webp",
+      "title": "산드로 보티첼리 · 비너스의 탄생",
+      "credit": "Sandro Botticelli / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
+      "license": "Public domain"
+    },
+    "adam": {
+      "url": "/media/arts-adam.webp",
+      "title": "미켈란젤로 · 아담의 창조",
+      "credit": "Michelangelo / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Creation_of_Adam_perspective_fix.jpg",
+      "license": "Public domain"
+    },
+    "raphael": {
+      "url": "/media/arts-raphael.webp",
+      "title": "라파엘로 · 아테네 학당",
+      "credit": "Raphael / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raphael_School_of_Athens.jpg",
+      "license": "Public domain"
+    },
+    "caravaggio": {
+      "url": "/media/arts-caravaggio.webp",
+      "title": "카라바조 · 성 마태오를 부르심",
+      "credit": "Caravaggio / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caravaggio,_Michelangelo_Merisi_da_-_The_Calling_of_Saint_Matthew_-_1599-1600_(hi_res).jpg",
+      "license": "Public domain"
+    },
+    "artemisia": {
+      "url": "/media/arts-artemisia.webp",
+      "title": "아르테미시아 젠틸레스키 · 회화의 알레고리로서의 자화상",
+      "credit": "Artemisia Gentileschi / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Self-portrait_as_the_Allegory_of_Painting_(La_Pittura)_-_Artemisia_Gentileschi.jpg",
+      "license": "Public domain"
+    },
+    "rembrandt": {
+      "url": "/media/arts-rembrandt.webp",
+      "title": "렘브란트 · 야경",
+      "credit": "Rembrandt / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Night_Watch_-_cropped.jpg",
+      "license": "Public domain"
+    },
+    "kimhongdo": {
+      "url": "/media/arts-kimhongdo.webp",
+      "title": "김홍도 · 씨름",
+      "credit": "Kim Hong-do / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danwon_Ssireum.jpg",
+      "license": "Public domain"
+    },
+    "hagiasophia": {
+      "url": "/media/arts-hagiasophia.webp",
+      "title": "이스탄불 하기아 소피아 · 돔 내부",
+      "credit": "Matthew Badger  bad_germ / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Interior_Dome.jpg",
+      "license": "CC BY-SA 3.0 · http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "romanesque": {
+      "url": "/media/arts-romanesque.webp",
+      "title": "슈파이어 대성당 · 외벽의 둥근 아치",
+      "credit": "Moleskine / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Exterior_of_Speyer_Cathedral_Galerie.jpg",
+      "license": "CC BY 4.0 · https://creativecommons.org/licenses/by/4.0"
+    },
+    "aalto": {
+      "url": "/media/arts-aalto.webp",
+      "title": "알바르 알토 · 빌라 마이레아",
+      "credit": "Ninara  from Helsinki, Finland / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:4Y1A7841_Alvar_Aalto,_Finland_(26710745140).jpg",
+      "license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0"
+    },
+    "varda": {
+      "url": "/media/arts-varda.webp",
+      "title": "아녜스 바르다 · 영화인 기록 사진",
+      "credit": "Martin Kraft / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agn%C3%A8s_Varda_(Berlinale_2019)_(cropped).jpg",
+      "license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "hongkong": {
+      "url": "/media/arts-hongkong.webp",
+      "title": "홍콩 뉴웨이브 관련 감독 · 허안화",
+      "credit": "Elena Ternovaja / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ann_Hui_at_Berlinale_2024.jpg",
+      "license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "hadid": {
+      "url": "/media/arts-hadid.webp",
+      "title": "자하 하디드 · 비트라 소방서",
+      "credit": "Calips / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baden-W%C3%BCrttemberg_Weil_am_Rhein_Vitra_Fire_station_01.jpg",
+      "license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "brutalism": {
+      "url": "/media/arts-brutalism.webp",
+      "title": "런던 바비칸 · 주거 타워",
+      "credit": "Riodamascus / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barbican_towers.jpg",
+      "license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "gaudi": {
+      "url": "/media/arts-gaudi.webp",
+      "title": "안토니 가우디 · 카사 바트요",
+      "credit": "ChristianSchd / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casa_Batllo_Overview_Barcelona_Spain_cut.jpg",
+      "license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "florence": {
+      "url": "/media/arts-florence.webp",
+      "title": "피렌체 대성당 · 브루넬레스키의 돔",
+      "credit": "Gary Campbell-Hall / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg",
+      "license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0"
+    },
+    "scottbrown": {
+      "url": "/media/arts-scottbrown.webp",
+      "title": "데니스 스콧 브라운 · 건축가 기록 사진",
+      "credit": "Columbia GSAPP / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denise_Scott_Brown.jpg",
+      "license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0"
+    },
+    "noir": {
+      "url": "/media/arts-noir.webp",
+      "title": "에드거 G. 울머 · 우회 (1945), 포스터",
+      "credit": "Producers Releasing Corporation / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Detour_(poster).jpg",
+      "license": "Public domain"
+    },
+    "mies": {
+      "url": "/media/arts-mies.webp",
+      "title": "미스 반 데어 로에 · 판스워스 하우스",
+      "credit": "Victor Grigas / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Farnsworth_House_by_Mies_Van_Der_Rohe_-_exterior-8.jpg",
+      "license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "ledoux": {
+      "url": "/media/arts-ledoux.webp",
+      "title": "클로드 니콜라 르두 · 아르케스낭 왕립 제염소의 관리자 주택",
+      "credit": "Rolf Süssbrich / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:France_arc_et_senas_saline_royal_main_building_1.jpg",
+      "license": "CC BY-SA 3.0 · http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "hollywood": {
+      "url": "/media/arts-hollywood.webp",
+      "title": "하워드 혹스 · 그의 연인 프라이데이 (1940), 포스터",
+      "credit": "\"Copyrighted by  Columbia Pictures Corp , New York, N. Y. 1939\" / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:His_Girl_Friday_(1940_poster)_crop.jpg",
+      "license": "Public domain"
+    },
+    "ando": {
+      "url": "/media/arts-ando.webp",
+      "title": "안도 다다오 · 빛의 교회 내부",
+      "credit": "taken by  Bergmann / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ibaraki_Kasugaoka_Church_light_cross.jpg",
+      "license": "CC BY-SA 3.0 · http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "bergman": {
+      "url": "/media/arts-bergman.webp",
+      "title": "잉마르 베리만 · 영화인 기록 사진",
+      "credit": "Joost Evers / Anefo / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ingmar_Bergman_(1966).jpg",
+      "license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "godard": {
+      "url": "/media/arts-godard.webp",
+      "title": "장뤼크 고다르 · 1968년 버클리에서",
+      "credit": "Gary Stevens / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jean-Luc_Godard_at_Berkeley,_1968.jpg",
+      "license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0"
+    },
+    "renoir": {
+      "url": "/media/arts-renoir.webp",
+      "title": "장 르누아르 · 1959년 기록 사진",
+      "credit": "Unknown Unknown / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jean_Renoir_(1959).tif",
+      "license": "Public domain"
+    },
+    "cubism": {
+      "url": "/media/arts-cubism.webp",
+      "title": "후안 그리스 · 파블로 피카소의 초상 (1912)",
+      "credit": "Juan Gris / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg",
+      "license": "Public domain"
+    },
+    "freecinema": {
+      "url": "/media/arts-freecinema.webp",
+      "title": "프리 시네마 관련 감독 · 카렐 라이츠",
+      "credit": "Anefo / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karel_Reisz_1966_(cropped).jpg",
+      "license": "CC0 · http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "collage": {
+      "url": "/media/arts-collage.webp",
+      "title": "쿠르트 슈비터스 · 콜라주",
+      "credit": "Kurt Schwitters / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kurt_Schwitters._Collage.jpg",
+      "license": "Public domain"
+    },
+    "palladio": {
+      "url": "/media/arts-palladio.webp",
+      "title": "안드레아 팔라디오 · 빌라 라 로톤다",
+      "credit": "Marco Bagarella / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larotonda2009.JPG",
+      "license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "alberti": {
+      "url": "/media/arts-alberti.webp",
+      "title": "레온 바티스타 알베르티 · 자화상 부조 (약 1435)",
+      "credit": "Leon Battista Alberti / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leon_Battista_Alberti,_Self-Portrait,_c._1435,_NGA_43845.jpg",
+      "license": "CC0 · http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "imkwontaek": {
+      "url": "/media/arts-imkwontaek.webp",
+      "title": "임권택 · 영화인 기록 사진",
+      "credit": "Marie Claire Korea / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marie_Claire_Korea_%EC%9E%84%EA%B6%8C%ED%83%9D%EA%B3%BC_10%EC%9D%B8%EC%9D%98_%EA%B0%90%EB%8F%85%EB%93%A4_%EC%9E%84%EA%B6%8C%ED%83%9D.png",
+      "license": "CC BY 3.0 · https://creativecommons.org/licenses/by/3.0"
+    },
+    "german": {
+      "url": "/media/arts-german.webp",
+      "title": "뉴 저먼 시네마 관련 감독 · 라이너 베르너 파스빈더",
+      "credit": "Gorup de Besanez / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PER51895_061.jpg",
+      "license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "paik": {
+      "url": "/media/arts-paik.webp",
+      "title": "백남준 · 다름슈타트 기록 사진 일부",
+      "credit": "김언호 / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paik_Nam_June_(cropped).jpg",
+      "license": "Public domain"
+    },
+    "cezanne": {
+      "url": "/media/arts-cezanne.webp",
+      "title": "폴 세잔 · 사과 바구니",
+      "credit": "Paul Cézanne / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_The_Basket_of_Apples_-_1926.252_-_Art_Institute_of_Chicago.jpg",
+      "license": "Public domain"
+    },
+    "artscrafts": {
+      "url": "/media/arts-artscrafts.webp",
+      "title": "필립 웹·윌리엄 모리스 · 레드 하우스",
+      "credit": "Ethan Doyle White / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Philip_Webb%27s_Red_House_in_Upton.jpg",
+      "license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "kahn": {
+      "url": "/media/arts-kahn.webp",
+      "title": "루이스 칸 · 솔크 연구소의 중앙 마당",
+      "credit": "Codera23 / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salk_Institute_2.jpg",
+      "license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "surreal": {
+      "url": "/media/arts-surreal.webp",
+      "title": "필리프 할스만 · 달리 아토미쿠스 (1948), 사진 원본",
+      "credit": "Philippe Halsman / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salvador_Dali_A_(Dali_Atomicus)_09633u_(original).jpg",
+      "license": "Public domain"
+    },
+    "sustainable": {
+      "url": "/media/arts-sustainable.webp",
+      "title": "시애틀 불릿 센터 · 지속가능한 건축 사례",
+      "credit": "Joe Mabel / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seattle_-_Bullitt_Center_01.jpg",
+      "license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "wren": {
+      "url": "/media/arts-wren.webp",
+      "title": "크리스토퍼 렌 · 런던 세인트폴 대성당",
+      "credit": "Mark Fosh / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_Pauls_aerial_(cropped).jpg",
+      "license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0"
+    },
+    "venturi": {
+      "url": "/media/arts-venturi.webp",
+      "title": "로버트 벤투리 · 바나 벤투리 하우스",
+      "credit": "Carol M. Highsmith / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:VVenturi_House_Highsmith.jpeg",
+      "license": "Public domain"
+    },
+    "sullivan": {
+      "url": "/media/arts-sullivan.webp",
+      "title": "애들러와 설리번 · 웨인라이트 빌딩",
+      "credit": "w_lemay / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wainwright_Building,_7th_Street_and_Chestnut_Street,_St._Louis,_MO_-_53051647915.jpg",
+      "license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    "cinemanovo": {
+      "url": "/media/arts-cinemanovo.webp",
+      "title": "시네마 노보 관련 감독 · 글라우베르 로샤",
+      "credit": "Unknown Unknown / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glauber_Rocha,_1967.png",
+      "license": "Public domain"
+    },
+    "digital": {
+      "url": "/media/arts-digital.webp",
+      "title": "블렌더 오렌지 프로젝트 · 엘리펀츠 드림 (2006), 스틸",
+      "credit": "Ton Roosendaal   et al. / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elephants_Dream_-_Emo_and_Proog.png",
+      "license": "CC BY 2.5 · https://creativecommons.org/licenses/by/2.5"
+    },
+    "alice": {
+      "url": "/media/arts-alice.webp",
+      "title": "앨리스 기 블라셰 · 영화인 기록 사진",
+      "credit": "Apeda Studio New York / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alice_Guy.jpg",
+      "license": "Public domain"
+    },
+    "hitchcock": {
+      "url": "/media/arts-hitchcock.webp",
+      "title": "알프레드 히치콕 · 영화인 기록 사진",
+      "credit": "Fred Palumbo / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alfred_Hitchcock_NYWTS.jpg",
+      "license": "Public domain"
+    },
+    "welles": {
+      "url": "/media/arts-welles.webp",
+      "title": "오슨 웰스 · 1937년 기록 사진",
+      "credit": "Carl Van Vechten / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orson_Welles_1937.jpg",
+      "license": "Public domain"
+    },
+    "rossellini": {
+      "url": "/media/arts-rossellini.webp",
+      "title": "로베르토 로셀리니 · 영화인 기록 사진",
+      "credit": "newspaper press photo, Rome, Italy / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roberto_Rossellini.jpg",
+      "license": "Public domain"
+    },
+    "desica": {
+      "url": "/media/arts-desica.webp",
+      "title": "비토리오 데 시카 · 영화인 기록 사진",
+      "credit": "Harry Pot  for  Anefo / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vittorio_De_Sica_-_portrait.jpg",
+      "license": "CC0 · http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "ozu": {
+      "url": "/media/arts-ozu.webp",
+      "title": "오즈 야스지로 · 영화인 기록 사진",
+      "credit": "Shigeru Tamura / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yasujiro_Ozu_by_Shigeru_Tanura.jpg",
+      "license": "Public domain"
+    },
+    "kurosawa": {
+      "url": "/media/arts-kurosawa.webp",
+      "title": "구로사와 아키라 · 영화인 기록 사진",
+      "credit": "キネマ旬報社 / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kinema-Junpo-1960-February-late-4.jpg",
+      "license": "Public domain"
+    },
+    "bong": {
+      "url": "/media/arts-bong.webp",
+      "title": "봉준호 · 옥자 관련 행사 사진",
+      "credit": "Kevin Paul / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bong_Joon_Ho_-_Okja.jpg",
+      "license": "CC BY 4.0 · https://creativecommons.org/licenses/by/4.0"
+    },
+    "iran": {
+      "url": "/media/arts-iran.webp",
+      "title": "이란의 새로운 영화 관련 감독 · 아바스 키아로스타미",
+      "credit": "Photo by: Hamed Malekpour on Tasnim News Agency / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abbas_Kiarostami%27s_Portrait.jpg",
+      "license": "CC BY 4.0 · https://creativecommons.org/licenses/by/4.0"
+    },
+    "koreanwave": {
+      "url": "/media/arts-koreanwave.webp",
+      "title": "한국 뉴웨이브 이후로 이어지는 세대 · 이창동",
+      "credit": "Harald Krichel / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lee_Chang-dong-2538_(cropped).jpg",
+      "license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "newhollywood": {
+      "url": "/media/arts-newhollywood.webp",
+      "title": "뉴 할리우드 관련 감독 · 마틴 스코세이지",
+      "credit": "Harald Krichel / Wikimedia Commons · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Martin_Scorsese-68749.jpg",
+      "license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "gance": {
+      "url": "/media/arts-gance.webp",
+      "title": "아벨 강스 · 바퀴 (1923), 프랑스 포스터",
+      "credit": "Unknown (possibly  Gaston Hoffmann   [ fr ] ), released by Pathé Consortium Cinéma. / Wikimedia · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:La_roue.jpg",
+      "license": "Public domain  in the United States"
+    },
+    "bunuel": {
+      "url": "/media/arts-bunuel.webp",
+      "title": "만 레이가 촬영한 루이스 부뉴엘 (1929)",
+      "credit": "Man Ray   (Life time: 1890 – 1976) / Wikimedia · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:LuisBu%C3%B1uel1929.jpg",
+      "license": "Public domain  in the United States"
+    },
+    "kimsoogeun": {
+      "url": "/media/arts-kimsoogeun.webp",
+      "title": "김수근 · 서울 잠실 올림픽 주경기장",
+      "credit": "Seoul Institute / Wikimedia · 표시용 크기 조정 및 WebP 변환",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Seoul_Olympic_Stadium.jpg",
+      "license": "Creative Commons Attribution 4.0 · http://creativecommons.org/licenses/by/4.0/"
+    }
+  }
+}

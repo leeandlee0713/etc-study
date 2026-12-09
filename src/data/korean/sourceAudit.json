@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-04",
+  "contentPolicy": "어휘 뜻풀이·예문·이론 설명·퀴즈는 자체 작성했습니다. 기출 문항 본문은 수록하지 않았습니다.",
+  "verifiedOfficialPastExamQuestions": 0,
+  "verifiedOfficialPastExamReferences": 0,
+  "originalQuestions": 170,
+  "officialSourcesChecked": [
+    {
+      "source": "인사혁신처",
+      "title": "공무원시험 기출문제(AI 학습용)",
+      "publishedAt": "2026-09-28",
+      "url": "https://www.mpm.go.kr/mpm/info/infoJobs/jobsBoard/?boardId=bbs_0000000000000118&cntId=94&mode=view",
+      "status": "공식 게시물과 원본 ZIP 첨부 주소 확인",
+      "originalArchiveUrl": "https://www.mpm.go.kr/cms/getFile.do?count=Y&file=70f5dedb34d9bd027.zip&filePath=mpm%2Fcommon%2Ffile%2F&mgmtId=MGMT_0000005201&orgname=%EA%B8%B0%EC%B6%9C%EB%AC%B8%EC%A0%9C_%EC%A0%95%EB%8B%B5_%ED%8C%8C%EC%9D%BC%EC%9B%90%EB%B3%B8.zip&siteId=SITE_00009",
+      "limitation": "검색 도구에서 ZIP 열기 실패, 직접 HTTP 요청도 503을 반환하여 개별 PDF와 문항 번호를 확인하지 못함"
+    },
+    {
+      "source": "국가공무원 채용시스템",
+      "title": "선택형 문제/정답",
+      "url": "https://gongmuwon.gosi.kr/oprut/EvmArChcPrblmCransSbjctInqSbjctLst.do",
+      "status": "공식 목록 페이지 확인",
+      "limitation": "렌더링된 조회 결과에 개별 PDF 주소와 본문이 없어 문항별 연결을 검증하지 못함"
+    },
+    {
+      "source": "국가공무원 채용시스템",
+      "title": "2025년 5급 공채 상황판단영역 가책형 정답 페이지",
+      "url": "https://gongmuwon.gosi.kr/oprut/GosiJungdap.do?bktpNm=%EA%B0%80&cransSeCd=4&enfcYr=2025&planCd=03069&sbjctCd=006&testCd=03",
+      "status": "시험명·연도·영역·책형을 공식 페이지에서 확인",
+      "limitation": "정답 입력 필드만 노출되고 문항 본문 PDF가 없어 문항의 이론 연관을 확인하지 못함"
+    },
+    {
+      "source": "법학적성시험",
+      "url": "https://www.leet.or.kr/",
+      "status": "공식 사이트 접근 및 공식 도메인 PDF 검색 시도",
+      "limitation": "공식 원본 PDF를 열지 못함. 제삼자 기출 재게시물은 공식 검증 완료로 계산하지 않음"
+    }
+  ],
+  "curriculumReferences": [
+    {"title":"국립국어원 표준국어대사전","url":"https://stdict.korean.go.kr/main/main.do","use":"뜻과 용례를 확인할 수 있는 사전 안내. 모든 개별 표제어를 이번에 전수 대조 완료했다는 표시는 아님"},
+    {"title":"OpenStax · Introduction to Philosophy · Chapter 5","url":"https://openstax.org/books/introduction-philosophy/pages/5-introduction","use":"논증·연역·귀납 등 공개 교육과정의 분류 참고"},
+    {"title":"Stanford Encyclopedia of Philosophy · Classical Logic","url":"https://plato.stanford.edu/entries/logic-classical/","use":"고전 논리의 조건문·양화·타당성 분류 참고"}
+  ],
+  "remainingWork": "공식 PDF의 실제 문항 번호와 내용까지 확인할 수 있을 때에만 pastExams를 추가해야 합니다. 현재 pastExams를 임의로 생성하거나 자체 제작 문항을 기출로 표시하지 않았습니다."
+}

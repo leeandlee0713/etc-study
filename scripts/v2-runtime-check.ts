@@ -1,0 +1,37 @@
+import assert from 'node:assert/strict';
+import {josa,initialHint} from '../src/lib/korean';
+import {recordResult,dueReviews,recentQuestionIds,isMastered} from '../src/lib/learning';
+import {emptyData,validateData} from '../src/lib/store';
+import {makeRecommendations} from '../src/lib/recommendations';
+import {parseFeed,acceptMetadata,freshArticles} from '../server/freshArticles';
+import {canonicalArticleUrl,allowedArticleUrl} from '../server/articlePolicy';
+import type {Article,Result,Topic,Question} from '../src/types';
+import {refreshStatusText} from '../src/lib/freshArticles';
+import {assessedTopicIds} from '../src/lib/learning';
+assert.equal(josa('함의','을/를'),'함의를');assert.equal(josa('명제','과/와'),'명제와');assert.equal(josa('바탕 조건','이라고/라고'),'바탕 조건이라고');assert.equal(josa('길','으로/로'),'길로');assert.equal(initialHint('함의'),'ㅎㅇ');
+const date='2026-12-04T00:00:00.000Z';
+const result=(id:string,ok:boolean,time=date):Result=>({id,subject:'korean',section:'어휘',date:time,total:1,score:ok?1:0,wrongIds:ok?[]:['word:typed:0'],answers:[{id:'word:typed:0',topicId:'word',group:'기본',prompt:'뜻',correct:'개념',given:ok?'개념':'다름',explanation:'근거',ok}]});
+let d=recordResult(emptyData,result('1',false));assert.equal(d.reviews?.[0].dueAt,'2026-12-05T00:00:00.000Z');assert.equal(dueReviews(d,'korean','어휘',Date.parse(date)).length,0);assert.equal(dueReviews(d,'korean','어휘',Date.parse(date)+86400000).length,1);
+d=recordResult(d,result('2',true,'2026-12-05T00:00:00.000Z'));assert.equal(d.reviews?.[0].dueAt,'2026-12-07T00:00:00.000Z');assert.equal(isMastered(d,'word'),false);
+d=recordResult(d,result('3',true,'2026-12-07T00:00:00.000Z'));assert.equal(isMastered(d,'word'),true);assert.equal(d.reviews?.[0].dueAt,'2026-12-11T00:00:00.000Z');d=recordResult(d,result('4',true,'2026-12-11T00:00:00.000Z'));assert.equal(d.reviews?.[0].step,3);assert.equal(dueReviews(d).length,0);assert.equal(recordResult(d,result('4',true)).results.length,4);assert.equal(recentQuestionIds(d,'korean','어휘').length,6);assert(validateData(d));assert(validateData({...emptyData,reviews:undefined,mastery:undefined,userExams:undefined,freshArticles:undefined}));assert(!validateData({...d,mastery:{word:-1}}));
+const pool:Article[]=Array.from({length:12},(_,i)=>({id:String(i),title:'글'+i,url:'https://example.org/'+i,group:'ko-A-cha',source:'예',author:'',publishedAt:'2026-01-01',lang:'ko',paywall:false}));let rec=makeRecommendations(emptyData,pool,'2026-12-04');const ids=[rec.recommendations[0].slots.koA];for(let i=0;i<9;i++){rec=makeRecommendations(rec,pool,'2026-12-04',true);ids.push(rec.recommendations[0].slots.koA);}assert.equal(new Set(ids).size,10);assert.equal(rec.recommendations[0].rerolls,9);
+assert.equal(canonicalArticleUrl('https://www.example.com/a?utm_source=x&b=2#abc'),'https://www.example.com/a?b=2');assert(!allowedArticleUrl('en-ath','https://nytimes.com/politics/1'));assert(!allowedArticleUrl('en-skc','https://skillcorner.com.evil.org/post'));assert(!allowedArticleUrl('ko-A-lee','https://blog.naver.com/random/1'));assert(!allowedArticleUrl('ko-A-lee','https://blog.naver.com/not-lifeisntcool/1'));assert(allowedArticleUrl('ko-A-lee','https://blog.naver.com/lifeisntcool/1'));
+const xml='<rss><channel><item><title><![CDATA[AI &amp; B]]></title><link>https://www.zdnet.co.kr/view/?no=1</link><pubDate>Thu, 03 Dec 2026 10:00:00 GMT</pubDate><description>PRIVATE BODY NOT RETURNED</description></item></channel></rss>';const parsed=parseFeed(xml);assert.equal(parsed[0].title,'AI & B');assert(!JSON.stringify(parsed).includes('PRIVATE BODY'));assert(acceptMetadata('ko-B-sci',parsed[0],date));assert(!acceptMetadata('ko-A-cha',{title:'다른 필자',url:'https://www.lawtimes.co.kr/news/1',publishedAt:date},date));
+const atom='<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>A post</title><link rel="alternate" href="https://skillcorner.com/news-analysis/a"/><published>2026-12-01T00:00:00Z</published></entry></feed>';assert.equal(parseFeed(atom)[0].url,'https://skillcorner.com/news-analysis/a');
+let calls=0;const originalFetch=globalThis.fetch;globalThis.fetch=async()=>{calls++;return new Response(xml,{status:200});};const response=await freshArticles(new Request('https://test.example/api/fresh-articles'),{});const body=await response.json();assert(body.articles.length>0);const before=calls;const second=await freshArticles(new Request('https://test.example/api/fresh-articles'),{});assert.equal((await second.json()).cached,true);assert.equal(calls,before);globalThis.fetch=originalFetch;
+const sampleTopic=(id:string,tags:string[]=[]):Topic=>({id,subject:'history',section:'기본연표',group:'세계',title:id,summary:id,explanation:[id],level:1,sources:[],tags});
+const eventTopics=[sampleTopic('history-a',['history-event-one']),sampleTopic('history-b',['history-event-one']),sampleTopic('history-c',['history-event-two'])];
+const eventQuestion={id:'history-q',topicId:'history-a',subject:'history',section:'기본연표'} as Question;
+assert.deepEqual(assessedTopicIds(eventQuestion,eventTopics),['history-a','history-b']);
+const shared=result('shared1',true);shared.answers[0].topicId='history-a';shared.answers[0].assessedTopicIds=['history-a','history-b','history-b'];
+let sharedData=recordResult(emptyData,shared);assert.equal(sharedData.mastery?.['history-b'],1);assert.equal(sharedData.mastery?.['history-c'],undefined);assert.equal(sharedData.mastery?.['history-a'],1);
+sharedData=recordResult(sharedData,{...shared,id:'shared2'});assert(isMastered(sharedData,'history-a'));assert(isMastered(sharedData,'history-b'));assert(validateData(sharedData));assert(!validateData({...sharedData,results:[{...shared,answers:[{...shared.answers[0],assessedTopicIds:123}]}]}));
+Object.defineProperty(globalThis,'caches',{configurable:true,value:{default:{match:async()=>{throw Error('Cache unavailable')},put:async()=>{throw Error('Cache unavailable')}}}});
+const cachedFailure=await freshArticles(new Request('https://test.example/api/fresh-articles'),{});assert.equal(cachedFailure.status,200);assert((await cachedFailure.json()).articles.length>0);delete (globalThis as any).caches;
+assert.equal(canonicalArticleUrl('https://blog.naver.com/lifeisntcool/123?fromRss=true&trackingCode=rss'),'https://blog.naver.com/lifeisntcool/123');
+console.log('PASS: compatibility, mastery, 1/3/7-day review, unlimited rerolls, Korean particles, domain validation, RSS/Atom metadata, six-hour cache.');
+
+assert.equal(refreshStatusText({attemptedAt:date,failedGroups:['ko-A-cha','ko-B-lit']},'ko'),'일부 링크 풀 갱신 · 2개 출처는 저장된 목록에서 추천');
+assert.equal(refreshStatusText({attemptedAt:date,failedGroups:[],error:'fail'},'ko'),'실시간 갱신 실패 · 저장된 목록에서 추천');
+
+assert(!validateData({...emptyData,results:[{...result('bad-learning',true),answers:[{...result('bad-learning',true).answers[0],learningItemId:123}]}]}));

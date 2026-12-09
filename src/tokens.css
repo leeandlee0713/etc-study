@@ -1,0 +1,15 @@
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css');
+@import 'tailwindcss';
+@theme {--font-sans:'Pretendard',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--spacing:0.25rem;--color-ink:#202823;--color-muted:#5f6862;}
+:root {
+ --theme-bg:#f2f4f1;--theme-surface:#fff;--theme-accent:#315c46;--theme-accent-soft:#e4ece5;--theme-border:#cfd9d0;--theme-text:#202823;
+ --text-muted:#5f6862;--text-subtle:#6b736d;--color-white:#fff;--color-danger:#973e35;--color-danger-soft:#fff1ed;--color-success:#285b3d;--color-success-soft:#e7f2e9;--color-overlay:rgb(18 28 22 / 40%);--color-line:rgb(32 40 35 / 12%);--color-hover:rgb(32 40 35 / 4%);--color-shadow:rgb(24 39 29 / 9%);
+ --space-0:0;--space-1:0.25rem;--space-2:0.5rem;--space-3:0.75rem;--space-4:1rem;--space-5:1.5rem;--space-6:2rem;--space-7:3rem;--space-8:4rem;
+ --text-xs:0.75rem;--text-sm:0.875rem;--text-base:1rem;--text-md:1.25rem;--text-lg:1.5625rem;--text-xl:1.9375rem;--text-hero:2.4375rem;--leading:1.7;--leading-title:1.35;--tracking-wide:0.12em;--tracking-tight:-0.035em;
+ --font-normal:400;--font-medium:500;--font-semibold:600;--font-bold:700;--font-display:750;
+ --radius-sm:0.5rem;--radius:0.75rem;--radius-lg:1rem;--radius-pill:99rem;--border:1px;--focus-width:3px;--focus-offset:3px;
+ --shadow:0 0.25rem 1.5rem var(--color-shadow);--shadow-modal:0 1.5rem 4rem var(--color-shadow);
+ --duration-spin:800ms;--duration-pulse:1000ms;--select-chevron:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%235f6862' stroke-width='1.75' viewBox='0 0 24 24'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");--duration:200ms;--duration-theme:550ms;--ease:cubic-bezier(0.22,1,0.36,1);--motion-offset:0.5rem;
+ --touch:2.75rem;--icon:1.25rem;--icon-small:1rem;--icon-large:2rem;--line-width:1.75;--max-width:80rem;--sidebar-width:13rem;--rail-width:15rem;--reading-width:44rem;--modal-width:36rem;--modal-wide:56rem;--header-height:5rem;--hero-width:32rem;--image-aspect:4/3;--letter-width:2rem;--control-width:10rem;--progress-height:0.375rem;--z-header:20;--z-overlay:80;--z-modal:90;--z-toast:100;
+}
+:root{--vocab-label-width:8rem;--highlight-underline:-0.125em;--official-bg:#e0edf8;--official-text:#1d4f79;--practice-bg:#f4eada;--practice-text:#75521c}

@@ -1,0 +1,20 @@
+[
+  {
+    "key": "wangmeng",
+    "file": "arts-v2-wangmeng.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/44702",
+    "download": "https://images.metmuseum.org/CRDImages/as/web-large/DP160429.jpg",
+    "license": "Public Domain; The Met Open Access CC0",
+    "verifiedAt": "2026-12-04",
+    "processing": "Resized to fit1200pixels,WebP80"
+  },
+  {
+    "key": "jeongseon",
+    "file": "arts-v2-jeongseon.webp",
+    "source": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?relicId=36549667&schM=view&searchId=search",
+    "download": "https://www.museum.go.kr/relic_image/PS01001001/lkh000/2023/0106142242505/lkh000001-000-80001.jpg",
+    "license": "KOGL Type1 Attribution",
+    "verifiedAt": "2026-12-04",
+    "processing": "Resized to fit1200pixels,WebP80"
+  }
+]

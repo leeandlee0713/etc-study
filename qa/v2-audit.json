@@ -1,0 +1,3719 @@
+{
+  "generatedAt": "2026-12-03T19:46:38.132Z",
+  "totals": {
+    "topics": 7427,
+    "authoredQuestions": 11390,
+    "assessableTopics": 7427,
+    "unassessableTopics": [],
+    "validBankAnchors": 29230,
+    "testedForms": 1408
+  },
+  "curriculum": [
+    {
+      "subject": "국어",
+      "section": "어휘",
+      "group": "기본",
+      "actual": 343,
+      "target": 300,
+      "status": "충족"
+    },
+    {
+      "subject": "국어",
+      "section": "어휘",
+      "group": "문학 표현",
+      "actual": 200,
+      "target": 200,
+      "status": "충족"
+    },
+    {
+      "subject": "국어",
+      "section": "어휘",
+      "group": "고급 유의어 묶음",
+      "actual": 160,
+      "target": 150,
+      "status": "충족"
+    },
+    {
+      "subject": "국어",
+      "section": "어휘",
+      "group": "관용 표현·숙어",
+      "actual": 200,
+      "target": 200,
+      "status": "충족"
+    },
+    {
+      "subject": "국어",
+      "section": "논리학",
+      "group": "",
+      "actual": 81,
+      "target": 80,
+      "status": "충족"
+    },
+    {
+      "subject": "영어",
+      "section": "영단어",
+      "group": "기본단어",
+      "actual": 500,
+      "target": 500,
+      "status": "충족"
+    },
+    {
+      "subject": "영어",
+      "section": "영단어",
+      "group": "토익단어",
+      "actual": 500,
+      "target": 500,
+      "status": "충족"
+    },
+    {
+      "subject": "영어",
+      "section": "영단어",
+      "group": "전문단어",
+      "actual": 500,
+      "target": 500,
+      "status": "충족"
+    },
+    {
+      "subject": "영어",
+      "section": "영단어",
+      "group": "숙어",
+      "actual": 300,
+      "target": 300,
+      "status": "충족"
+    },
+    {
+      "subject": "영어",
+      "section": "영어문법",
+      "group": "",
+      "actual": 60,
+      "target": 60,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "한국",
+      "actual": 158,
+      "target": 120,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "독일",
+      "actual": 68,
+      "target": 60,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "고대~중세 유럽",
+      "actual": 184,
+      "target": 60,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "일본",
+      "actual": 72,
+      "target": 60,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "미국",
+      "actual": 78,
+      "target": 60,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "프랑스",
+      "actual": 85,
+      "target": 60,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "스페인·포르투갈",
+      "actual": 68,
+      "target": 60,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "아프리카·중동",
+      "actual": 99,
+      "target": 60,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "북유럽",
+      "actual": 69,
+      "target": 60,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "브라질",
+      "actual": 74,
+      "target": 60,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "그리스·터키",
+      "actual": 74,
+      "target": 60,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "중국",
+      "actual": 84,
+      "target": 60,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "영국",
+      "actual": 95,
+      "target": 60,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "러시아",
+      "actual": 78,
+      "target": 60,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "이탈리아",
+      "actual": 84,
+      "target": 60,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "로마",
+      "actual": 74,
+      "target": 60,
+      "status": "충족"
+    },
+    {
+      "subject": "철학",
+      "section": "시대별 철학사조",
+      "group": "",
+      "actual": 54,
+      "target": 50,
+      "status": "충족"
+    },
+    {
+      "subject": "철학",
+      "section": "철학자",
+      "group": "",
+      "actual": 80,
+      "target": 80,
+      "status": "충족"
+    },
+    {
+      "subject": "철학",
+      "section": "철학개념",
+      "group": "",
+      "actual": 177,
+      "target": 150,
+      "status": "충족"
+    },
+    {
+      "subject": "경영경제",
+      "section": "기초상식",
+      "group": "",
+      "actual": 60,
+      "target": 60,
+      "status": "충족"
+    },
+    {
+      "subject": "경영경제",
+      "section": "시대별 사조",
+      "group": "",
+      "actual": 50,
+      "target": 50,
+      "status": "충족"
+    },
+    {
+      "subject": "경영경제",
+      "section": "핵심개념",
+      "group": "",
+      "actual": 200,
+      "target": 200,
+      "status": "충족"
+    },
+    {
+      "subject": "과학",
+      "section": "기초상식",
+      "group": "물리",
+      "actual": 50,
+      "target": 50,
+      "status": "충족"
+    },
+    {
+      "subject": "과학",
+      "section": "기초상식",
+      "group": "화학",
+      "actual": 50,
+      "target": 50,
+      "status": "충족"
+    },
+    {
+      "subject": "과학",
+      "section": "기초상식",
+      "group": "생명",
+      "actual": 50,
+      "target": 50,
+      "status": "충족"
+    },
+    {
+      "subject": "과학",
+      "section": "기초상식",
+      "group": "지구과학",
+      "actual": 50,
+      "target": 50,
+      "status": "충족"
+    },
+    {
+      "subject": "과학",
+      "section": "분야별 학습",
+      "group": "물리학",
+      "actual": 50,
+      "target": 50,
+      "status": "충족"
+    },
+    {
+      "subject": "과학",
+      "section": "분야별 학습",
+      "group": "영양학",
+      "actual": 50,
+      "target": 50,
+      "status": "충족"
+    },
+    {
+      "subject": "과학",
+      "section": "분야별 학습",
+      "group": "피지컬트레이닝",
+      "actual": 50,
+      "target": 50,
+      "status": "충족"
+    },
+    {
+      "subject": "과학",
+      "section": "트렌드 분야별 학습",
+      "group": "AI",
+      "actual": 40,
+      "target": 40,
+      "status": "충족"
+    },
+    {
+      "subject": "과학",
+      "section": "트렌드 분야별 학습",
+      "group": "반도체",
+      "actual": 40,
+      "target": 40,
+      "status": "충족"
+    },
+    {
+      "subject": "과학",
+      "section": "트렌드 분야별 학습",
+      "group": "핵융합",
+      "actual": 40,
+      "target": 40,
+      "status": "충족"
+    },
+    {
+      "subject": "과학",
+      "section": "트렌드 분야별 학습",
+      "group": "양자역학",
+      "actual": 40,
+      "target": 40,
+      "status": "충족"
+    },
+    {
+      "subject": "음악",
+      "section": "시대별 사조",
+      "group": "",
+      "actual": 40,
+      "target": 40,
+      "status": "충족"
+    },
+    {
+      "subject": "음악",
+      "section": "주요 인물",
+      "group": "",
+      "actual": 80,
+      "target": 80,
+      "status": "충족"
+    },
+    {
+      "subject": "음악",
+      "section": "핵심개념",
+      "group": "",
+      "actual": 120,
+      "target": 120,
+      "status": "충족"
+    },
+    {
+      "subject": "미술",
+      "section": "시대별 사조",
+      "group": "",
+      "actual": 40,
+      "target": 40,
+      "status": "충족"
+    },
+    {
+      "subject": "미술",
+      "section": "주요 인물",
+      "group": "",
+      "actual": 80,
+      "target": 80,
+      "status": "충족"
+    },
+    {
+      "subject": "미술",
+      "section": "핵심개념",
+      "group": "",
+      "actual": 120,
+      "target": 120,
+      "status": "충족"
+    },
+    {
+      "subject": "영화",
+      "section": "시대별 사조",
+      "group": "",
+      "actual": 40,
+      "target": 40,
+      "status": "충족"
+    },
+    {
+      "subject": "영화",
+      "section": "주요 인물",
+      "group": "",
+      "actual": 80,
+      "target": 80,
+      "status": "충족"
+    },
+    {
+      "subject": "영화",
+      "section": "핵심개념",
+      "group": "",
+      "actual": 120,
+      "target": 120,
+      "status": "충족"
+    },
+    {
+      "subject": "건축",
+      "section": "시대별 사조",
+      "group": "",
+      "actual": 40,
+      "target": 40,
+      "status": "충족"
+    },
+    {
+      "subject": "건축",
+      "section": "주요 인물",
+      "group": "",
+      "actual": 80,
+      "target": 80,
+      "status": "충족"
+    },
+    {
+      "subject": "건축",
+      "section": "핵심개념",
+      "group": "",
+      "actual": 120,
+      "target": 120,
+      "status": "충족"
+    }
+  ],
+  "banks": [
+    {
+      "subject": "국어",
+      "section": "어휘",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 1487,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "국어",
+      "section": "어휘",
+      "group": "기본",
+      "kind": "concept",
+      "bank": 676,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "국어",
+      "section": "어휘",
+      "group": "문학 표현",
+      "kind": "concept",
+      "bank": 321,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "국어",
+      "section": "어휘",
+      "group": "고급 유의어 묶음",
+      "kind": "concept",
+      "bank": 231,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "국어",
+      "section": "어휘",
+      "group": "관용 표현·숙어",
+      "kind": "concept",
+      "bank": 259,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "국어",
+      "section": "논리학",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 354,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "국어",
+      "section": "논리학",
+      "group": "기초 논리",
+      "kind": "concept",
+      "bank": 26,
+      "set": 20,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "국어",
+      "section": "논리학",
+      "group": "논증과 추론",
+      "kind": "concept",
+      "bank": 22,
+      "set": 20,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "국어",
+      "section": "논리학",
+      "group": "명제 논리",
+      "kind": "concept",
+      "bank": 86,
+      "set": 20,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "국어",
+      "section": "논리학",
+      "group": "조건 추론",
+      "kind": "concept",
+      "bank": 1,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "국어",
+      "section": "논리학",
+      "group": "수량과 집합",
+      "kind": "concept",
+      "bank": 3,
+      "set": 3,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "국어",
+      "section": "논리학",
+      "group": "술어 논리",
+      "kind": "concept",
+      "bank": 7,
+      "set": 7,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "국어",
+      "section": "논리학",
+      "group": "논증 평가",
+      "kind": "concept",
+      "bank": 10,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "국어",
+      "section": "논리학",
+      "group": "조건 퍼즐",
+      "kind": "concept",
+      "bank": 181,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "국어",
+      "section": "논리학",
+      "group": "경우의 수",
+      "kind": "concept",
+      "bank": 2,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "국어",
+      "section": "논리학",
+      "group": "자료·인과",
+      "kind": "concept",
+      "bank": 10,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "국어",
+      "section": "논리학",
+      "group": "규칙 적용",
+      "kind": "concept",
+      "bank": 2,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "국어",
+      "section": "논리학",
+      "group": "논증의 기초",
+      "kind": "concept",
+      "bank": 3,
+      "set": 3,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "국어",
+      "section": "논리학",
+      "group": "추론의 오류",
+      "kind": "concept",
+      "bank": 1,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영어",
+      "section": "영단어",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 3593,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "영어",
+      "section": "영단어",
+      "group": "기본단어",
+      "kind": "concept",
+      "bank": 998,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "영어",
+      "section": "영단어",
+      "group": "토익단어",
+      "kind": "concept",
+      "bank": 1000,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "영어",
+      "section": "영단어",
+      "group": "숙어",
+      "kind": "concept",
+      "bank": 596,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "영어",
+      "section": "영단어",
+      "group": "전문단어",
+      "kind": "concept",
+      "bank": 999,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "영어",
+      "section": "영어문법",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 480,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "영어",
+      "section": "영어문법",
+      "group": "기초 문장",
+      "kind": "concept",
+      "bank": 88,
+      "set": 11,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영어",
+      "section": "영어문법",
+      "group": "시제와 표현",
+      "kind": "concept",
+      "bank": 112,
+      "set": 14,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "영어",
+      "section": "영어문법",
+      "group": "문장 확장",
+      "kind": "concept",
+      "bank": 168,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "영어",
+      "section": "영어문법",
+      "group": "고급 구조",
+      "kind": "concept",
+      "bank": 112,
+      "set": 14,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "영어",
+      "section": "영어문법",
+      "group": "전체",
+      "kind": "example",
+      "bank": 112,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "영어",
+      "section": "영어문법",
+      "group": "기초 문장",
+      "kind": "example",
+      "bank": 21,
+      "set": 11,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영어",
+      "section": "영어문법",
+      "group": "시제와 표현",
+      "kind": "example",
+      "bank": 25,
+      "set": 14,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영어",
+      "section": "영어문법",
+      "group": "문장 확장",
+      "kind": "example",
+      "bank": 37,
+      "set": 20,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영어",
+      "section": "영어문법",
+      "group": "고급 구조",
+      "kind": "example",
+      "bank": 29,
+      "set": 14,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영어",
+      "section": "토익 LC",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 160,
+      "set": 8,
+      "target": 160,
+      "status": "충족"
+    },
+    {
+      "subject": "영어",
+      "section": "토익 LC",
+      "group": "Part 1",
+      "kind": "concept",
+      "bank": 40,
+      "set": 2,
+      "target": 40,
+      "status": "충족"
+    },
+    {
+      "subject": "영어",
+      "section": "토익 LC",
+      "group": "Part 2",
+      "kind": "concept",
+      "bank": 40,
+      "set": 2,
+      "target": 40,
+      "status": "충족"
+    },
+    {
+      "subject": "영어",
+      "section": "토익 LC",
+      "group": "Part 3",
+      "kind": "concept",
+      "bank": 40,
+      "set": 2,
+      "target": 40,
+      "status": "충족"
+    },
+    {
+      "subject": "영어",
+      "section": "토익 LC",
+      "group": "Part 4",
+      "kind": "concept",
+      "bank": 40,
+      "set": 2,
+      "target": 40,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "기본연표",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 340,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "기본연표",
+      "group": "세계사의 큰 흐름",
+      "kind": "concept",
+      "bank": 340,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "변곡점",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 246,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "변곡점",
+      "group": "인류사의 전환",
+      "kind": "concept",
+      "bank": 246,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "대륙별 연표",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 5080,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "대륙별 연표",
+      "group": "아시아",
+      "kind": "concept",
+      "bank": 1644,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "대륙별 연표",
+      "group": "오세아니아",
+      "kind": "concept",
+      "bank": 286,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "대륙별 연표",
+      "group": "유럽",
+      "kind": "concept",
+      "bank": 2088,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "대륙별 연표",
+      "group": "북중미",
+      "kind": "concept",
+      "bank": 402,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "대륙별 연표",
+      "group": "남미",
+      "kind": "concept",
+      "bank": 420,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "대륙별 연표",
+      "group": "아프리카",
+      "kind": "concept",
+      "bank": 240,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 7460,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "한국",
+      "kind": "concept",
+      "bank": 908,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "독일",
+      "kind": "concept",
+      "bank": 337,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "고대~중세 유럽",
+      "kind": "concept",
+      "bank": 973,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "일본",
+      "kind": "concept",
+      "bank": 364,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "미국",
+      "kind": "concept",
+      "bank": 396,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "프랑스",
+      "kind": "concept",
+      "bank": 449,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "스페인·포르투갈",
+      "kind": "concept",
+      "bank": 297,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "아프리카·중동",
+      "kind": "concept",
+      "bank": 524,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "북유럽",
+      "kind": "concept",
+      "bank": 311,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "브라질",
+      "kind": "concept",
+      "bank": 371,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "그리스·터키",
+      "kind": "concept",
+      "bank": 401,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "중국",
+      "kind": "concept",
+      "bank": 436,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "영국",
+      "kind": "concept",
+      "bank": 531,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "러시아",
+      "kind": "concept",
+      "bank": 371,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "이탈리아",
+      "kind": "concept",
+      "bank": 456,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "역사",
+      "section": "특별 연표",
+      "group": "로마",
+      "kind": "concept",
+      "bank": 335,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "철학",
+      "section": "시대별 철학사조",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 233,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "철학",
+      "section": "시대별 철학사조",
+      "group": "고대",
+      "kind": "concept",
+      "bank": 62,
+      "set": 11,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "시대별 철학사조",
+      "group": "고대 동아시아",
+      "kind": "concept",
+      "bank": 10,
+      "set": 5,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "시대별 철학사조",
+      "group": "고대 인도·동아시아",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "시대별 철학사조",
+      "group": "중세",
+      "kind": "concept",
+      "bank": 4,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "시대별 철학사조",
+      "group": "중세·근세 동아시아",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "시대별 철학사조",
+      "group": "근대",
+      "kind": "concept",
+      "bank": 32,
+      "set": 6,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "시대별 철학사조",
+      "group": "근대·현대",
+      "kind": "concept",
+      "bank": 6,
+      "set": 3,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "시대별 철학사조",
+      "group": "현대",
+      "kind": "concept",
+      "bank": 99,
+      "set": 17,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "시대별 철학사조",
+      "group": "고대 후기",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "시대별 철학사조",
+      "group": "인도·동아시아",
+      "kind": "concept",
+      "bank": 4,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "시대별 철학사조",
+      "group": "고대·중세 인도",
+      "kind": "concept",
+      "bank": 4,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "시대별 철학사조",
+      "group": "근세 동아시아",
+      "kind": "concept",
+      "bank": 4,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "시대별 철학사조",
+      "group": "근세 유럽",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학자",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 478,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "철학",
+      "section": "철학자",
+      "group": "고대",
+      "kind": "concept",
+      "bank": 80,
+      "set": 13,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학자",
+      "group": "고대 동아시아",
+      "kind": "concept",
+      "bank": 46,
+      "set": 8,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학자",
+      "group": "고대 인도",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학자",
+      "group": "고대 로마",
+      "kind": "concept",
+      "bank": 32,
+      "set": 4,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학자",
+      "group": "중세",
+      "kind": "concept",
+      "bank": 50,
+      "set": 7,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학자",
+      "group": "중세 동아시아",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학자",
+      "group": "근세 조선",
+      "kind": "concept",
+      "bank": 4,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학자",
+      "group": "근대",
+      "kind": "concept",
+      "bank": 138,
+      "set": 18,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "철학",
+      "section": "철학자",
+      "group": "현대",
+      "kind": "concept",
+      "bank": 106,
+      "set": 17,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "철학",
+      "section": "철학자",
+      "group": "고대 후기",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학자",
+      "group": "인도·동아시아",
+      "kind": "concept",
+      "bank": 6,
+      "set": 3,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학자",
+      "group": "고대 한국",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학자",
+      "group": "중세 한국",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학자",
+      "group": "근세 동아시아",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학자",
+      "group": "근세 한국",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학자",
+      "group": "근세",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학개념",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 964,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "철학",
+      "section": "철학개념",
+      "group": "기초",
+      "kind": "concept",
+      "bank": 107,
+      "set": 16,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "철학",
+      "section": "철학개념",
+      "group": "근대·현대",
+      "kind": "concept",
+      "bank": 14,
+      "set": 7,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학개념",
+      "group": "고대",
+      "kind": "concept",
+      "bank": 6,
+      "set": 3,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학개념",
+      "group": "고대·현대",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학개념",
+      "group": "고대 동아시아",
+      "kind": "concept",
+      "bank": 6,
+      "set": 3,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학개념",
+      "group": "고대 인도·동아시아",
+      "kind": "concept",
+      "bank": 6,
+      "set": 3,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학개념",
+      "group": "고대·근대",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학개념",
+      "group": "근대",
+      "kind": "concept",
+      "bank": 34,
+      "set": 7,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학개념",
+      "group": "현대",
+      "kind": "concept",
+      "bank": 69,
+      "set": 12,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학개념",
+      "group": "여러 시대 · 형이상학",
+      "kind": "concept",
+      "bank": 113,
+      "set": 19,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "철학",
+      "section": "철학개념",
+      "group": "근대·현대 · 심리철학",
+      "kind": "concept",
+      "bank": 60,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학개념",
+      "group": "여러 시대 · 인식론",
+      "kind": "concept",
+      "bank": 99,
+      "set": 17,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학개념",
+      "group": "현대 · 과학철학",
+      "kind": "concept",
+      "bank": 67,
+      "set": 11,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학개념",
+      "group": "근대·현대 · 사회철학",
+      "kind": "concept",
+      "bank": 72,
+      "set": 11,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학개념",
+      "group": "여러 시대 · 윤리학",
+      "kind": "concept",
+      "bank": 126,
+      "set": 18,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "철학",
+      "section": "철학개념",
+      "group": "현대 · 메타윤리",
+      "kind": "concept",
+      "bank": 8,
+      "set": 4,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학개념",
+      "group": "여러 시대 · 정치철학",
+      "kind": "concept",
+      "bank": 119,
+      "set": 17,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "철학",
+      "section": "철학개념",
+      "group": "현대 · 언어철학",
+      "kind": "concept",
+      "bank": 12,
+      "set": 6,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학개념",
+      "group": "여러 시대 · 미학",
+      "kind": "concept",
+      "bank": 32,
+      "set": 6,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "철학",
+      "section": "철학개념",
+      "group": "현대 · 응용윤리",
+      "kind": "concept",
+      "bank": 10,
+      "set": 5,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "경영경제",
+      "section": "기초상식",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 245,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "경영경제",
+      "section": "기초상식",
+      "group": "경영의 역사",
+      "kind": "concept",
+      "bank": 120,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "경영경제",
+      "section": "기초상식",
+      "group": "경제의 역사",
+      "kind": "concept",
+      "bank": 125,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "경영경제",
+      "section": "시대별 사조",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 202,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "경영경제",
+      "section": "시대별 사조",
+      "group": "경영사조",
+      "kind": "concept",
+      "bank": 101,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "경영경제",
+      "section": "시대별 사조",
+      "group": "경제사조",
+      "kind": "concept",
+      "bank": 101,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "경영경제",
+      "section": "핵심개념",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 1013,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "경영경제",
+      "section": "핵심개념",
+      "group": "전략",
+      "kind": "concept",
+      "bank": 100,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "경영경제",
+      "section": "핵심개념",
+      "group": "마케팅",
+      "kind": "concept",
+      "bank": 100,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "경영경제",
+      "section": "핵심개념",
+      "group": "조직·인사",
+      "kind": "concept",
+      "bank": 101,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "경영경제",
+      "section": "핵심개념",
+      "group": "회계·재무",
+      "kind": "concept",
+      "bank": 102,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "경영경제",
+      "section": "핵심개념",
+      "group": "운영",
+      "kind": "concept",
+      "bank": 102,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "경영경제",
+      "section": "핵심개념",
+      "group": "창업",
+      "kind": "concept",
+      "bank": 102,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "경영경제",
+      "section": "핵심개념",
+      "group": "미시경제",
+      "kind": "concept",
+      "bank": 102,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "경영경제",
+      "section": "핵심개념",
+      "group": "거시경제",
+      "kind": "concept",
+      "bank": 101,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "경영경제",
+      "section": "핵심개념",
+      "group": "국제경제",
+      "kind": "concept",
+      "bank": 102,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "경영경제",
+      "section": "핵심개념",
+      "group": "행동경제",
+      "kind": "concept",
+      "bank": 101,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "과학",
+      "section": "기초상식",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 839,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "과학",
+      "section": "기초상식",
+      "group": "물리",
+      "kind": "concept",
+      "bank": 206,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "과학",
+      "section": "기초상식",
+      "group": "화학",
+      "kind": "concept",
+      "bank": 211,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "과학",
+      "section": "기초상식",
+      "group": "생명",
+      "kind": "concept",
+      "bank": 211,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "과학",
+      "section": "기초상식",
+      "group": "지구과학",
+      "kind": "concept",
+      "bank": 211,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "과학",
+      "section": "분야별 학습",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 636,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "과학",
+      "section": "분야별 학습",
+      "group": "물리학",
+      "kind": "concept",
+      "bank": 213,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "과학",
+      "section": "분야별 학습",
+      "group": "영양학",
+      "kind": "concept",
+      "bank": 211,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "과학",
+      "section": "분야별 학습",
+      "group": "피지컬트레이닝",
+      "kind": "concept",
+      "bank": 212,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "과학",
+      "section": "트렌드 분야별 학습",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 681,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "과학",
+      "section": "트렌드 분야별 학습",
+      "group": "AI",
+      "kind": "concept",
+      "bank": 171,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "과학",
+      "section": "트렌드 분야별 학습",
+      "group": "반도체",
+      "kind": "concept",
+      "bank": 170,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "과학",
+      "section": "트렌드 분야별 학습",
+      "group": "핵융합",
+      "kind": "concept",
+      "bank": 170,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "과학",
+      "section": "트렌드 분야별 학습",
+      "group": "양자역학",
+      "kind": "concept",
+      "bank": 170,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "음악",
+      "section": "시대별 사조",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 120,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "음악",
+      "section": "시대별 사조",
+      "group": "음악의 흐름",
+      "kind": "concept",
+      "bank": 60,
+      "set": 20,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "시대별 사조",
+      "group": "유럽 성악사",
+      "kind": "concept",
+      "bank": 9,
+      "set": 3,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "시대별 사조",
+      "group": "유럽 기악사",
+      "kind": "concept",
+      "bank": 6,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "시대별 사조",
+      "group": "극음악사",
+      "kind": "concept",
+      "bank": 6,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "시대별 사조",
+      "group": "근대 유럽",
+      "kind": "concept",
+      "bank": 3,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "시대별 사조",
+      "group": "현대 실험",
+      "kind": "concept",
+      "bank": 12,
+      "set": 4,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "시대별 사조",
+      "group": "재즈사",
+      "kind": "concept",
+      "bank": 15,
+      "set": 5,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "시대별 사조",
+      "group": "대중음악사",
+      "kind": "concept",
+      "bank": 6,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "시대별 사조",
+      "group": "한국 음악사",
+      "kind": "concept",
+      "bank": 3,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "주요 인물",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 348,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "음악",
+      "section": "주요 인물",
+      "group": "성악·종교",
+      "kind": "concept",
+      "bank": 65,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "주요 인물",
+      "group": "성악·극음악",
+      "kind": "concept",
+      "bank": 83,
+      "set": 14,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "주요 인물",
+      "group": "대위법·기악",
+      "kind": "concept",
+      "bank": 8,
+      "set": 4,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "주요 인물",
+      "group": "교향·실내악",
+      "kind": "concept",
+      "bank": 14,
+      "set": 7,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "주요 인물",
+      "group": "가곡·피아노",
+      "kind": "concept",
+      "bank": 64,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "주요 인물",
+      "group": "교향·극음악",
+      "kind": "concept",
+      "bank": 6,
+      "set": 3,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "주요 인물",
+      "group": "화성·음색",
+      "kind": "concept",
+      "bank": 4,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "주요 인물",
+      "group": "리듬·신고전",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "주요 인물",
+      "group": "음렬·무조",
+      "kind": "concept",
+      "bank": 8,
+      "set": 4,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "주요 인물",
+      "group": "재즈·즉흥",
+      "kind": "concept",
+      "bank": 8,
+      "set": 4,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "주요 인물",
+      "group": "재즈·편곡",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "주요 인물",
+      "group": "실험·전자",
+      "kind": "concept",
+      "bank": 8,
+      "set": 4,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "주요 인물",
+      "group": "현대·한국",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "주요 인물",
+      "group": "화성·극음악",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "주요 인물",
+      "group": "국민악파",
+      "kind": "concept",
+      "bank": 56,
+      "set": 6,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "주요 인물",
+      "group": "민속·현대",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "주요 인물",
+      "group": "리듬·음색",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "주요 인물",
+      "group": "반복·미니멀",
+      "kind": "concept",
+      "bank": 4,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "주요 인물",
+      "group": "교육·해석",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "주요 인물",
+      "group": "교향·흑인음악",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "주요 인물",
+      "group": "재즈·성악",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "주요 인물",
+      "group": "소울·가스펠",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "핵심개념",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 392,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "음악",
+      "section": "핵심개념",
+      "group": "듣기와 음악 문법",
+      "kind": "concept",
+      "bank": 80,
+      "set": 20,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "핵심개념",
+      "group": "기보",
+      "kind": "concept",
+      "bank": 42,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "핵심개념",
+      "group": "음향",
+      "kind": "concept",
+      "bank": 26,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "핵심개념",
+      "group": "리듬·박자",
+      "kind": "concept",
+      "bank": 30,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "핵심개념",
+      "group": "음계·선법",
+      "kind": "concept",
+      "bank": 30,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "핵심개념",
+      "group": "화성",
+      "kind": "concept",
+      "bank": 46,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "핵심개념",
+      "group": "형식",
+      "kind": "concept",
+      "bank": 10,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "핵심개념",
+      "group": "장르",
+      "kind": "concept",
+      "bank": 30,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "핵심개념",
+      "group": "연주",
+      "kind": "concept",
+      "bank": 42,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "핵심개념",
+      "group": "제작·기술",
+      "kind": "concept",
+      "bank": 30,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "핵심개념",
+      "group": "세계·한국",
+      "kind": "concept",
+      "bank": 24,
+      "set": 8,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "음악",
+      "section": "핵심개념",
+      "group": "비평·연구",
+      "kind": "concept",
+      "bank": 2,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "시대별 사조",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 120,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "미술",
+      "section": "시대별 사조",
+      "group": "미술의 흐름",
+      "kind": "concept",
+      "bank": 60,
+      "set": 20,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "시대별 사조",
+      "group": "유럽 전근대",
+      "kind": "concept",
+      "bank": 3,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "시대별 사조",
+      "group": "종교 미술",
+      "kind": "concept",
+      "bank": 3,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "시대별 사조",
+      "group": "동아시아 회화",
+      "kind": "concept",
+      "bank": 12,
+      "set": 4,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "시대별 사조",
+      "group": "프랑스 근대",
+      "kind": "concept",
+      "bank": 6,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "시대별 사조",
+      "group": "영국 근대",
+      "kind": "concept",
+      "bank": 3,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "시대별 사조",
+      "group": "유럽 근대",
+      "kind": "concept",
+      "bank": 3,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "시대별 사조",
+      "group": "장식·디자인",
+      "kind": "concept",
+      "bank": 3,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "시대별 사조",
+      "group": "유럽 아방가르드",
+      "kind": "concept",
+      "bank": 9,
+      "set": 3,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "시대별 사조",
+      "group": "기하추상",
+      "kind": "concept",
+      "bank": 6,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "시대별 사조",
+      "group": "전후 추상",
+      "kind": "concept",
+      "bank": 3,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "시대별 사조",
+      "group": "대중·개념",
+      "kind": "concept",
+      "bank": 9,
+      "set": 3,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "주요 인물",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 225,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "미술",
+      "section": "주요 인물",
+      "group": "이탈리아 회화",
+      "kind": "concept",
+      "bank": 21,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "주요 인물",
+      "group": "네덜란드 회화",
+      "kind": "concept",
+      "bank": 4,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "주요 인물",
+      "group": "스페인 회화",
+      "kind": "concept",
+      "bank": 6,
+      "set": 3,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "주요 인물",
+      "group": "일본 판화",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "주요 인물",
+      "group": "근대 프랑스",
+      "kind": "concept",
+      "bank": 96,
+      "set": 16,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "주요 인물",
+      "group": "북유럽 회화",
+      "kind": "concept",
+      "bank": 8,
+      "set": 4,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "주요 인물",
+      "group": "기하추상",
+      "kind": "concept",
+      "bank": 4,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "주요 인물",
+      "group": "한국 회화",
+      "kind": "concept",
+      "bank": 6,
+      "set": 3,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "주요 인물",
+      "group": "매체예술",
+      "kind": "concept",
+      "bank": 4,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "주요 인물",
+      "group": "북유럽 판화",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "주요 인물",
+      "group": "플랑드르 회화",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "주요 인물",
+      "group": "고전주의 회화",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "주요 인물",
+      "group": "18세기 프랑스",
+      "kind": "concept",
+      "bank": 4,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "주요 인물",
+      "group": "19세기 프랑스",
+      "kind": "concept",
+      "bank": 10,
+      "set": 5,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "주요 인물",
+      "group": "독일 회화",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "주요 인물",
+      "group": "조각",
+      "kind": "concept",
+      "bank": 8,
+      "set": 4,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "주요 인물",
+      "group": "중부유럽 회화",
+      "kind": "concept",
+      "bank": 4,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "주요 인물",
+      "group": "표현·추상",
+      "kind": "concept",
+      "bank": 8,
+      "set": 4,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "주요 인물",
+      "group": "구조·입체",
+      "kind": "concept",
+      "bank": 6,
+      "set": 3,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "주요 인물",
+      "group": "꿈·무의식",
+      "kind": "concept",
+      "bank": 8,
+      "set": 4,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "주요 인물",
+      "group": "아메리카 회화",
+      "kind": "concept",
+      "bank": 6,
+      "set": 3,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "주요 인물",
+      "group": "전후 추상",
+      "kind": "concept",
+      "bank": 8,
+      "set": 4,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "주요 인물",
+      "group": "대중·개념",
+      "kind": "concept",
+      "bank": 4,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "핵심개념",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 400,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "미술",
+      "section": "핵심개념",
+      "group": "보기와 만들기",
+      "kind": "concept",
+      "bank": 80,
+      "set": 20,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "핵심개념",
+      "group": "드로잉",
+      "kind": "concept",
+      "bank": 42,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "핵심개념",
+      "group": "색채",
+      "kind": "concept",
+      "bank": 46,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "핵심개념",
+      "group": "구성",
+      "kind": "concept",
+      "bank": 46,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "핵심개념",
+      "group": "공간 재현",
+      "kind": "concept",
+      "bank": 30,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "핵심개념",
+      "group": "재료·회화",
+      "kind": "concept",
+      "bank": 30,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "핵심개념",
+      "group": "판화",
+      "kind": "concept",
+      "bank": 30,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "핵심개념",
+      "group": "조각·공간",
+      "kind": "concept",
+      "bank": 26,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "핵심개념",
+      "group": "사진·미디어",
+      "kind": "concept",
+      "bank": 30,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "핵심개념",
+      "group": "해석·비평",
+      "kind": "concept",
+      "bank": 30,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "미술",
+      "section": "핵심개념",
+      "group": "전시·보존",
+      "kind": "concept",
+      "bank": 10,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "시대별 사조",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 120,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "영화",
+      "section": "시대별 사조",
+      "group": "영화의 흐름",
+      "kind": "concept",
+      "bank": 60,
+      "set": 20,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "시대별 사조",
+      "group": "지역 영화사",
+      "kind": "concept",
+      "bank": 24,
+      "set": 8,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "시대별 사조",
+      "group": "정치·사회 영화",
+      "kind": "concept",
+      "bank": 9,
+      "set": 3,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "시대별 사조",
+      "group": "제작·형식 실험",
+      "kind": "concept",
+      "bank": 6,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "시대별 사조",
+      "group": "다큐멘터리사",
+      "kind": "concept",
+      "bank": 9,
+      "set": 3,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "시대별 사조",
+      "group": "애니메이션사",
+      "kind": "concept",
+      "bank": 6,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "시대별 사조",
+      "group": "장르 영화사",
+      "kind": "concept",
+      "bank": 6,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "주요 인물",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 579,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "영화",
+      "section": "주요 인물",
+      "group": "초기·무성",
+      "kind": "concept",
+      "bank": 9,
+      "set": 4,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "주요 인물",
+      "group": "코미디·무성",
+      "kind": "concept",
+      "bank": 4,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "주요 인물",
+      "group": "독일·무성",
+      "kind": "concept",
+      "bank": 4,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "주요 인물",
+      "group": "소비에트 영화",
+      "kind": "concept",
+      "bank": 8,
+      "set": 4,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "주요 인물",
+      "group": "프랑스 영화",
+      "kind": "concept",
+      "bank": 10,
+      "set": 5,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "주요 인물",
+      "group": "할리우드 서사",
+      "kind": "concept",
+      "bank": 93,
+      "set": 8,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "주요 인물",
+      "group": "이탈리아 영화",
+      "kind": "concept",
+      "bank": 12,
+      "set": 6,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "주요 인물",
+      "group": "일본 영화",
+      "kind": "concept",
+      "bank": 58,
+      "set": 7,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "주요 인물",
+      "group": "유럽 작가영화",
+      "kind": "concept",
+      "bank": 182,
+      "set": 14,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "영화",
+      "section": "주요 인물",
+      "group": "한국 영화",
+      "kind": "concept",
+      "bank": 52,
+      "set": 4,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "주요 인물",
+      "group": "영국 영화",
+      "kind": "concept",
+      "bank": 52,
+      "set": 4,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "주요 인물",
+      "group": "장르·스타일",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "주요 인물",
+      "group": "남아시아 영화",
+      "kind": "concept",
+      "bank": 4,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "주요 인물",
+      "group": "아랍 영화",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "주요 인물",
+      "group": "아프리카 영화",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "주요 인물",
+      "group": "라틴아메리카 영화",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "주요 인물",
+      "group": "독일 영화",
+      "kind": "concept",
+      "bank": 6,
+      "set": 3,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "주요 인물",
+      "group": "미국 작가영화",
+      "kind": "concept",
+      "bank": 67,
+      "set": 6,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "주요 인물",
+      "group": "여성·관계",
+      "kind": "concept",
+      "bank": 4,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "주요 인물",
+      "group": "이란 영화",
+      "kind": "concept",
+      "bank": 2,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "주요 인물",
+      "group": "동아시아 영화",
+      "kind": "concept",
+      "bank": 4,
+      "set": 2,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "핵심개념",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 596,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "영화",
+      "section": "핵심개념",
+      "group": "영화 언어",
+      "kind": "concept",
+      "bank": 96,
+      "set": 20,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "핵심개념",
+      "group": "촬영·광학",
+      "kind": "concept",
+      "bank": 50,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "핵심개념",
+      "group": "편집·시간",
+      "kind": "concept",
+      "bank": 50,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "핵심개념",
+      "group": "음향·음악",
+      "kind": "concept",
+      "bank": 50,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "핵심개념",
+      "group": "서사·정보",
+      "kind": "concept",
+      "bank": 50,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "핵심개념",
+      "group": "장르·관객",
+      "kind": "concept",
+      "bank": 50,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "핵심개념",
+      "group": "기록·윤리",
+      "kind": "concept",
+      "bank": 50,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "핵심개념",
+      "group": "제작·협업",
+      "kind": "concept",
+      "bank": 50,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "핵심개념",
+      "group": "연기·신체",
+      "kind": "concept",
+      "bank": 50,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "핵심개념",
+      "group": "비평·방법",
+      "kind": "concept",
+      "bank": 50,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "영화",
+      "section": "핵심개념",
+      "group": "산업·접근",
+      "kind": "concept",
+      "bank": 50,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "건축",
+      "section": "시대별 사조",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 240,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "건축",
+      "section": "시대별 사조",
+      "group": "지역과 전통",
+      "kind": "concept",
+      "bank": 60,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "건축",
+      "section": "시대별 사조",
+      "group": "역사양식과 해석",
+      "kind": "concept",
+      "bank": 60,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "건축",
+      "section": "시대별 사조",
+      "group": "산업화와 근대",
+      "kind": "concept",
+      "bank": 60,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "건축",
+      "section": "시대별 사조",
+      "group": "현대의 접근과 비판",
+      "kind": "concept",
+      "bank": 60,
+      "set": 10,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "건축",
+      "section": "주요 인물",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 887,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "건축",
+      "section": "주요 인물",
+      "group": "고대 이론",
+      "kind": "concept",
+      "bank": 3,
+      "set": 1,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "건축",
+      "section": "주요 인물",
+      "group": "고전 공간과 구조",
+      "kind": "concept",
+      "bank": 103,
+      "set": 9,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "건축",
+      "section": "주요 인물",
+      "group": "근대 전환과 역사",
+      "kind": "concept",
+      "bank": 55,
+      "set": 5,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "건축",
+      "section": "주요 인물",
+      "group": "유럽의 근대 실험",
+      "kind": "concept",
+      "bank": 237,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "건축",
+      "section": "주요 인물",
+      "group": "미주의 근현대",
+      "kind": "concept",
+      "bank": 71,
+      "set": 6,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "건축",
+      "section": "주요 인물",
+      "group": "일본 현대",
+      "kind": "concept",
+      "bank": 143,
+      "set": 13,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "건축",
+      "section": "주요 인물",
+      "group": "유럽의 현대 실험",
+      "kind": "concept",
+      "bank": 110,
+      "set": 10,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "건축",
+      "section": "주요 인물",
+      "group": "한국 현대",
+      "kind": "concept",
+      "bank": 44,
+      "set": 4,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "건축",
+      "section": "주요 인물",
+      "group": "남미와 지역 근대",
+      "kind": "concept",
+      "bank": 66,
+      "set": 6,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "건축",
+      "section": "주요 인물",
+      "group": "기후와 지역 공동체",
+      "kind": "concept",
+      "bank": 55,
+      "set": 5,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "건축",
+      "section": "핵심개념",
+      "group": "전체",
+      "kind": "concept",
+      "bank": 600,
+      "set": 20,
+      "target": 100,
+      "status": "충족"
+    },
+    {
+      "subject": "건축",
+      "section": "핵심개념",
+      "group": "건축 표현",
+      "kind": "concept",
+      "bank": 60,
+      "set": 12,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "건축",
+      "section": "핵심개념",
+      "group": "구조의 원리",
+      "kind": "concept",
+      "bank": 60,
+      "set": 12,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "건축",
+      "section": "핵심개념",
+      "group": "재료와 시공",
+      "kind": "concept",
+      "bank": 60,
+      "set": 12,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "건축",
+      "section": "핵심개념",
+      "group": "외피와 환경",
+      "kind": "concept",
+      "bank": 60,
+      "set": 12,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "건축",
+      "section": "핵심개념",
+      "group": "공간과 사용",
+      "kind": "concept",
+      "bank": 60,
+      "set": 12,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "건축",
+      "section": "핵심개념",
+      "group": "대지와 도시",
+      "kind": "concept",
+      "bank": 60,
+      "set": 12,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "건축",
+      "section": "핵심개념",
+      "group": "포용과 공공성",
+      "kind": "concept",
+      "bank": 60,
+      "set": 12,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "건축",
+      "section": "핵심개념",
+      "group": "보존과 평가",
+      "kind": "concept",
+      "bank": 60,
+      "set": 12,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "건축",
+      "section": "핵심개념",
+      "group": "디지털 설계",
+      "kind": "concept",
+      "bank": 60,
+      "set": 12,
+      "target": 100,
+      "status": "미달"
+    },
+    {
+      "subject": "건축",
+      "section": "핵심개념",
+      "group": "탄소와 건물 운영",
+      "kind": "concept",
+      "bank": 60,
+      "set": 12,
+      "target": 100,
+      "status": "미달"
+    }
+  ],
+  "logicByDifficulty": [
+    {
+      "difficulty": "기초",
+      "questions": 114,
+      "target": 100,
+      "status": "충족",
+      "independentItems": 46
+    },
+    {
+      "difficulty": "PSAT형",
+      "questions": 132,
+      "target": 100,
+      "status": "충족",
+      "independentItems": 50
+    },
+    {
+      "difficulty": "LEET형",
+      "questions": 108,
+      "target": 100,
+      "status": "충족",
+      "independentItems": 44
+    }
+  ],
+  "toeicLC": {
+    "1": 40,
+    "2": 40,
+    "3": 40,
+    "4": 40
+  },
+  "toeicRC": {
+    "5": {
+      "units": 80,
+      "questions": 80
+    },
+    "6": {
+      "units": 20,
+      "questions": 80
+    },
+    "7-single": {
+      "units": 35,
+      "questions": 105
+    },
+    "7-double": {
+      "units": 10,
+      "questions": 40
+    },
+    "7-triple": {
+      "units": 10,
+      "questions": 50
+    }
+  },
+  "issues": [],
+  "missingLegacy": [],
+  "answerPositions": {
+    "korean|1": [
+      20
+    ],
+    "korean|5": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "english|4": [
+      44,
+      41,
+      41,
+      40
+    ],
+    "english|3": [
+      1,
+      0,
+      1
+    ],
+    "history|4": [
+      60,
+      60,
+      60,
+      60
+    ],
+    "philosophy|4": [
+      35,
+      35,
+      35,
+      35
+    ],
+    "business|4": [
+      35,
+      35,
+      35,
+      35
+    ],
+    "science|4": [
+      30,
+      30,
+      30,
+      30
+    ],
+    "music|4": [
+      35,
+      35,
+      35,
+      35
+    ],
+    "art|4": [
+      35,
+      35,
+      35,
+      35
+    ],
+    "film|4": [
+      35,
+      35,
+      35,
+      35
+    ],
+    "architecture|4": [
+      35,
+      35,
+      35,
+      35
+    ]
+  }
+}

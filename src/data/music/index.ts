@@ -1,0 +1,14 @@
+import {musicPersonAssessment} from './personAssessment';
+import {applicationQuestions,musicApplicationAssessment,musicFinalSources} from './assessmentFinal';
+import {movementQuestions,personWorkQuestions,personMisconceptionQuestions} from './assessment';
+import {musicMovementAssessment} from './movementAssessment';
+import {artsTopics,artsMedia} from '../arts';
+import {lessons,people,mergeLegacy,buildQuestionBank,coverage} from './curriculumEngine';
+import {musicPeople} from './people';
+import {musicMovements,musicConcepts} from './lessons';
+const source={title:'미국 의회도서관 · 음악사 자료',url:'https://www.loc.gov/collections/moldenhauer-archives/articles-and-essays/guide-to-archives/music-history/',note:'관련 시대의 1차 자료를 읽는 확장 경로. 각 항목은 독립적으로 작성한 학습 설명이다.'};
+const theory={title:'musictheory.net · 음악 기초 이론',url:'https://www.musictheory.net/lessons'};
+export const subjectTopics=mergeLegacy('music',artsTopics,[...lessons('music','movement',musicMovements,source,artsMedia),...lessons('music','concept',musicConcepts,theory,artsMedia)],people('music',musicPeople,source,artsMedia)).map(t=>({...t,sources:[...(musicFinalSources[t.title]??[]),...t.sources]}));
+export const subjectQuestions=[...buildQuestionBank(subjectTopics),...movementQuestions(subjectTopics,musicMovementAssessment),...personWorkQuestions(subjectTopics),...personMisconceptionQuestions(subjectTopics,musicPersonAssessment),...applicationQuestions(subjectTopics,musicApplicationAssessment)];
+export const subjectCoverage=coverage('music',subjectTopics,subjectQuestions);
+export {subjectTopics as musicTopics,subjectQuestions as musicQuestions,subjectCoverage as musicCoverage};

@@ -1,0 +1,448 @@
+{
+  "verifiedAt": "2026-12-04",
+  "groups": {
+    "ko-A-cha": {
+      "individual": 15,
+      "fallback": 0
+    },
+    "ko-A-lee": {
+      "individual": 15,
+      "fallback": 0
+    },
+    "ko-B-sci": {
+      "individual": 15,
+      "fallback": 0
+    },
+    "ko-B-lit": {
+      "individual": 15,
+      "fallback": 0
+    }
+  },
+  "checks": [
+    {
+      "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230043",
+      "finalUrl": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230043",
+      "status": 200,
+      "titleObserved": "(107) 활자로 만드는 거울 - 법률신문",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=229285",
+      "finalUrl": "https://www.lawtimes.co.kr/news/articleView.html?idxno=229285",
+      "status": 200,
+      "titleObserved": "(106) 불화의 시대 - 법률신문",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=228511",
+      "finalUrl": "https://www.lawtimes.co.kr/news/articleView.html?idxno=228511",
+      "status": 200,
+      "titleObserved": "(105) 마라톤이 끝난 뒤 - 법률신문",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=227810",
+      "finalUrl": "https://www.lawtimes.co.kr/news/articleView.html?idxno=227810",
+      "status": 200,
+      "titleObserved": "(104) 한가한 질문 - 법률신문",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=227172",
+      "finalUrl": "https://www.lawtimes.co.kr/news/articleView.html?idxno=227172",
+      "status": 200,
+      "titleObserved": "(103) 감정의 여백 - 법률신문",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=226202",
+      "finalUrl": "https://www.lawtimes.co.kr/news/articleView.html?idxno=226202",
+      "status": 200,
+      "titleObserved": "(102) 똑똑한 정치인들 - 법률신문",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=225215",
+      "finalUrl": "https://www.lawtimes.co.kr/news/articleView.html?idxno=225215",
+      "status": 200,
+      "titleObserved": "(101) 불만의 가을 - 법률신문",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=224614",
+      "finalUrl": "https://www.lawtimes.co.kr/news/articleView.html?idxno=224614",
+      "status": 200,
+      "titleObserved": "(100) AI의 바다, 그 해변에서 - 법률신문",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=223736",
+      "finalUrl": "https://www.lawtimes.co.kr/news/articleView.html?idxno=223736",
+      "status": 200,
+      "titleObserved": "(99) 더위와 법 - 법률신문",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=223135",
+      "finalUrl": "https://www.lawtimes.co.kr/news/articleView.html?idxno=223135",
+      "status": 200,
+      "titleObserved": "(98) 미래의 로스쿨 - 법률신문",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=222347",
+      "finalUrl": "https://www.lawtimes.co.kr/news/articleView.html?idxno=222347",
+      "status": 200,
+      "titleObserved": "(97) 진정한 우정의 세계 - 법률신문",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=221716",
+      "finalUrl": "https://www.lawtimes.co.kr/news/articleView.html?idxno=221716",
+      "status": 200,
+      "titleObserved": "(96) 삶의 증명은 어디까지 - 법률신문",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=221029",
+      "finalUrl": "https://www.lawtimes.co.kr/news/articleView.html?idxno=221029",
+      "status": 200,
+      "titleObserved": "(95) 수치심 없는 전쟁 - 법률신문",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=220541",
+      "finalUrl": "https://www.lawtimes.co.kr/news/articleView.html?idxno=220541",
+      "status": 200,
+      "titleObserved": "(94) 힘과 가치의 내기 - 법률신문",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=219977",
+      "finalUrl": "https://www.lawtimes.co.kr/news/articleView.html?idxno=219977",
+      "status": 200,
+      "titleObserved": "(93) 우리의 거울 하나 - 법률신문",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/33970",
+      "finalUrl": "https://ch.yes24.com/article/details/33970",
+      "status": 200,
+      "titleObserved": "이동진 “책을 숭배하지 말아요” | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/13761",
+      "finalUrl": "https://ch.yes24.com/article/details/13761",
+      "status": 200,
+      "titleObserved": "영화 읽어주는 남자 이동진을 만나다 | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/40114",
+      "finalUrl": "https://ch.yes24.com/article/details/40114",
+      "status": 200,
+      "titleObserved": "이동진 “평론은 ‘그럼에도 불구하고’의 세계” | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/36999",
+      "finalUrl": "https://ch.yes24.com/article/details/36999",
+      "status": 200,
+      "titleObserved": "세상을 바꾼 수술, 그 매혹의 역사 | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/36998",
+      "finalUrl": "https://ch.yes24.com/article/details/36998",
+      "status": 200,
+      "titleObserved": "제목부터 호기심을 자극하는 소설 | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/36292",
+      "finalUrl": "https://ch.yes24.com/article/details/36292",
+      "status": 200,
+      "titleObserved": "개인적인 에피소드로 시작됩니다 | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/35435",
+      "finalUrl": "https://ch.yes24.com/article/details/35435",
+      "status": 200,
+      "titleObserved": "[팟캐스트 특집] 도서 팟캐스트의 절대 강자, <빨간책방> | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/35179",
+      "finalUrl": "https://ch.yes24.com/article/details/35179",
+      "status": 200,
+      "titleObserved": "박시백의 교양 만화 『35년』을 산 이유 | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/32677",
+      "finalUrl": "https://ch.yes24.com/article/details/32677",
+      "status": 200,
+      "titleObserved": "시민의 눈높이에 맞춘 헌법 해설서 | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/31355",
+      "finalUrl": "https://ch.yes24.com/article/details/31355",
+      "status": 200,
+      "titleObserved": "인간 역사의 대담하고 위대한 질문 | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/24375",
+      "finalUrl": "https://ch.yes24.com/article/details/24375",
+      "status": 200,
+      "titleObserved": "영화평론가 이동진의 깊고 내밀한 인터뷰 | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/16284",
+      "finalUrl": "https://ch.yes24.com/article/details/16284",
+      "status": 200,
+      "titleObserved": "[현장취재]왜 나는 당신을 잊지 못하는가 - 이동진 | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/15870",
+      "finalUrl": "https://ch.yes24.com/article/details/15870",
+      "status": 200,
+      "titleObserved": "당신의 꿈속을 헤아려 주는 여행자 이동진 - 『길에서 어렴풋이 꿈을 꾸다』 이동진 | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/26954",
+      "finalUrl": "https://ch.yes24.com/article/details/26954",
+      "status": 200,
+      "titleObserved": "책으로 만나는 이동진 김중혁의 빨간책방 | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/35036",
+      "finalUrl": "https://ch.yes24.com/article/details/35036",
+      "status": 200,
+      "titleObserved": "인터뷰 방식 때문에 의미도 상당한 책 | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/83409",
+      "finalUrl": "https://ch.yes24.com/article/details/83409",
+      "status": 200,
+      "titleObserved": "[앤 카슨 특집] 윤경희, 밤(Nox)으로 통하는 문 | 예스24 | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/83394",
+      "finalUrl": "https://ch.yes24.com/article/details/83394",
+      "status": 200,
+      "titleObserved": "[북토크] 지구를 리셋시키는 방법을 상상하기 | 예스24 | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/83386",
+      "finalUrl": "https://ch.yes24.com/article/details/83386",
+      "status": 200,
+      "titleObserved": "[인터뷰] 정세랑, 소설이라는 긴 편지를 띄워 보내는 일 | 예스24 | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/83380",
+      "finalUrl": "https://ch.yes24.com/article/details/83380",
+      "status": 200,
+      "titleObserved": "[인터뷰] 성해나, 인간의 회색지대에 소설이라는 집을 짓기 | 예스24 | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/83351",
+      "finalUrl": "https://ch.yes24.com/article/details/83351",
+      "status": 200,
+      "titleObserved": "[인터뷰] 김연수, 소설로 당신을 도울 수 있다면 | 예스24 | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/83344",
+      "finalUrl": "https://ch.yes24.com/article/details/83344",
+      "status": 200,
+      "titleObserved": "목정원 작가의 작업실 - 『모국어는 차라리 침묵』 | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/83406",
+      "finalUrl": "https://ch.yes24.com/article/details/83406",
+      "status": 200,
+      "titleObserved": "[김선형 칼럼] 사랑이라는 단독자의 투쟁 ㅡ 시리 허스트베스트 (마지막화) | 예스24 | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/83399",
+      "finalUrl": "https://ch.yes24.com/article/details/83399",
+      "status": 200,
+      "titleObserved": "[앤 카슨 특집] 우리는 고독을 이해할 필요가 있다 | 예스24 | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/83392",
+      "finalUrl": "https://ch.yes24.com/article/details/83392",
+      "status": 200,
+      "titleObserved": "[박혜진 칼럼] 인생이란 상대방의 의기에 감동하는 법이다 | 예스24 | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/83389",
+      "finalUrl": "https://ch.yes24.com/article/details/83389",
+      "status": 200,
+      "titleObserved": "[앤 카슨 특집] 이 파편들로 나는 내 폐허를 지탱한다 | 예스24 | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/83385",
+      "finalUrl": "https://ch.yes24.com/article/details/83385",
+      "status": 200,
+      "titleObserved": "[앤 카슨 특집] 어둠 속의 사과가 들리나요? | 예스24 | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/83362",
+      "finalUrl": "https://ch.yes24.com/article/details/83362",
+      "status": 200,
+      "titleObserved": "[박혜진 칼럼] 한 살 더 먹기 직전의 기분에 대하여 | 예스24 | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/83323",
+      "finalUrl": "https://ch.yes24.com/article/details/83323",
+      "status": 200,
+      "titleObserved": "[박혜진 칼럼] 산책하기 좋은 계절로 초대합니다 | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/83290",
+      "finalUrl": "https://ch.yes24.com/article/details/83290",
+      "status": 200,
+      "titleObserved": "[박혜진 칼럼] 우리가 밤을 무사히 건너가는 방법 | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://ch.yes24.com/article/details/83247",
+      "finalUrl": "https://ch.yes24.com/article/details/83247",
+      "status": 200,
+      "titleObserved": "[박혜진 칼럼] 명문장은 맥락 속에서 가장 아름답다 | 예스24 채널예스",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=1&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262756",
+      "finalUrl": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=1&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262756",
+      "status": 200,
+      "titleObserved": "APCTP의 30년간 학술적 여정을 기념하며",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=1&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262743",
+      "finalUrl": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=1&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262743",
+      "status": 200,
+      "titleObserved": "모발을 키우는 세포, 탈모 치료의 가능성을 열다",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=1&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262719",
+      "finalUrl": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=1&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262719",
+      "status": 200,
+      "titleObserved": "[COP31] ‘화석연료’ 네 글자 지우다 17년 만에 무너진 기후총회, 안탈리아의 침묵이 남긴 과학적 경고",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=1&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262695",
+      "finalUrl": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=1&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262695",
+      "status": 200,
+      "titleObserved": "AI에 아기의 1,000일 경험을 학습시켰다",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=1&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262677",
+      "finalUrl": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=1&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262677",
+      "status": 200,
+      "titleObserved": "영화 ‘백룸’은 왜 MRI 회사를 배후로 두었을까",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=1&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262611",
+      "finalUrl": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=1&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262611",
+      "status": 200,
+      "titleObserved": "257억 킬로미터 너머 꺼져가는 불씨, 보이저 1호는 어떻게 성간 우주의 침묵을 견디는가",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=1&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262675",
+      "finalUrl": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=1&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262675",
+      "status": 200,
+      "titleObserved": "줄기세포에도 준비운동이 필요할까?",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=1&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262601",
+      "finalUrl": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=1&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262601",
+      "status": 200,
+      "titleObserved": "화성의 달에서 건져 올릴 10그램의 먼지, 태양계 기원의 열쇠가 될까?",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=1&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262652",
+      "finalUrl": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=1&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262652",
+      "status": 200,
+      "titleObserved": "빛의 가치를 만드는 사람들",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=1&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262604",
+      "finalUrl": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=1&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262604",
+      "status": 200,
+      "titleObserved": "거센 파도치는 해안 바위틈에서 발견된 '숨겨진 보물', 바닷속을 견디는 신종 거미의 정체",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=2&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262603",
+      "finalUrl": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=2&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262603",
+      "status": 200,
+      "titleObserved": "사하라 사막서 발견된 장밋빛 운석, 41억 년 전 화성의 물 흔적을 품고 있었다",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=2&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262483",
+      "finalUrl": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=2&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262483",
+      "status": 200,
+      "titleObserved": "달 남극의 얼음 발견이 주는 우주 탐사의 패러다임 전환",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=2&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262594",
+      "finalUrl": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=2&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262594",
+      "status": 200,
+      "titleObserved": "“성공하는 과학 콘텐츠는 사람뿐 아니라 AI가 이해할 수 있어야”",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=2&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262482",
+      "finalUrl": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=2&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262482",
+      "status": 200,
+      "titleObserved": "모유 수유는 본능 아닌 상호 학습의 과정",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    },
+    {
+      "url": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=2&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262543",
+      "finalUrl": "https://www.sciencetimes.co.kr/nscvrg/view/menu/265?thisPage=2&searchCategory=&searchSection=&sersYn=Y&serlYn=&nscvrgSn=262543",
+      "status": 200,
+      "titleObserved": "타인의 고통으로 연구하면서 ‘가능한 과학’이 되려면",
+      "method": "HTTP GET + observed title; list discovery and web-search opens"
+    }
+  ],
+  "notes": [
+    "Metadata and links only; article text is not republished.",
+    "Static verified pool does not fetch new articles daily.",
+    "Interviews distinguish the interviewer from the subject 이동진."
+  ]
+}

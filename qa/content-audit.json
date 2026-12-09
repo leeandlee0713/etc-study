@@ -1,0 +1,316 @@
+{
+  "passed": true,
+  "topics": 1823,
+  "authoredQuestions": 422,
+  "grammarTopics": 40,
+  "grammarExamples": 400,
+  "subjects": [
+    {
+      "id": "korean",
+      "name": "국어",
+      "topics": 92
+    },
+    {
+      "id": "english",
+      "name": "영어",
+      "topics": 445
+    },
+    {
+      "id": "history",
+      "name": "역사",
+      "topics": 686
+    },
+    {
+      "id": "philosophy",
+      "name": "철학",
+      "topics": 90
+    },
+    {
+      "id": "business",
+      "name": "경영경제",
+      "topics": 90
+    },
+    {
+      "id": "science",
+      "name": "과학",
+      "topics": 180
+    },
+    {
+      "id": "music",
+      "name": "음악",
+      "topics": 60
+    },
+    {
+      "id": "art",
+      "name": "미술",
+      "topics": 60
+    },
+    {
+      "id": "film",
+      "name": "영화",
+      "topics": 60
+    },
+    {
+      "id": "architecture",
+      "name": "건축",
+      "topics": 60
+    }
+  ],
+  "wordGroups": [
+    {
+      "group": "기본단어",
+      "count": 100
+    },
+    {
+      "group": "토익단어",
+      "count": 101
+    },
+    {
+      "group": "숙어",
+      "count": 100
+    },
+    {
+      "group": "전문단어",
+      "count": 100
+    }
+  ],
+  "articles": [
+    [
+      "ko-A-cha",
+      {
+        "individual": 15,
+        "fallback": 0
+      }
+    ],
+    [
+      "ko-A-lee",
+      {
+        "individual": 15,
+        "fallback": 0
+      }
+    ],
+    [
+      "ko-B-lit",
+      {
+        "individual": 15,
+        "fallback": 0
+      }
+    ],
+    [
+      "ko-B-sci",
+      {
+        "individual": 15,
+        "fallback": 0
+      }
+    ],
+    [
+      "en-iwf",
+      {
+        "individual": 17,
+        "fallback": 0
+      }
+    ],
+    [
+      "en-skc",
+      {
+        "individual": 17,
+        "fallback": 0
+      }
+    ],
+    [
+      "en-ath",
+      {
+        "individual": 0,
+        "fallback": 1
+      }
+    ]
+  ],
+  "sets": [
+    {
+      "subject": "korean",
+      "section": "어휘",
+      "kind": "concept",
+      "count": 20
+    },
+    {
+      "subject": "korean",
+      "section": "논리학",
+      "kind": "concept",
+      "count": 20
+    },
+    {
+      "subject": "english",
+      "section": "영단어",
+      "kind": "concept",
+      "count": 20
+    },
+    {
+      "subject": "english",
+      "section": "영어문법",
+      "kind": "concept",
+      "count": 20
+    },
+    {
+      "subject": "english",
+      "section": "영어문법",
+      "kind": "example",
+      "count": 20
+    },
+    {
+      "subject": "english",
+      "section": "토익 LC",
+      "kind": "concept",
+      "count": 8
+    },
+    {
+      "subject": "history",
+      "section": "기본연표",
+      "kind": "concept",
+      "count": 20
+    },
+    {
+      "subject": "history",
+      "section": "변곡점",
+      "kind": "concept",
+      "count": 20
+    },
+    {
+      "subject": "history",
+      "section": "대륙별 연표",
+      "kind": "concept",
+      "count": 20
+    },
+    {
+      "subject": "history",
+      "section": "특별 연표",
+      "kind": "concept",
+      "count": 20
+    },
+    {
+      "subject": "philosophy",
+      "section": "시대별 철학사조",
+      "kind": "concept",
+      "count": 20
+    },
+    {
+      "subject": "philosophy",
+      "section": "철학자",
+      "kind": "concept",
+      "count": 20
+    },
+    {
+      "subject": "philosophy",
+      "section": "철학개념",
+      "kind": "concept",
+      "count": 20
+    },
+    {
+      "subject": "business",
+      "section": "기초상식",
+      "kind": "concept",
+      "count": 20
+    },
+    {
+      "subject": "business",
+      "section": "시대별 사조",
+      "kind": "concept",
+      "count": 20
+    },
+    {
+      "subject": "business",
+      "section": "핵심개념",
+      "kind": "concept",
+      "count": 20
+    },
+    {
+      "subject": "science",
+      "section": "기초상식",
+      "kind": "concept",
+      "count": 20
+    },
+    {
+      "subject": "science",
+      "section": "분야별 학습",
+      "kind": "concept",
+      "count": 20
+    },
+    {
+      "subject": "science",
+      "section": "트렌드 분야별 학습",
+      "kind": "concept",
+      "count": 20
+    },
+    {
+      "subject": "music",
+      "section": "시대별 사조",
+      "kind": "concept",
+      "count": 20
+    },
+    {
+      "subject": "music",
+      "section": "주요 인물",
+      "kind": "concept",
+      "count": 20
+    },
+    {
+      "subject": "music",
+      "section": "핵심개념",
+      "kind": "concept",
+      "count": 20
+    },
+    {
+      "subject": "art",
+      "section": "시대별 사조",
+      "kind": "concept",
+      "count": 20
+    },
+    {
+      "subject": "art",
+      "section": "주요 인물",
+      "kind": "concept",
+      "count": 20
+    },
+    {
+      "subject": "art",
+      "section": "핵심개념",
+      "kind": "concept",
+      "count": 20
+    },
+    {
+      "subject": "film",
+      "section": "시대별 사조",
+      "kind": "concept",
+      "count": 20
+    },
+    {
+      "subject": "film",
+      "section": "주요 인물",
+      "kind": "concept",
+      "count": 20
+    },
+    {
+      "subject": "film",
+      "section": "핵심개념",
+      "kind": "concept",
+      "count": 20
+    },
+    {
+      "subject": "architecture",
+      "section": "시대별 사조",
+      "kind": "concept",
+      "count": 20
+    },
+    {
+      "subject": "architecture",
+      "section": "주요 인물",
+      "kind": "concept",
+      "count": 20
+    },
+    {
+      "subject": "architecture",
+      "section": "핵심개념",
+      "kind": "concept",
+      "count": 20
+    }
+  ]
+}

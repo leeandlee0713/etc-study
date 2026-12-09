@@ -1,0 +1,231 @@
+import type { Article } from '../types';
+
+const skillcorner: Array<[string, string, string, string]> = [
+  ['Inside Olympique de Marseille’s Partnership with SkillCorner', 'https://skillcorner.com/articles/inside-olympique-de-marseille-partnership-with-skillcorner', '2026-12-01', 'SkillCorner'],
+  ['Metric Explainer: On-Ball Engagements – Recovery Press', 'https://skillcorner.com/articles/metric-explainer-on-ball-engagements-recovery-press', '2026-11-24', 'Luca Passarotti'],
+  ["Argentina's armoury of centre-backs", 'https://skillcorner.com/articles/argentinian-centre-backs', '2026-11-23', 'Scouted'],
+  ['Our Most Advanced Physical Data Yet', 'https://skillcorner.com/articles/our-most-advanced-physical-data-yet', '2026-11-19', 'SkillCorner'],
+  ['Bringing Pro-Level Tracking Data to College Soccer', 'https://skillcorner.com/articles/bringing-pro-level-tracking-data-to-college-soccer', '2026-11-19', 'SkillCorner'],
+  ['The New Benchmark for XY Tracking', 'https://skillcorner.com/articles/the-new-benchmark-for-xy-tracking', '2026-11-17', 'SkillCorner'],
+  ['Metric Explainer: On-Ball Engagements – Counter Press', 'https://skillcorner.com/articles/metric-explainer-on-ball-engagements-counter-press', '2026-11-13', 'Luca Passarotti'],
+  ['How Montpellier FC Are Using SkillCorner Data to Build for Success in Women’s Football', 'https://skillcorner.com/articles/how-montpellier-fc-use-skillcorner-data', '2026-11-10', 'SkillCorner'],
+  ['Contextual Scouting: An NWSL-Ready Winger', 'https://skillcorner.com/articles/contextual-scouting-an-nwsl-ready-winger', '2026-11-10', 'Victoria Friss de Kereki'],
+  ['Metric Explainer: On-Ball Engagements – Pressure', 'https://skillcorner.com/articles/metric-explainer-on-ball-engagements-pressure', '2026-11-05', 'Luca Passarotti'],
+  ['Metric Explainer: On-Ball Engagements – Pressing', 'https://skillcorner.com/articles/metric-explainer-on-ball-engagements-pressing', '2026-10-29', 'Luca Passarotti'],
+  ['Game Intelligence Applied: Analysing the On-Ball Impact of Wide Attackers', 'https://skillcorner.com/articles/game-intelligence-applied-analysing-the-on-ball-impact-of-wide-attackers', '2026-10-22', 'Luca Passarotti'],
+  ["Women's Football: Dedicated Data, Smarter Decisions", 'https://skillcorner.com/articles/womens-football-dedicated-data-smarter-decisions', '2026-10-21', 'SkillCorner'],
+  ['Game Intelligence Applied: Midfielders, From Positioning to Impact', 'https://skillcorner.com/articles/game-intelligence-applied-midfielders-from-positioning-to-impact', '2026-08-27', 'Luca Passarotti'],
+  ["Game Intelligence Applied: Analyzing Midfielders' Off-ball Positioning", 'https://skillcorner.com/articles/gi-applied-analyzing-midfielders-off-ball-positioning', '2026-08-20', 'Luca Passarotti'],
+  ['Game Intelligence Applied: Centre-Backs Playing Out From the Back', 'https://skillcorner.com/articles/game-intelligence-applied-2-centre-backs-playing-out-from-the-back', '2026-05-21', 'Luca Passarotti'],
+  ['Game Intelligence Applied: Analyzing Centre-Backs Defensive Behaviour', 'https://skillcorner.com/articles/game-intelligence-applied-analyzing-centre-backs-defensive-behaviour', '2026-05-07', 'Luca Passarotti'],
+];
+
+const verifiedIwf: Article[] = [
+  {
+    "id": "en-iwf-03",
+    "group": "en-iwf",
+    "source": "Inside World Football",
+    "author": "Paul Nicholson",
+    "title": "Inside Insight: Gianni reckons he is home and hosed. Is he?",
+    "url": "https://www.insideworldfootball.com/2026/10/26/inside-insight-gianni-reckons-he-is-home-and-hosed-is-he/",
+    "publishedAt": "2026-10-26",
+    "lang": "en",
+    "paywall": false,
+    "verifiedAt": "2026-12-04"
+  },
+  {
+    "id": "en-iwf-04",
+    "group": "en-iwf",
+    "source": "Inside World Football",
+    "author": "Paul Nicholson",
+    "title": "Now or never for FIFA Council",
+    "url": "https://www.insideworldfootball.com/2026/10/14/inside-insight-now-or-never-for-fifa-council/",
+    "publishedAt": "2026-10-14",
+    "lang": "en",
+    "paywall": false,
+    "verifiedAt": "2026-12-04"
+  },
+  {
+    "id": "en-iwf-05",
+    "group": "en-iwf",
+    "source": "Inside World Football",
+    "author": "Paul Nicholson",
+    "title": "Ted Lasso said ‘Believe’. He never had to deal with Infantino-speak",
+    "url": "https://www.insideworldfootball.com/2026/09/23/inside-insight-ted-lasso-said-believe-he-never-had-to-deal-with-infantino-speak/",
+    "publishedAt": "2026-09-23",
+    "lang": "en",
+    "paywall": false,
+    "verifiedAt": "2026-12-04"
+  },
+  {
+    "id": "en-iwf-06",
+    "group": "en-iwf",
+    "source": "Inside World Football",
+    "author": "Paul Nicholson",
+    "title": "Infantino continues to evade the ‘law’ – FIFA’s and the USA’s",
+    "url": "https://www.insideworldfootball.com/2026/09/14/analysis-infantino-continues-to-evade-the-law-fifas-and-the-usas/",
+    "publishedAt": "2026-09-14",
+    "lang": "en",
+    "paywall": false,
+    "verifiedAt": "2026-12-04"
+  },
+  {
+    "id": "en-iwf-07",
+    "group": "en-iwf",
+    "source": "Inside World Football",
+    "author": "Paul Nicholson",
+    "title": "20 questions the CFU presidents should ask Infantino on behalf of the rest of the world this weekend",
+    "url": "https://www.insideworldfootball.com/2026/08/21/comment-20-questions-the-cfu-presidents-should-ask-infantino-on-behalf-of-the-rest-of-the-world-this-weekend/",
+    "publishedAt": "2026-08-21",
+    "lang": "en",
+    "paywall": false,
+    "verifiedAt": "2026-12-04"
+  },
+  {
+    "id": "en-iwf-08",
+    "group": "en-iwf",
+    "source": "Inside World Football",
+    "author": "Paul Nicholson",
+    "title": "I’m sorry… but I’m not really. Infantino’s apology is as hollow as his good intentions",
+    "url": "https://www.insideworldfootball.com/2026/08/07/comment-im-sorry-but-im-not-really-infantinos-apology-is-as-hollow-as-his-good-intentions/",
+    "publishedAt": "2026-08-07",
+    "lang": "en",
+    "paywall": false,
+    "verifiedAt": "2026-12-04"
+  },
+  {
+    "id": "en-iwf-09",
+    "group": "en-iwf",
+    "source": "Inside World Football",
+    "author": "James Dostoyevsky",
+    "title": "The Art of the Kneel",
+    "url": "https://www.insideworldfootball.com/2026/08/06/james-dostoyevsky-the-art-of-the-kneel/",
+    "publishedAt": "2026-08-06",
+    "lang": "en",
+    "paywall": false,
+    "verifiedAt": "2026-12-04"
+  },
+  {
+    "id": "en-iwf-10",
+    "group": "en-iwf",
+    "source": "Inside World Football",
+    "author": "Andrew Warshaw",
+    "title": "Infantino’s 10-year journey from hero to zero",
+    "url": "https://www.insideworldfootball.com/2026/07/31/andrew-warshaw-infantinos-10-year-journey-from-hero-to-zero/",
+    "publishedAt": "2026-07-31",
+    "lang": "en",
+    "paywall": false,
+    "verifiedAt": "2026-12-04"
+  },
+  {
+    "id": "en-iwf-11",
+    "group": "en-iwf",
+    "source": "Inside World Football",
+    "author": "Nick Webster",
+    "title": "Opinion: World Cup half-time concert shows rules don’t matter to FIFA",
+    "url": "https://www.insideworldfootball.com/2026/07/16/half-time-concert-breaks-fifa-rules-nick-webster/",
+    "publishedAt": "2026-07-16",
+    "lang": "en",
+    "paywall": false,
+    "verifiedAt": "2026-12-04"
+  },
+  {
+    "id": "en-iwf-12",
+    "group": "en-iwf",
+    "source": "Inside World Football",
+    "author": "James Dostoyevsky",
+    "title": "‘Instead of kicking balls, FIFA is now sucking them’",
+    "url": "https://www.insideworldfootball.com/2025/12/10/op-ed-instead-kicking-balls-fifa-now-sucking/",
+    "publishedAt": "2025-12-10",
+    "lang": "en",
+    "paywall": false,
+    "verifiedAt": "2026-12-04"
+  },
+  {
+    "id": "en-iwf-13",
+    "group": "en-iwf",
+    "source": "Inside World Football",
+    "author": "Paul Nicholson",
+    "title": "Sketch: World Cup draw gets the ball rolling",
+    "url": "https://www.insideworldfootball.com/2025/12/08/sketch-world-cup-draw-gets-ball-rolling/",
+    "publishedAt": "2025-12-08",
+    "lang": "en",
+    "paywall": false,
+    "verifiedAt": "2026-12-04"
+  },
+  {
+    "id": "en-iwf-14",
+    "group": "en-iwf",
+    "source": "Inside World Football",
+    "author": "Nick Webster",
+    "title": "Alexander-Arnold mural defaced prior to Liverpool’s UCL clash with Real Madrid",
+    "url": "https://www.insideworldfootball.com/2025/11/06/alexander-arnold-mural-defaced-prior-liverpools-ucl-clash-real-madrid/",
+    "publishedAt": "2025-11-06",
+    "lang": "en",
+    "paywall": false,
+    "verifiedAt": "2026-12-04"
+  },
+  {
+    "id": "en-iwf-15",
+    "group": "en-iwf",
+    "source": "Inside World Football",
+    "author": "James Dostoyevsky",
+    "title": "The past is like my arse, but is it really behind us? FIFA needs the guillotine",
+    "url": "https://www.insideworldfootball.com/2025/10/14/opinion-past-like-arse-really-behind-us-fifa-needs-guillotine/",
+    "publishedAt": "2025-10-14",
+    "lang": "en",
+    "paywall": false,
+    "verifiedAt": "2026-12-04"
+  },
+  {
+    "id": "en-iwf-16",
+    "group": "en-iwf",
+    "source": "Inside World Football",
+    "author": "Paul Nicholson",
+    "title": "All that glitters is not football gold",
+    "url": "https://www.insideworldfootball.com/2025/07/15/leader-glitters-not-football-gold/",
+    "publishedAt": "2025-07-15",
+    "lang": "en",
+    "paywall": false,
+    "verifiedAt": "2026-12-04"
+  },
+  {
+    "id": "en-iwf-17",
+    "group": "en-iwf",
+    "source": "Inside World Football",
+    "author": "Andrew Warshaw",
+    "title": "Class enemy Wenger’s comments highlight FIFA-UEFA disconnect",
+    "url": "https://www.insideworldfootball.com/2025/05/23/oped-class-enemy-wengers-comments-highlight-fifa-uefa-disconnect/",
+    "publishedAt": "2025-05-23",
+    "lang": "en",
+    "paywall": false,
+    "verifiedAt": "2026-12-04"
+  }
+];
+
+export const articlesEn: Article[] = [
+  ...verifiedIwf,
+  ...skillcorner.map(([title, url, publishedAt, author], i): Article => ({
+    id: `en-skc-${String(i + 1).padStart(2, '0')}`,
+    group: 'en-skc', source: 'SkillCorner', author, title, url, publishedAt,
+    lang: 'en', paywall: false, verifiedAt: '2026-12-04',
+  })),
+  {
+    id: 'en-iwf-01', group: 'en-iwf', source: 'Inside World Football', author: 'Matt Scott',
+    title: 'Matt Scott: What should football care of the child stars who fade?',
+    url: 'https://www.insideworldfootball.com/2014/04/09/matt-scott-what-should-football-care-of-the-child-stars-who-fade/',
+    publishedAt: '2014-04-09', lang: 'en', paywall: false, verifiedAt: '2026-12-04',
+  },
+  {
+    id: 'en-iwf-02', group: 'en-iwf', source: 'Inside World Football', author: 'Matt Scott',
+    title: 'Matt Scott: Greek football’s tragedy is a lesson for us all',
+    url: 'https://www.insideworldfootball.com/2015/05/03/matt-scott-greek-football-s-tragedy-is-a-lesson-for-us-all/',
+    publishedAt: '2015-05-03', lang: 'en', paywall: false, verifiedAt: '2026-12-04',
+  },
+  {
+    id: 'en-ath-list', group: 'en-ath', source: 'The Athletic', author: '목록에서 직접 선택',
+    title: '목록에서 골라 읽기 · The Athletic',
+    url: 'https://www.nytimes.com/athletic/football/',
+    publishedAt: '', lang: 'en', paywall: true, fallback: true,
+  },
+];

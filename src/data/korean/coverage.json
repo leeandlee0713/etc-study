@@ -1,0 +1,201 @@
+{
+  "verifiedAt": "2026-12-04",
+  "coverage": {
+    "vocabulary": {
+      "basic": 343,
+      "literary": 200,
+      "advancedSynonymBundles": 160,
+      "idioms": 200,
+      "total": 903,
+      "examplesPerEntry": 2
+    },
+    "logic": {
+      "theory": 81,
+      "originalQuestions": 170,
+      "verifiedPastExamQuestions": 0,
+      "verifiedPastExamReferences": 0,
+      "legacyQuestions": 42,
+      "authoredArgumentQuestions": 8,
+      "additionalBasicQuestions": 4,
+      "additionalLeetScenarios": 16,
+      "selectionCapacity": [
+        {
+          "difficulty": "기초",
+          "questions": 24,
+          "independentLearningItems": 20,
+          "maxItemsInOneSet": 20,
+          "fullSetsWithoutReusingLearningItem": 1
+        },
+        {
+          "difficulty": "PSAT형",
+          "questions": 122,
+          "independentLearningItems": 40,
+          "maxItemsInOneSet": 20,
+          "fullSetsWithoutReusingLearningItem": 2
+        },
+        {
+          "difficulty": "LEET형",
+          "questions": 24,
+          "independentLearningItems": 24,
+          "maxItemsInOneSet": 20,
+          "fullSetsWithoutReusingLearningItem": 1
+        }
+      ],
+      "constraintScenarios": 20,
+      "constraintQuestions": 100,
+      "questionsPerConstraintScenario": 5,
+      "optionCount": 5,
+      "perOptionExplanations": true
+    },
+    "pastExamStatus": "공식 자료 게시판과 원본 다운로드 주소는 확인했으나 원본 PDF의 문항 번호·본문을 검증하지 못했습니다. 기출 문항이나 연도·번호 연결을 만들지 않았으며 모든 수록 퀴즈는 자체 제작입니다.",
+    "notes": [
+      "기존 ko-word-1~50, ko-logic-1~42, ko-reasoning-1~42 ID를 유지합니다.",
+      "고급 유의어는 문맥상 가까운 말과 차이를 함께 제시합니다. 모든 문장에서 서로 바꿔 쓸 수 있다는 뜻은 아닙니다.",
+      "조건 문제 100개는 서로 다른 조건 시나리오 20개에서 가능한 구성·필연적 사실·불가능한 사실·추가 조건의 구성·추가 조건의 필연적 사실을 각각 묻습니다. 시나리오 수와 문항 수를 구분하여 보고합니다.",
+      "조건 시나리오는 가능한 모든 배열·선택을 열거하여 정답과 각 오답의 반례를 검산합니다.",
+      "한 세트에서는 scenarioId 또는 연결된 이론 ID가 같은 문항을 중복 출제하지 않습니다. 각 난이도별 독립 학습 항목 수와 재사용 없이 만들 수 있는 20문항 세트 수를 selectionCapacity에 따로 표시합니다."
+    ],
+    "puzzleDiagnostics": [
+      {
+        "scenario": "작은 영화제 상영 순서",
+        "validStates": 2,
+        "questions": 5
+      },
+      {
+        "scenario": "과학 체험 교실",
+        "validStates": 18,
+        "questions": 5
+      },
+      {
+        "scenario": "자료 공개 절차",
+        "validStates": 12,
+        "questions": 5
+      },
+      {
+        "scenario": "인문학 특강 순서",
+        "validStates": 5,
+        "questions": 5
+      },
+      {
+        "scenario": "전시실 안내 동선",
+        "validStates": 5,
+        "questions": 5
+      },
+      {
+        "scenario": "연구 인터뷰 일정",
+        "validStates": 12,
+        "questions": 5
+      },
+      {
+        "scenario": "합주 리허설 순서",
+        "validStates": 6,
+        "questions": 5
+      },
+      {
+        "scenario": "건축 모형 제작",
+        "validStates": 6,
+        "questions": 5
+      },
+      {
+        "scenario": "독서 모임 기획",
+        "validStates": 6,
+        "questions": 5
+      },
+      {
+        "scenario": "실험팀 구성",
+        "validStates": 6,
+        "questions": 5
+      },
+      {
+        "scenario": "도서관 예산 배정",
+        "validStates": 3,
+        "questions": 5
+      },
+      {
+        "scenario": "학습 행사 프로그램",
+        "validStates": 5,
+        "questions": 5
+      },
+      {
+        "scenario": "전시 작품 선택",
+        "validStates": 6,
+        "questions": 5
+      },
+      {
+        "scenario": "관측 센서 배치",
+        "validStates": 4,
+        "questions": 5
+      },
+      {
+        "scenario": "도시 연구 방문",
+        "validStates": 12,
+        "questions": 5
+      },
+      {
+        "scenario": "작은 잡지의 특집",
+        "validStates": 5,
+        "questions": 5
+      },
+      {
+        "scenario": "편집팀 담당",
+        "validStates": 6,
+        "questions": 5
+      },
+      {
+        "scenario": "연구실 배정",
+        "validStates": 6,
+        "questions": 5
+      },
+      {
+        "scenario": "음악 동아리 악기",
+        "validStates": 8,
+        "questions": 5
+      },
+      {
+        "scenario": "책 선물 연결",
+        "validStates": 2,
+        "questions": 5
+      }
+    ]
+  },
+  "checks": {
+    "topicCount": 984,
+    "questionCount": 170,
+    "twoDistinctExamplesPerWord": true,
+    "fiveOptionsPerQuestion": true,
+    "fiveRationalesPerQuestion": true,
+    "wordsWithAdditionalAcceptedAnswers": 211,
+    "logicReferencesValid": true,
+    "duplicateTopicIds": 0,
+    "duplicateQuestionIds": 0,
+    "duplicateTopicTitles": 0,
+    "errors": [],
+    "duplicateQuestionPrompts": 0
+  },
+  "setSelectionAudit": [
+    {
+      "difficulty": "기초",
+      "authoredQuestions": 24,
+      "distinctLearningItems": 20,
+      "seedTrials": 100,
+      "failures": [],
+      "passed": true
+    },
+    {
+      "difficulty": "PSAT형",
+      "authoredQuestions": 122,
+      "distinctLearningItems": 40,
+      "seedTrials": 100,
+      "failures": [],
+      "passed": true
+    },
+    {
+      "difficulty": "LEET형",
+      "authoredQuestions": 24,
+      "distinctLearningItems": 24,
+      "seedTrials": 100,
+      "failures": [],
+      "passed": true
+    }
+  ]
+}

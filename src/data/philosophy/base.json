@@ -1,0 +1,2558 @@
+[
+  {
+    "id": "phi-movement-1",
+    "subject": "philosophy",
+    "section": "시대별 철학사조",
+    "group": "고대",
+    "era": "고대",
+    "title": "고대 자연철학",
+    "level": 1,
+    "kind": "movement",
+    "summary": "신화만으로 설명하던 자연을 원리와 논증으로 이해하려는 탐구.",
+    "explanation": [
+      "신화만으로 설명하던 자연을 원리와 논증으로 이해하려는 탐구.",
+      "탈레스 등 초기 그리스 사상가들은 만물의 바탕이 무엇인지 물었습니다. 모든 답이 오늘날 과학과 같지는 않지만 자연 안에서 설명을 찾으려는 시도가 중요합니다.",
+      "당시의 주장과 현대의 과학적 결론을 동일시하지 말고 어떤 질문 방식이 새로웠는지 보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘고대 자연철학’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-movement-2",
+    "subject": "philosophy",
+    "section": "시대별 철학사조",
+    "group": "고대",
+    "era": "고대",
+    "title": "소피스트의 탐구",
+    "level": 2,
+    "kind": "movement",
+    "summary": "언어·설득·관습의 차이를 살피며 인간 사회의 규칙을 묻는 흐름.",
+    "explanation": [
+      "언어·설득·관습의 차이를 살피며 인간 사회의 규칙을 묻는 흐름.",
+      "도시마다 법과 관습이 다른 현실은 자연과 관습의 구분을 낳았습니다. 소피스트들은 한 가지 동일한 학설을 가진 집단이 아니었습니다.",
+      "상대주의에 대한 논쟁과 시민에게 필요한 말하기 교육을 함께 살펴야 합니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘소피스트의 탐구’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-movement-3",
+    "subject": "philosophy",
+    "section": "시대별 철학사조",
+    "group": "고대",
+    "era": "고대",
+    "title": "플라톤주의",
+    "level": 2,
+    "kind": "movement",
+    "summary": "감각으로 변하는 것 너머에서 참된 앎의 기준을 찾는 전통.",
+    "explanation": [
+      "감각으로 변하는 것 너머에서 참된 앎의 기준을 찾는 전통.",
+      "눈에 보이는 여러 아름다운 것과 아름다움 자체를 구별합니다. 개별 사례를 넘어선 개념을 어떻게 아는지가 핵심 질문입니다.",
+      "동굴의 비유는 익숙한 인식이 전부라고 믿지 말라는 문제를 던집니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy · Plato",
+        "url": "https://plato.stanford.edu/entries/plato/"
+      },
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘플라톤주의’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-movement-4",
+    "subject": "philosophy",
+    "section": "시대별 철학사조",
+    "group": "고대",
+    "era": "고대",
+    "title": "아리스토텔레스의 철학",
+    "level": 2,
+    "kind": "movement",
+    "summary": "구체적 존재를 관찰하고 원인·목적·좋은 삶을 체계적으로 설명하는 전통.",
+    "explanation": [
+      "구체적 존재를 관찰하고 원인·목적·좋은 삶을 체계적으로 설명하는 전통.",
+      "생물과 정치 공동체처럼 다양한 대상을 분류하고 비교했습니다. 행복은 순간적 기분만이 아니라 덕을 발휘하며 살아가는 활동과 연결됩니다.",
+      "플라톤과의 차이를 단순한 이상 대 현실로 줄이지 말고 개념과 개별 존재의 관계로 읽어 보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘아리스토텔레스의 철학’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-movement-5",
+    "subject": "philosophy",
+    "section": "시대별 철학사조",
+    "group": "고대",
+    "era": "고대",
+    "title": "스토아학파",
+    "level": 2,
+    "kind": "movement",
+    "summary": "통제할 수 있는 판단과 태도를 다듬어 이성에 맞게 살자는 철학.",
+    "explanation": [
+      "통제할 수 있는 판단과 태도를 다듬어 이성에 맞게 살자는 철학.",
+      "외부 성과를 모두 마음대로 바꿀 수 없지만 반응과 선택은 성찰할 수 있다고 봅니다. 인간의 연결과 공동체적 의무도 중요하게 여겼습니다.",
+      "감정을 억누르고 무관심하라는 처방으로만 읽으면 덕과 책임의 논의를 놓칩니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘스토아학파’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-movement-6",
+    "subject": "philosophy",
+    "section": "시대별 철학사조",
+    "group": "고대",
+    "era": "고대",
+    "title": "에피쿠로스학파",
+    "level": 2,
+    "kind": "movement",
+    "summary": "헛된 두려움과 과도한 욕망을 덜어 평온한 삶을 찾는 철학.",
+    "explanation": [
+      "헛된 두려움과 과도한 욕망을 덜어 평온한 삶을 찾는 철학.",
+      "쾌락을 중요하게 보았지만 끝없는 자극의 추구와는 달랐습니다. 몸의 고통과 마음의 불안을 줄이고 우정을 지키는 삶을 강조했습니다.",
+      "지금의 큰 즐거움이 나중의 큰 괴로움을 낳는지도 따져 봅니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘에피쿠로스학파’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-movement-7",
+    "subject": "philosophy",
+    "section": "시대별 철학사조",
+    "group": "고대",
+    "era": "고대",
+    "title": "고대 회의주의",
+    "level": 3,
+    "kind": "movement",
+    "summary": "확실하다고 여기는 판단의 근거를 검토하고 성급한 단정을 멈추는 흐름.",
+    "explanation": [
+      "확실하다고 여기는 판단의 근거를 검토하고 성급한 단정을 멈추는 흐름.",
+      "피론주의는 대립하는 근거가 팽팽할 때 판단을 유보하는 태도를 강조했습니다. 모든 것이 거짓이라는 확정적 주장과는 구분됩니다.",
+      "의심은 탐구를 멈추기 위한 핑계인지 더 신중하게 보기 위한 태도인지 구별해야 합니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘고대 회의주의’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-movement-8",
+    "subject": "philosophy",
+    "section": "시대별 철학사조",
+    "group": "고대 동아시아",
+    "era": "고대 동아시아",
+    "title": "유가",
+    "level": 1,
+    "kind": "movement",
+    "summary": "관계 속에서 인격을 기르고 예와 책임을 실천하는 전통.",
+    "explanation": [
+      "관계 속에서 인격을 기르고 예와 책임을 실천하는 전통.",
+      "공자는 인과 예를 통해 사람과 공동체가 함께 좋아지는 길을 물었습니다. 맹자·순자 등 후대 사상가들은 인간 본성에 서로 다른 설명을 내놓았습니다.",
+      "유가를 복종만을 요구하는 하나의 주장으로 묶지 말고 권력자의 도덕적 책임도 함께 읽습니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘유가’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-movement-9",
+    "subject": "philosophy",
+    "section": "시대별 철학사조",
+    "group": "고대 동아시아",
+    "era": "고대 동아시아",
+    "title": "도가",
+    "level": 2,
+    "kind": "movement",
+    "summary": "억지로 지배하고 구분하려는 태도를 돌아보며 자연스러운 삶을 탐구하는 전통.",
+    "explanation": [
+      "억지로 지배하고 구분하려는 태도를 돌아보며 자연스러운 삶을 탐구하는 전통.",
+      "노자와 장자에 연결되는 문헌은 도·무위·관점의 한계를 묻습니다. 무위는 아무 일도 하지 않는 무기력과 같지 않습니다.",
+      "상황의 흐름을 이해하지 않고 의지만 강요하는 일이 어떤 결과를 낳는지 생각해 보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘도가’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-movement-10",
+    "subject": "philosophy",
+    "section": "시대별 철학사조",
+    "group": "고대 인도·동아시아",
+    "era": "고대 인도·동아시아",
+    "title": "불교철학",
+    "level": 2,
+    "kind": "movement",
+    "summary": "고통이 생기는 조건을 살피고 집착을 줄이며 지혜와 자비를 기르는 전통.",
+    "explanation": [
+      "고통이 생기는 조건을 살피고 집착을 줄이며 지혜와 자비를 기르는 전통.",
+      "무상·무아·연기 같은 개념은 존재가 변하고 서로 의존함을 설명합니다. 불교 안에도 다양한 학파와 해석이 있습니다.",
+      "무아는 아무것도 없다는 뜻이라기보다 변하지 않는 독립적 자아라는 관념을 다시 묻는 말입니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘불교철학’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-movement-11",
+    "subject": "philosophy",
+    "section": "시대별 철학사조",
+    "group": "중세",
+    "era": "중세",
+    "title": "스콜라철학",
+    "level": 2,
+    "kind": "movement",
+    "summary": "신앙과 이성의 관계를 논증과 토론으로 체계화하려는 중세 학문.",
+    "explanation": [
+      "신앙과 이성의 관계를 논증과 토론으로 체계화하려는 중세 학문.",
+      "대학과 종교 교육의 맥락에서 신·존재·보편 개념을 논했습니다. 토마스 아퀴나스는 아리스토텔레스 철학을 기독교 사유와 연결했습니다.",
+      "중세 철학을 생각이 멈춘 시기로 보지 말고 논증 규칙과 번역 교류의 발전을 살펴봅니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘스콜라철학’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-movement-12",
+    "subject": "philosophy",
+    "section": "시대별 철학사조",
+    "group": "중세",
+    "era": "중세",
+    "title": "이슬람 철학",
+    "level": 2,
+    "kind": "movement",
+    "summary": "그리스 철학과 종교적 전통을 대화시키며 존재·앎·정치를 탐구한 다양한 흐름.",
+    "explanation": [
+      "그리스 철학과 종교적 전통을 대화시키며 존재·앎·정치를 탐구한 다양한 흐름.",
+      "이븐 시나와 이븐 루시드 등은 고전 문헌을 단순 보관한 것이 아니라 새 논증을 발전시켰습니다. 번역과 지적 교류는 유럽 철학에도 큰 영향을 주었습니다.",
+      "종교·지역·언어의 다양성을 하나의 동일한 학설로 축소하지 않습니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘이슬람 철학’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-movement-13",
+    "subject": "philosophy",
+    "section": "시대별 철학사조",
+    "group": "중세·근세 동아시아",
+    "era": "중세·근세 동아시아",
+    "title": "성리학",
+    "level": 2,
+    "kind": "movement",
+    "summary": "인간의 수양과 세계의 질서를 이·기 등의 개념으로 설명한 유학의 발전.",
+    "explanation": [
+      "인간의 수양과 세계의 질서를 이·기 등의 개념으로 설명한 유학의 발전.",
+      "주희의 체계와 조선의 이황·이이 논쟁이 대표적입니다. 마음과 감정의 작용을 일상 수양과 정치 질서에 연결했습니다.",
+      "이와 기를 단순히 정신과 물질로 일대일 번역하면 놓치는 의미가 있습니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy · Korean Philosophy",
+        "url": "https://plato.stanford.edu/entries/korean-philosophy/"
+      },
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘성리학’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-movement-14",
+    "subject": "philosophy",
+    "section": "시대별 철학사조",
+    "group": "근대",
+    "era": "근대",
+    "title": "합리론",
+    "level": 2,
+    "kind": "movement",
+    "summary": "지식의 기초와 정당화에서 이성의 역할을 강하게 강조한 흐름.",
+    "explanation": [
+      "지식의 기초와 정당화에서 이성의 역할을 강하게 강조한 흐름.",
+      "데카르트·스피노자·라이프니츠가 대표적으로 논의됩니다. 수학적 확실성과 선천적 원리가 경험의 불안정성을 어떻게 넘는지가 중요한 물음입니다.",
+      "합리론자가 경험을 전혀 사용하지 않았다는 뜻은 아닙니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘합리론’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-movement-15",
+    "subject": "philosophy",
+    "section": "시대별 철학사조",
+    "group": "근대",
+    "era": "근대",
+    "title": "경험론",
+    "level": 2,
+    "kind": "movement",
+    "summary": "지식의 재료나 근거에서 경험을 중요하게 보는 흐름.",
+    "explanation": [
+      "지식의 재료나 근거에서 경험을 중요하게 보는 흐름.",
+      "로크와 흄은 인간의 관념과 지식이 어떻게 생기는지 조사했습니다. 경험에 나타나지 않는 필연적 연결을 어떻게 안다고 할 수 있는지도 문제 삼았습니다.",
+      "합리론과의 구분은 공부를 돕는 틀이며 각 철학자의 차이를 모두 지우지는 못합니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘경험론’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-movement-16",
+    "subject": "philosophy",
+    "section": "시대별 철학사조",
+    "group": "근대",
+    "era": "근대",
+    "title": "계몽사상",
+    "level": 2,
+    "kind": "movement",
+    "summary": "전통과 권위를 비판적으로 검토하고 이성과 공적 토론을 중시한 흐름.",
+    "explanation": [
+      "전통과 권위를 비판적으로 검토하고 이성과 공적 토론을 중시한 흐름.",
+      "교육·정치·종교의 여러 영역에서 개인이 스스로 판단할 능력을 물었습니다. 당시의 자유 주장에는 여성과 식민지 주민을 배제한 한계도 있었습니다.",
+      "이념의 약속과 실제 역사 속 적용 범위를 함께 살펴봅니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘계몽사상’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-movement-17",
+    "subject": "philosophy",
+    "section": "시대별 철학사조",
+    "group": "근대",
+    "era": "근대",
+    "title": "독일 관념론",
+    "level": 3,
+    "kind": "movement",
+    "summary": "주체와 세계의 관계, 자유와 역사적 이성의 전개를 탐구한 전통.",
+    "explanation": [
+      "주체와 세계의 관계, 자유와 역사적 이성의 전개를 탐구한 전통.",
+      "칸트 이후 피히테·셸링·헤겔이 서로 다른 체계를 만들었습니다. 관념론은 눈앞의 현실이 전혀 존재하지 않는다는 단순한 주장과 다릅니다.",
+      "인간이 세계를 이해하는 조건과 현실 자체의 관계를 구분해 읽습니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘독일 관념론’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-movement-18",
+    "subject": "philosophy",
+    "section": "시대별 철학사조",
+    "group": "근대·현대",
+    "era": "근대·현대",
+    "title": "공리주의",
+    "level": 2,
+    "kind": "movement",
+    "summary": "행위나 제도의 결과가 가져오는 행복과 고통을 도덕 판단의 중심에 두는 전통.",
+    "explanation": [
+      "행위나 제도의 결과가 가져오는 행복과 고통을 도덕 판단의 중심에 두는 전통.",
+      "벤담과 밀은 사회 전체의 복리를 중요하게 보았습니다. 누구의 행복을 어떻게 비교하며 소수의 권리를 어떻게 지킬지는 계속 논쟁됩니다.",
+      "다수에게 이익이면 어떤 수단도 괜찮다는 식으로 단순화하지 말고 규칙·권리 논쟁까지 봅니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘공리주의’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-movement-19",
+    "subject": "philosophy",
+    "section": "시대별 철학사조",
+    "group": "근대·현대",
+    "era": "근대·현대",
+    "title": "마르크스주의",
+    "level": 3,
+    "kind": "movement",
+    "summary": "노동·생산관계·계급을 통해 사회의 구조와 변화를 분석하는 전통.",
+    "explanation": [
+      "노동·생산관계·계급을 통해 사회의 구조와 변화를 분석하는 전통.",
+      "마르크스는 자본주의의 생산 방식과 그 안의 갈등을 비판적으로 분석했습니다. 후대 마르크스주의는 정치·문화·철학에서 여러 방향으로 나뉩니다.",
+      "사상가의 분석, 후대의 해석, 실제 국가 체제를 구분하여 평가합니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘마르크스주의’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-movement-20",
+    "subject": "philosophy",
+    "section": "시대별 철학사조",
+    "group": "현대",
+    "era": "현대",
+    "title": "실용주의",
+    "level": 2,
+    "kind": "movement",
+    "summary": "생각의 의미와 진리 탐구를 실제 경험·행동·문제 해결과 연결하는 전통.",
+    "explanation": [
+      "생각의 의미와 진리 탐구를 실제 경험·행동·문제 해결과 연결하는 전통.",
+      "퍼스·제임스·듀이가 서로 다른 방식으로 발전시켰습니다. 당장 편리한 거짓말을 진리로 삼자는 뜻은 아닙니다.",
+      "주장이 경험에서 어떤 차이를 만들며 공동 탐구 속에서 어떻게 수정되는지 묻습니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘실용주의’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-movement-21",
+    "subject": "philosophy",
+    "section": "시대별 철학사조",
+    "group": "현대",
+    "era": "현대",
+    "title": "현상학",
+    "level": 3,
+    "kind": "movement",
+    "summary": "경험에 대상이 어떻게 나타나는지를 세밀하게 기술하는 철학적 방법.",
+    "explanation": [
+      "경험에 대상이 어떻게 나타나는지를 세밀하게 기술하는 철학적 방법.",
+      "후설은 당연하게 여긴 가정을 잠시 괄호에 넣고 경험의 구조를 살폈습니다. 생각과 지각은 늘 무엇인가를 향한다는 지향성이 핵심입니다.",
+      "객관적 사실을 무시하기보다 그것을 우리가 경험하는 방식의 조건을 살핍니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘현상학’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-movement-22",
+    "subject": "philosophy",
+    "section": "시대별 철학사조",
+    "group": "현대",
+    "era": "현대",
+    "title": "실존주의",
+    "level": 2,
+    "kind": "movement",
+    "summary": "개인이 선택·책임·불안 속에서 자기 삶을 어떻게 살아가는지 묻는 흐름.",
+    "explanation": [
+      "개인이 선택·책임·불안 속에서 자기 삶을 어떻게 살아가는지 묻는 흐름.",
+      "키르케고르와 사르트르 등은 서로 다르지만 구체적인 개인의 실존을 중요하게 보았습니다. 자유는 쉬운 마음대로 하기보다 책임의 부담과 연결됩니다.",
+      "고정된 정답이 없다고 해서 다른 사람에 대한 책임까지 사라지는 것은 아닙니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘실존주의’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-movement-23",
+    "subject": "philosophy",
+    "section": "시대별 철학사조",
+    "group": "현대",
+    "era": "현대",
+    "title": "분석철학",
+    "level": 3,
+    "kind": "movement",
+    "summary": "명료한 논증과 언어·개념 분석을 중시하는 다양한 철학적 전통.",
+    "explanation": [
+      "명료한 논증과 언어·개념 분석을 중시하는 다양한 철학적 전통.",
+      "프레게·러셀·비트겐슈타인 등의 작업을 계기로 발전했습니다. 언어만 다루는 하나의 학설이 아니라 마음·과학·윤리 등 넓은 분야를 포함합니다.",
+      "주장의 용어를 분명히 정의하고 전제에서 결론이 나오는지 점검하는 훈련과 연결됩니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘분석철학’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-movement-24",
+    "subject": "philosophy",
+    "section": "시대별 철학사조",
+    "group": "현대",
+    "era": "현대",
+    "title": "비판이론",
+    "level": 3,
+    "kind": "movement",
+    "summary": "사회 제도와 지식 속의 지배 관계를 드러내고 해방의 가능성을 묻는 전통.",
+    "explanation": [
+      "사회 제도와 지식 속의 지배 관계를 드러내고 해방의 가능성을 묻는 전통.",
+      "프랑크푸르트학파는 경제뿐 아니라 문화·권위·도구적 이성을 비판했습니다. 비판이론 안에서도 세대와 연구 주제에 따른 차이가 큽니다.",
+      "무엇을 비판하는지뿐 아니라 어떤 근거로 더 나은 사회를 판단하는지도 물어야 합니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘비판이론’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-movement-25",
+    "subject": "philosophy",
+    "section": "시대별 철학사조",
+    "group": "현대",
+    "era": "현대",
+    "title": "페미니즘 철학",
+    "level": 3,
+    "kind": "movement",
+    "summary": "성별에 따른 권력과 경험의 차이가 지식·윤리·정치를 어떻게 바꾸는지 묻는 탐구.",
+    "explanation": [
+      "성별에 따른 권력과 경험의 차이가 지식·윤리·정치를 어떻게 바꾸는지 묻는 탐구.",
+      "보부아르 이후 여러 전통은 여성의 경험을 하나로 묶지 않고 계급·인종 등과의 관계도 검토했습니다. 생물학과 사회적 제도의 관계 역시 논쟁 대상입니다.",
+      "누구의 경험이 보편적인 것으로 취급되었는지 돌아보는 일이 중요합니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘페미니즘 철학’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-movement-26",
+    "subject": "philosophy",
+    "section": "시대별 철학사조",
+    "group": "현대",
+    "era": "현대",
+    "title": "환경윤리",
+    "level": 3,
+    "kind": "movement",
+    "summary": "자연·동물·미래 세대에 대한 인간의 도덕적 책임을 묻는 분야.",
+    "explanation": [
+      "자연·동물·미래 세대에 대한 인간의 도덕적 책임을 묻는 분야.",
+      "경제적 이익만으로 환경의 가치를 설명할 수 있는지 논의합니다. 생태계 전체와 개별 생명 중 무엇을 보호 기준으로 삼을지도 쟁점입니다.",
+      "같은 보호 정책을 지지해도 인간의 이익 때문인지 자연의 고유 가치 때문인지 이유는 다를 수 있습니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘환경윤리’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-person-1",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "고대",
+    "era": "고대",
+    "title": "소크라테스",
+    "level": 1,
+    "kind": "person",
+    "summary": "문답으로 삶의 기준을 검토한 아테네 철학자. 스스로 안다고 믿는 것을 다시 묻는 태도를 보여 준다.",
+    "explanation": [
+      "문답으로 삶의 기준을 검토한 아테네 철학자. 스스로 안다고 믿는 것을 다시 묻는 태도를 보여 준다.",
+      "그 자신이 남긴 저술보다 플라톤·크세노폰 등 다른 이들의 기록을 통해 알려집니다. 같은 인물의 모습도 기록자에 따라 다를 수 있습니다.",
+      "정의나 용기 같은 말의 뜻을 질문하면서 상대의 믿음 속 모순을 드러냈습니다. 답을 빨리 외우기보다 이유를 검토하는 대화가 핵심입니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "소크라테스의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-2",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "고대",
+    "era": "고대",
+    "title": "플라톤",
+    "level": 2,
+    "kind": "person",
+    "summary": "이데아·정의·교육을 탐구하고 아카데메이아를 세운 고대 그리스 철학자.",
+    "explanation": [
+      "이데아·정의·교육을 탐구하고 아카데메이아를 세운 고대 그리스 철학자.",
+      "대화편을 통해 여러 인물의 주장을 부딪치게 합니다. 작품 속 특정 인물의 모든 말을 곧바로 저자 자신의 최종 주장으로 읽지 않는 주의가 필요합니다.",
+      "감각적 사례와 변하지 않는 기준의 관계를 묻습니다. 『국가』의 동굴 비유는 앎과 교육, 공동체의 책임을 함께 생각하게 합니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy · Plato",
+        "url": "https://plato.stanford.edu/entries/plato/"
+      },
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "플라톤의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-3",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "고대",
+    "era": "고대",
+    "title": "아리스토텔레스",
+    "level": 2,
+    "kind": "person",
+    "summary": "덕·중용·논리학을 체계화한 철학자. 플라톤에게 배웠으며 리케이온에서 연구했다.",
+    "explanation": [
+      "덕·중용·논리학을 체계화한 철학자. 플라톤에게 배웠으며 리케이온에서 연구했다.",
+      "생물·정치·시·논리 등 다양한 분야를 탐구했습니다. 개별 사례의 관찰과 분류를 넓은 설명 체계와 연결했습니다.",
+      "중용은 모든 상황에서 숫자상 가운데를 택하라는 뜻이 아닙니다. 상황에 맞는 이유와 방식으로 감정과 행동을 조절하는 덕을 말합니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "아리스토텔레스의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-4",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "고대 동아시아",
+    "era": "고대 동아시아",
+    "title": "공자",
+    "level": 1,
+    "kind": "person",
+    "summary": "인과 예를 통해 사람다운 관계를 추구한 사상가. 교육과 정치의 도덕적 책임을 강조했다.",
+    "explanation": [
+      "인과 예를 통해 사람다운 관계를 추구한 사상가. 교육과 정치의 도덕적 책임을 강조했다.",
+      "전통적으로 기원전 551~479년에 살았다고 전해집니다. 『논어』는 공자의 말과 대화를 후대에 전한 자료여서 성립 과정도 살펴야 합니다.",
+      "인은 타인을 배려하고 자신을 다듬는 실천과 관련됩니다. 예는 겉으로 보이는 형식만이 아니라 관계를 익히는 문화적 행동 양식입니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy · Confucius",
+        "url": "https://plato.stanford.edu/entries/confucius/"
+      },
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "공자의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-5",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "고대 동아시아",
+    "era": "고대 동아시아",
+    "title": "맹자",
+    "level": 2,
+    "kind": "person",
+    "summary": "선한 마음의 싹을 기를 수 있다고 본 유학자. 통치자의 민생 책임을 강조했다.",
+    "explanation": [
+      "선한 마음의 싹을 기를 수 있다고 본 유학자. 통치자의 민생 책임을 강조했다.",
+      "전쟁이 잦던 전국시대에 여러 군주에게 정치적 조언을 했습니다. 백성의 생계와 도덕적 삶의 조건을 연결했습니다.",
+      "성선설은 사람이 아무 노력 없이 늘 착하다는 주장이 아닙니다. 측은해하는 마음 같은 가능성을 돌보고 확장해야 한다는 뜻을 담습니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "맹자의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-6",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "고대 동아시아",
+    "era": "고대 동아시아",
+    "title": "순자",
+    "level": 2,
+    "kind": "person",
+    "summary": "인간의 욕망을 교육·예·제도로 다듬어야 한다고 본 유학자.",
+    "explanation": [
+      "인간의 욕망을 교육·예·제도로 다듬어야 한다고 본 유학자.",
+      "전국시대 말기의 질서 문제에 응답하며 학습과 인위적 노력을 강조했습니다. 인간이 변화할 수 없다고 본 사상가는 아닙니다.",
+      "성악설에서 악은 태어난 사람이 모두 범죄자라는 의미가 아닙니다. 조절되지 않은 욕망이 충돌하기에 배움과 규범이 필요하다는 설명입니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "순자의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-7",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "고대 동아시아",
+    "era": "고대 동아시아",
+    "title": "장자",
+    "level": 2,
+    "kind": "person",
+    "summary": "관점의 한계와 자유로운 삶을 이야기와 우화로 탐구한 도가 사상가.",
+    "explanation": [
+      "관점의 한계와 자유로운 삶을 이야기와 우화로 탐구한 도가 사상가.",
+      "『장자』에는 여러 층위의 글이 있어 모든 부분을 한 사람이 같은 시기에 썼다고 단정하지 않습니다. 꿈과 변화에 관한 우화가 널리 알려져 있습니다.",
+      "서로 다른 입장에서 무엇을 당연하게 여기는지 돌아보게 합니다. 모든 판단이 똑같이 옳다는 결론보다 고정된 기준의 한계를 묻는 데 주목하세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "장자의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-8",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "고대 인도",
+    "era": "고대 인도",
+    "title": "붓다",
+    "level": 2,
+    "kind": "person",
+    "summary": "고통과 집착, 해탈의 길을 탐구한 불교의 출발점이 된 스승.",
+    "explanation": [
+      "고통과 집착, 해탈의 길을 탐구한 불교의 출발점이 된 스승.",
+      "역사적 생몰연대에는 학설 차이가 있어 하나의 정확한 연도로 외우기보다 고대 인도라는 맥락을 익힙니다. 가르침은 오랜 구전과 편집을 거쳐 전해졌습니다.",
+      "사성제는 고통·원인·소멸·길이라는 구조로 문제를 살핍니다. 실천 없는 지식 축적보다 생활 속 집착과 행동을 관찰하는 일이 중요합니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "붓다의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-9",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "고대",
+    "era": "고대",
+    "title": "에피쿠로스",
+    "level": 2,
+    "kind": "person",
+    "summary": "평온과 우정을 중시한 철학자. 아테네의 정원 공동체에서 소박한 즐거움을 가르쳤다.",
+    "explanation": [
+      "평온과 우정을 중시한 철학자. 아테네의 정원 공동체에서 소박한 즐거움을 가르쳤다.",
+      "끝없는 사치보다 필요한 욕구를 구분하는 삶을 강조했습니다. 두려움과 고통을 줄이는 것이 즐거움의 중요한 모습이라고 보았습니다.",
+      "죽음에 대한 공포를 논증으로 검토했습니다. 쾌락이라는 말이 곧 충동적인 소비를 뜻하지 않는다는 점이 핵심입니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "에피쿠로스의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-10",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "고대 로마",
+    "era": "고대 로마",
+    "title": "에픽테토스",
+    "level": 2,
+    "kind": "person",
+    "summary": "우리에게 달린 판단과 그렇지 않은 외부 조건을 구별한 스토아 철학자. 노예 신분을 거친 삶으로도 알려졌다.",
+    "explanation": [
+      "우리에게 달린 판단과 그렇지 않은 외부 조건을 구별한 스토아 철학자. 노예 신분을 거친 삶으로도 알려졌다.",
+      "그의 가르침은 제자 아리아노스의 기록을 통해 전해집니다. 사회적 조건이 어려워도 어떻게 자기 판단을 단련할 수 있는지 물었습니다.",
+      "경기 결과 전체를 통제할 수 없지만 준비와 반응에는 책임질 수 있다는 식으로 적용할 수 있습니다. 외부의 부당함을 방치하라는 말로 단순화하지 않습니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "에픽테토스의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-11",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "중세",
+    "era": "중세",
+    "title": "아우구스티누스",
+    "level": 2,
+    "kind": "person",
+    "summary": "기억·시간·의지와 신앙을 깊이 성찰한 북아프리카 출신 철학자이자 주교.",
+    "explanation": [
+      "기억·시간·의지와 신앙을 깊이 성찰한 북아프리카 출신 철학자이자 주교.",
+      "『고백록』은 개인의 삶을 돌아보면서 앎과 믿음의 문제를 묻습니다. 고대 철학과 기독교 사유 사이의 중요한 연결점입니다.",
+      "시간을 과거·현재·미래의 단순한 물건처럼 다루기 어렵다는 문제를 제기했습니다. 기억과 기대가 인간의 경험 속에서 어떤 일을 하는지 살펴보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "아우구스티누스의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-12",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "중세",
+    "era": "중세",
+    "title": "이븐 시나",
+    "level": 3,
+    "kind": "person",
+    "summary": "존재와 본질을 구분하고 의학에도 기여한 이슬람권 철학자. 서양에서는 아비센나로 알려졌다.",
+    "explanation": [
+      "존재와 본질을 구분하고 의학에도 기여한 이슬람권 철학자. 서양에서는 아비센나로 알려졌다.",
+      "철학·의학·자연학을 넓게 연구했으며 후대의 이슬람 철학과 유럽 스콜라철학에 영향을 주었습니다.",
+      "어떤 것이 무엇인지를 설명하는 본질과 실제로 있다는 존재를 구분합니다. 머릿속에서 정의할 수 있다는 것과 현실에 존재한다는 것은 같지 않습니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "이븐 시나의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-13",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "중세",
+    "era": "중세",
+    "title": "토마스 아퀴나스",
+    "level": 3,
+    "kind": "person",
+    "summary": "이성과 신앙의 관계를 논증으로 정리한 철학자·신학자. 아리스토텔레스의 사상을 적극적으로 검토했다.",
+    "explanation": [
+      "이성과 신앙의 관계를 논증으로 정리한 철학자·신학자. 아리스토텔레스의 사상을 적극적으로 검토했다.",
+      "중세 대학 문화와 번역된 고전이 배경입니다. 믿음과 이성의 역할을 무조건 같게 보지도, 전혀 무관하다고 보지도 않았습니다.",
+      "어떤 주장은 자연적 이성으로 탐구할 수 있고 다른 영역은 계시에 의존한다고 설명했습니다. 주장마다 근거의 종류를 구별하는 연습과 연결됩니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "토마스 아퀴나스의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-14",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "중세 동아시아",
+    "era": "중세 동아시아",
+    "title": "주희",
+    "level": 3,
+    "kind": "person",
+    "summary": "이·기·격물치지를 체계화한 성리학자. 독서와 생활의 수양을 연결했다.",
+    "explanation": [
+      "이·기·격물치지를 체계화한 성리학자. 독서와 생활의 수양을 연결했다.",
+      "남송 시대에 유학 문헌을 해석하고 교육 활동을 했습니다. 그의 사서 주석은 동아시아 학문과 시험 제도에 오래 영향을 주었습니다.",
+      "격물치지는 사물과 일의 이치를 탐구해 앎을 넓히려는 수양과 연결됩니다. 현대 실험과학과 그대로 같은 뜻이라고 보지는 않습니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "주희의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-15",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "근세 조선",
+    "era": "근세 조선",
+    "title": "이황",
+    "level": 3,
+    "kind": "person",
+    "summary": "감정과 도덕의 근원을 성찰한 조선 성리학자. 경을 통한 수양을 강조했다.",
+    "explanation": [
+      "감정과 도덕의 근원을 성찰한 조선 성리학자. 경을 통한 수양을 강조했다.",
+      "서원 교육과 학문적 편지를 통해 생각을 발전시켰습니다. 기대승과의 사단칠정 논쟁은 인간 마음을 정교하게 설명하려는 노력입니다.",
+      "경은 흐트러진 마음을 가다듬고 사물과 행동을 진지하게 대하는 태도와 연결됩니다. 상대방을 무조건 긴장시키는 엄격함과는 구별해야 합니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy · Korean Philosophy",
+        "url": "https://plato.stanford.edu/entries/korean-philosophy/"
+      },
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "이황의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-16",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "근세 조선",
+    "era": "근세 조선",
+    "title": "이이",
+    "level": 3,
+    "kind": "person",
+    "summary": "이와 기의 관계를 논하고 제도 개혁을 중시한 조선 성리학자. 수양과 현실 정치를 함께 생각했다.",
+    "explanation": [
+      "이와 기의 관계를 논하고 제도 개혁을 중시한 조선 성리학자. 수양과 현실 정치를 함께 생각했다.",
+      "학문적 논의뿐 아니라 교육·경제·국방 등 통치의 과제를 다뤘습니다. 철학 개념이 실제 제도와 어떤 관계를 맺는지 보여 줍니다.",
+      "이황과의 차이는 단순히 한쪽은 정신, 한쪽은 물질이라는 구분으로 끝나지 않습니다. 마음과 감정이 어떻게 작동하는지 각각의 설명을 비교해야 합니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy · Korean Philosophy",
+        "url": "https://plato.stanford.edu/entries/korean-philosophy/"
+      },
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "이이의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-17",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "근대",
+    "era": "근대",
+    "title": "데카르트",
+    "level": 2,
+    "kind": "person",
+    "summary": "의심을 통해 확실한 지식의 출발점을 찾은 철학자. 수학과 자연철학에도 기여했다.",
+    "explanation": [
+      "의심을 통해 확실한 지식의 출발점을 찾은 철학자. 수학과 자연철학에도 기여했다.",
+      "감각과 익숙한 믿음을 체계적으로 의심하는 방법을 제안했습니다. 그 과정에서 의심하고 생각하는 자기 활동의 확실성을 탐구했습니다.",
+      "코기토는 자신감이나 긍정적 사고의 구호가 아닙니다. 무엇을 의심하더라도 의심하는 활동 자체는 부정하기 어렵다는 논증입니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "데카르트의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-18",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "근대",
+    "era": "근대",
+    "title": "스피노자",
+    "level": 3,
+    "kind": "person",
+    "summary": "신과 자연, 자유와 필연의 관계를 일관된 체계로 설명하려 한 철학자.",
+    "explanation": [
+      "신과 자연, 자유와 필연의 관계를 일관된 체계로 설명하려 한 철학자.",
+      "17세기 네덜란드에서 살며 종교적·정치적 권위와 갈등을 겪었습니다. 『에티카』는 정의와 명제의 형식으로 철학을 전개합니다.",
+      "자유를 아무 원인 없이 행동하는 능력보다 자기 행동의 원인과 필연성을 이해하는 것과 연결했습니다. 정서가 생기는 원인을 아는 일이 중요합니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "스피노자의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-19",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "근대",
+    "era": "근대",
+    "title": "존 로크",
+    "level": 2,
+    "kind": "person",
+    "summary": "경험과 관념의 형성, 권리와 정부의 정당성을 탐구한 철학자.",
+    "explanation": [
+      "경험과 관념의 형성, 권리와 정부의 정당성을 탐구한 철학자.",
+      "인간의 앎이 어디서 오고 어디까지 가능한지 물었습니다. 정치에서는 생명·자유·재산의 보호와 동의의 문제를 논했습니다.",
+      "백지설은 인간에게 어떤 능력도 없다는 뜻이 아닙니다. 특정 관념과 지식이 태어날 때 완성되어 있다는 주장을 비판한 것입니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "존 로크의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-20",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "근대",
+    "era": "근대",
+    "title": "데이비드 흄",
+    "level": 3,
+    "kind": "person",
+    "summary": "경험을 바탕으로 인과관계와 자아, 도덕 판단의 근거를 검토한 철학자.",
+    "explanation": [
+      "경험을 바탕으로 인과관계와 자아, 도덕 판단의 근거를 검토한 철학자.",
+      "반복해서 함께 일어나는 사건을 보아도 필연적 연결 자체를 눈으로 보는 것은 아니라고 지적했습니다.",
+      "미래가 과거와 비슷하리라는 기대를 이성만으로 어떻게 정당화할지 문제가 생깁니다. 이 비판은 과학을 포기하라는 말보다 그 근거를 돌아보게 합니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "데이비드 흄의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-21",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "근대",
+    "era": "근대",
+    "title": "임마누엘 칸트",
+    "level": 3,
+    "kind": "person",
+    "summary": "경험이 가능해지는 조건과 도덕적 자율성을 탐구한 철학자. 평생 쾨니히스베르크를 중심으로 활동했다.",
+    "explanation": [
+      "경험이 가능해지는 조건과 도덕적 자율성을 탐구한 철학자. 평생 쾨니히스베르크를 중심으로 활동했다.",
+      "인간의 앎이 단순히 대상을 복사하는 것인지 질문했습니다. 경험을 정리하는 인식의 형식과 범주를 분석했습니다.",
+      "윤리에서는 다른 사람을 단지 도구로만 대하지 않는 원칙을 강조했습니다. 내가 택한 행동 규칙을 누구에게나 적용해도 되는지 묻는 연습이 유용합니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy · Kant’s Moral Philosophy",
+        "url": "https://plato.stanford.edu/entries/kant-moral/"
+      },
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "임마누엘 칸트의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-22",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "근대",
+    "era": "근대",
+    "title": "G. W. F. 헤겔",
+    "level": 4,
+    "kind": "person",
+    "summary": "역사·사회·자유를 관계와 발전의 과정 속에서 설명한 철학자.",
+    "explanation": [
+      "역사·사회·자유를 관계와 발전의 과정 속에서 설명한 철학자.",
+      "개인의 자유가 사회 제도와 분리되어 완성되는지 물었습니다. 인정과 갈등, 역사적 변화가 핵심 주제입니다.",
+      "변증법을 정반합 세 단어로 모든 변화에 기계적으로 적용하면 부정확합니다. 개념 안의 긴장과 그것이 넘어서는 과정을 구체적으로 읽어야 합니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "G. W. F. 헤겔의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-23",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "근대",
+    "era": "근대",
+    "title": "존 스튜어트 밀",
+    "level": 2,
+    "kind": "person",
+    "summary": "공리주의와 개인의 자유를 발전시킨 철학자·경제사상가. 여성의 평등도 옹호했다.",
+    "explanation": [
+      "공리주의와 개인의 자유를 발전시킨 철학자·경제사상가. 여성의 평등도 옹호했다.",
+      "자유로운 토론은 반대 의견이 틀렸더라도 자신의 근거를 살아 있게 해 준다고 보았습니다. 다수의 압박도 자유를 위협할 수 있다고 지적했습니다.",
+      "타인에게 해를 끼치는 경우 사회가 개입할 수 있다는 해악 원칙을 논했습니다. 무엇이 해악인지는 실제 사례마다 신중한 검토가 필요합니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "존 스튜어트 밀의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-24",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "근대",
+    "era": "근대",
+    "title": "카를 마르크스",
+    "level": 3,
+    "kind": "person",
+    "summary": "노동·자본·계급관계를 통해 근대 사회를 분석한 철학자이자 경제 비판가.",
+    "explanation": [
+      "노동·자본·계급관계를 통해 근대 사회를 분석한 철학자이자 경제 비판가.",
+      "역사적 조건 속에서 인간이 일하고 살아가는 관계를 탐구했습니다. 사상과 제도만 보지 말고 생산과 소유의 구조를 살펴야 한다고 강조했습니다.",
+      "소외는 외롭다는 감정만을 뜻하지 않습니다. 노동자가 자신의 활동과 생산물, 다른 사람과 맺는 관계를 주도하지 못하는 구조도 포함합니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "카를 마르크스의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-25",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "근대",
+    "era": "근대",
+    "title": "프리드리히 니체",
+    "level": 3,
+    "kind": "person",
+    "summary": "기존 도덕의 기원과 삶의 가치를 비판적으로 물은 철학자. 문헌학자로 출발했다.",
+    "explanation": [
+      "기존 도덕의 기원과 삶의 가치를 비판적으로 물은 철학자. 문헌학자로 출발했다.",
+      "도덕 판단이 어떤 역사와 힘의 관계에서 만들어졌는지 추적했습니다. 짧은 격언이 많지만 문맥을 떼면 뜻이 쉽게 왜곡됩니다.",
+      "가치의 재평가는 남을 마음대로 지배하라는 허가와 같지 않습니다. 익숙한 기준이 삶을 어떻게 형성하는지 근본적으로 묻는 작업입니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "프리드리히 니체의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-26",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "현대",
+    "era": "현대",
+    "title": "존 듀이",
+    "level": 2,
+    "kind": "person",
+    "summary": "배움과 민주주의를 공동의 경험·탐구와 연결한 실용주의 철학자. 교육 개혁에도 참여했다.",
+    "explanation": [
+      "배움과 민주주의를 공동의 경험·탐구와 연결한 실용주의 철학자. 교육 개혁에도 참여했다.",
+      "학습자를 지식을 받기만 하는 그릇으로 보지 않았습니다. 실제 문제를 조사하고 행동의 결과를 돌아보는 과정이 배움에 중요하다고 보았습니다.",
+      "경험한다고 저절로 배우는 것은 아닙니다. 무엇을 시도했고 왜 그런 결과가 나왔는지를 반성적으로 생각해야 경험이 교육이 됩니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "존 듀이의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-27",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "현대",
+    "era": "현대",
+    "title": "루트비히 비트겐슈타인",
+    "level": 3,
+    "kind": "person",
+    "summary": "언어와 세계, 말의 사용을 탐구한 철학자. 초기와 후기 저작의 관점 차이가 중요하다.",
+    "explanation": [
+      "언어와 세계, 말의 사용을 탐구한 철학자. 초기와 후기 저작의 관점 차이가 중요하다.",
+      "초기에는 언어가 사실을 그리는 논리적 구조를 탐구했습니다. 후기에는 말이 여러 생활 속에서 어떻게 쓰이는지에 주목했습니다.",
+      "언어게임은 말을 장난으로 여긴다는 뜻이 아닙니다. 질문·약속·명령 같은 사용 방식에 따라 의미와 규칙이 다르다는 점을 보여 줍니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "루트비히 비트겐슈타인의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-28",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "현대",
+    "era": "현대",
+    "title": "장폴 사르트르",
+    "level": 3,
+    "kind": "person",
+    "summary": "선택과 책임, 실존을 탐구한 철학자이자 작가. 전쟁과 정치 참여를 경험했다.",
+    "explanation": [
+      "선택과 책임, 실존을 탐구한 철학자이자 작가. 전쟁과 정치 참여를 경험했다.",
+      "인간은 미리 정해진 본질만으로 설명되지 않으며 삶의 선택으로 자신을 만들어 간다고 보았습니다.",
+      "자유는 상황이 없다는 뜻이 아닙니다. 제약 속에서도 자기 선택을 어떻게 인정하며 책임질지가 문제입니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "장폴 사르트르의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-29",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "현대",
+    "era": "현대",
+    "title": "시몬 드 보부아르",
+    "level": 3,
+    "kind": "person",
+    "summary": "여성의 타자화와 자유의 사회적 조건을 분석한 철학자이자 작가.",
+    "explanation": [
+      "여성의 타자화와 자유의 사회적 조건을 분석한 철학자이자 작가.",
+      "『제2의 성』은 인간의 경험이 남성을 기본값으로 삼을 때 무엇이 가려지는지 묻습니다. 생물학적 차이만으로 사회적 역할 전체를 설명할 수 있는지도 검토합니다.",
+      "자기 자유를 추구하면서 타인의 자유를 억압한다면 모순이 생깁니다. 개인의 선택을 가능하게 하거나 막는 제도도 함께 살펴야 합니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "시몬 드 보부아르의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-30",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "현대",
+    "era": "현대",
+    "title": "한나 아렌트",
+    "level": 3,
+    "kind": "person",
+    "summary": "전체주의·행위·판단을 탐구한 정치사상가. 나치의 박해를 피해 망명했다.",
+    "explanation": [
+      "전체주의·행위·판단을 탐구한 정치사상가. 나치의 박해를 피해 망명했다.",
+      "사람들이 함께 말하고 행동하는 공적 공간을 중요하게 보았습니다. 전체주의가 고립된 개인과 사회를 어떻게 지배하는지도 분석했습니다.",
+      "악의 평범성은 악행이 가볍다는 뜻이 아닙니다. 스스로 판단하지 않는 태도와 책임 문제가 얼마나 심각한 결과를 낳는지 묻는 표현입니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "한나 아렌트의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-31",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "현대",
+    "era": "현대",
+    "title": "존 롤스",
+    "level": 3,
+    "kind": "person",
+    "summary": "공정한 사회의 원칙을 무지의 베일이라는 사고실험으로 탐구한 정치철학자.",
+    "explanation": [
+      "공정한 사회의 원칙을 무지의 베일이라는 사고실험으로 탐구한 정치철학자.",
+      "자신의 재산·능력·성별·계층을 모르는 상태라면 어떤 사회 규칙을 택할지 묻습니다. 자기에게 유리한 우연을 잠시 가려 보자는 장치입니다.",
+      "차등 원칙은 모든 불평등을 무조건 허용하지 않습니다. 평등한 기본 자유와 기회의 조건 아래 가장 불리한 사람에게 이익이 되는지 따집니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "존 롤스의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-person-32",
+    "subject": "philosophy",
+    "section": "철학자",
+    "group": "현대",
+    "era": "현대",
+    "title": "미셸 푸코",
+    "level": 4,
+    "kind": "person",
+    "summary": "지식·권력·규율의 역사적 관계를 연구한 철학자. 감옥·의학·성의 역사를 분석했다.",
+    "explanation": [
+      "지식·권력·규율의 역사적 관계를 연구한 철학자. 감옥·의학·성의 역사를 분석했다.",
+      "권력을 한 사람이 소유한 억압 도구로만 보지 않고 일상 제도와 분류 속의 관계로 탐구했습니다.",
+      "정상과 비정상을 나누는 기준이 어떻게 생기고 사람의 삶을 만드는지 묻습니다. 모든 지식이 거짓이라는 단순한 주장과는 구별해야 합니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "미셸 푸코의 관점으로 오늘의 생활 문제 하나를 설명하고, 그 관점의 한계도 한 가지 적으세요."
+  },
+  {
+    "id": "phi-concept-1",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "기초",
+    "era": "기초",
+    "title": "형이상학",
+    "level": 1,
+    "kind": "concept",
+    "summary": "무엇이 존재하며 세계의 가장 기본 구조가 무엇인지 묻는 철학 분야.",
+    "explanation": [
+      "무엇이 존재하며 세계의 가장 기본 구조가 무엇인지 묻는 철학 분야.",
+      "눈에 보이는 사물만이 아니라 시간·인과·가능성·마음의 존재 방식도 다룹니다. 과학적 발견과 연결되지만 발견의 기본 개념 자체도 질문합니다.",
+      "예를 들어 여러 부품을 바꾼 배가 같은 배인지 묻는 문제는 동일성에 관한 형이상학적 질문입니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘형이상학’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-2",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "기초",
+    "era": "기초",
+    "title": "인식론",
+    "level": 1,
+    "kind": "concept",
+    "summary": "우리가 무엇을 어떻게 알 수 있으며 앎의 근거가 무엇인지 묻는 분야.",
+    "explanation": [
+      "우리가 무엇을 어떻게 알 수 있으며 앎의 근거가 무엇인지 묻는 분야.",
+      "사실을 우연히 맞히는 것과 근거를 가지고 아는 것은 다릅니다. 지식·믿음·정당화의 관계를 탐구합니다.",
+      "기사에서 주장과 증거를 나누고 믿을 만한 이유를 평가하는 활동과 연결됩니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘인식론’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-3",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "기초",
+    "era": "기초",
+    "title": "윤리학",
+    "level": 1,
+    "kind": "concept",
+    "summary": "어떤 행동과 삶이 옳거나 좋은지 그 이유를 따지는 분야.",
+    "explanation": [
+      "어떤 행동과 삶이 옳거나 좋은지 그 이유를 따지는 분야.",
+      "법에 어긋나지 않는 일도 윤리적으로 문제일 수 있습니다. 결과·의무·인격·관계 등 서로 다른 판단 기준을 비교합니다.",
+      "단지 나는 싫다는 감정과 누구에게도 적용할 수 있는 이유를 구별해 보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘윤리학’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-4",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "기초",
+    "era": "기초",
+    "title": "미학",
+    "level": 1,
+    "kind": "concept",
+    "summary": "아름다움·예술·감상과 해석의 성격을 탐구하는 분야.",
+    "explanation": [
+      "아름다움·예술·감상과 해석의 성격을 탐구하는 분야.",
+      "무엇이 예술인지, 취향의 차이를 어떻게 설명할지, 작품의 가치는 무엇인지 묻습니다. 예쁜 것만을 연구하는 분야가 아닙니다.",
+      "어떤 영화가 좋았는지 장면과 형식을 근거로 설명하면 미학적 질문을 시작할 수 있습니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘미학’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-5",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "근대·현대",
+    "era": "근대·현대",
+    "title": "자유의지",
+    "level": 2,
+    "kind": "concept",
+    "summary": "행동을 스스로 선택하고 책임질 수 있는 능력에 관한 문제.",
+    "explanation": [
+      "행동을 스스로 선택하고 책임질 수 있는 능력에 관한 문제.",
+      "자연적 원인이나 사회적 조건이 행동에 영향을 주어도 자유가 가능한지 논쟁합니다. 결정론과 자유가 함께 성립한다고 보는 입장도 있습니다.",
+      "내 선택의 원인이 있다는 사실과 강제로 선택했다는 사실은 같은 말인지 검토해 보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘자유의지’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-6",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "근대·현대",
+    "era": "근대·현대",
+    "title": "결정론",
+    "level": 3,
+    "kind": "concept",
+    "summary": "세계의 이전 상태와 자연 법칙이 이후 상태를 결정한다는 관점.",
+    "explanation": [
+      "세계의 이전 상태와 자연 법칙이 이후 상태를 결정한다는 관점.",
+      "무엇이 일어날지 인간이 실제로 예측할 수 있다는 주장과는 구별됩니다. 복잡하거나 정보를 모르면 결정적인 과정도 예측하기 어렵습니다.",
+      "결정되어 있다는 형이상학적 주장과 미리 알 수 있다는 인식론적 주장을 나누어 보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘결정론’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-7",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "고대",
+    "era": "고대",
+    "title": "이데아",
+    "level": 2,
+    "kind": "concept",
+    "summary": "플라톤 철학에서 개별 사례 너머의 안정적인 앎의 대상으로 논의되는 형상.",
+    "explanation": [
+      "플라톤 철학에서 개별 사례 너머의 안정적인 앎의 대상으로 논의되는 형상.",
+      "여러 아름다운 사물과 아름다움 자체를 구별하는 방식으로 이해할 수 있습니다. 이데아를 단순한 개인의 머릿속 생각으로만 보기는 어렵습니다.",
+      "어떤 사례를 정의롭다고 부르는 기준이 사례마다 달라져도 되는지 물어보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘이데아’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-8",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "고대·현대",
+    "era": "고대·현대",
+    "title": "덕",
+    "level": 2,
+    "kind": "concept",
+    "summary": "좋은 판단과 행동을 안정적으로 가능하게 하는 성품과 능력.",
+    "explanation": [
+      "좋은 판단과 행동을 안정적으로 가능하게 하는 성품과 능력.",
+      "한 번 우연히 용감하게 행동한 것과 용기 있는 사람으로 살아가는 것은 다릅니다. 습관·판단·감정이 함께 중요합니다.",
+      "좋은 선수에게 필요한 덕을 하나 골라 어떤 반복 행동으로 길러지는지 적어 보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘덕’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-9",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "고대",
+    "era": "고대",
+    "title": "중용",
+    "level": 2,
+    "kind": "concept",
+    "summary": "상황에 맞는 적절한 감정과 행동을 실천적 지혜로 찾는 것.",
+    "explanation": [
+      "상황에 맞는 적절한 감정과 행동을 실천적 지혜로 찾는 것.",
+      "용기는 무모함과 비겁함을 피하지만 단순히 둘을 반씩 섞는 것은 아닙니다. 누구에게 언제 어떤 이유로 행동하는지에 따라 적절함이 달라집니다.",
+      "나쁜 행동도 절반만 하면 중용이라는 해석은 틀립니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘중용’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-10",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "고대",
+    "era": "고대",
+    "title": "에우다이모니아",
+    "level": 3,
+    "kind": "concept",
+    "summary": "한순간 기분보다 삶 전체가 잘 이루어지는 인간적 번영.",
+    "explanation": [
+      "한순간 기분보다 삶 전체가 잘 이루어지는 인간적 번영.",
+      "아리스토텔레스는 덕을 발휘하는 활동과 좋은 삶을 연결했습니다. 즐거움·친구·사회적 조건 등과도 관계가 있습니다.",
+      "이번 주의 쾌적함과 장기적으로 잘 사는 삶이 언제 일치하고 언제 갈리는지 생각해 보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘에우다이모니아’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-11",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "고대 동아시아",
+    "era": "고대 동아시아",
+    "title": "인",
+    "level": 1,
+    "kind": "concept",
+    "summary": "유가에서 사람을 대하는 도덕적 마음과 사람다움의 핵심을 나타내는 개념.",
+    "explanation": [
+      "유가에서 사람을 대하는 도덕적 마음과 사람다움의 핵심을 나타내는 개념.",
+      "타인을 배려하며 자신의 행동을 돌아보는 관계적 실천으로 설명됩니다. 감정만 느끼고 행동하지 않는 것과는 다릅니다.",
+      "가까운 사람에 대한 배려를 낯선 사람에게 어떻게 넓힐지 질문해 보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘인’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-12",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "고대 동아시아",
+    "era": "고대 동아시아",
+    "title": "예",
+    "level": 2,
+    "kind": "concept",
+    "summary": "사람 사이의 관계를 배우고 다듬는 규범과 의례적 실천.",
+    "explanation": [
+      "사람 사이의 관계를 배우고 다듬는 규범과 의례적 실천.",
+      "인사나 의례의 형식뿐 아니라 그 안에서 표현하는 존중과 태도가 중요합니다. 시대와 상황에 따른 해석도 필요합니다.",
+      "형식은 지켰지만 상대를 무시한 경우를 생각하면 예와 마음의 관계가 보입니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘예’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-13",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "고대 동아시아",
+    "era": "고대 동아시아",
+    "title": "무위",
+    "level": 2,
+    "kind": "concept",
+    "summary": "과도한 강제와 작위를 덜고 사물의 흐름에 맞게 행동하는 이상.",
+    "explanation": [
+      "과도한 강제와 작위를 덜고 사물의 흐름에 맞게 행동하는 이상.",
+      "아무것도 하지 않거나 책임을 버린다는 뜻으로만 읽지 않습니다. 억지 개입이 오히려 문제를 키우는 상황을 돌아보게 합니다.",
+      "지도자가 모든 움직임을 지시하는 것과 환경을 만들어 자율적 판단을 돕는 것을 비교해 보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘무위’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-14",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "고대 인도·동아시아",
+    "era": "고대 인도·동아시아",
+    "title": "연기",
+    "level": 2,
+    "kind": "concept",
+    "summary": "사물과 사건이 독립적으로 홀로 생기지 않고 조건에 의존한다는 설명.",
+    "explanation": [
+      "사물과 사건이 독립적으로 홀로 생기지 않고 조건에 의존한다는 설명.",
+      "한 그릇의 밥도 농사·날씨·노동·도구 같은 조건과 연결됩니다. 불교에서는 고통이 생기고 사라지는 조건을 살피는 데 중요합니다.",
+      "조건이 바뀌면 결과도 바뀔 수 있다는 점에서 숙명론과 구별됩니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘연기’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-15",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "고대 인도·동아시아",
+    "era": "고대 인도·동아시아",
+    "title": "무상",
+    "level": 2,
+    "kind": "concept",
+    "summary": "조건에 따라 이루어진 것은 계속 변화한다는 불교의 기본 관점.",
+    "explanation": [
+      "조건에 따라 이루어진 것은 계속 변화한다는 불교의 기본 관점.",
+      "변화를 무시하고 영원히 같기를 붙잡을 때 괴로움이 생길 수 있습니다. 아무것도 소중하지 않다는 뜻은 아닙니다.",
+      "관계가 변한다는 사실이 지금의 돌봄을 더 중요하게 만드는 이유를 생각해 보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘무상’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-16",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "고대 인도·동아시아",
+    "era": "고대 인도·동아시아",
+    "title": "무아",
+    "level": 3,
+    "kind": "concept",
+    "summary": "변하지 않고 독립적으로 존재하는 고정된 자아를 비판하는 불교 개념.",
+    "explanation": [
+      "변하지 않고 독립적으로 존재하는 고정된 자아를 비판하는 불교 개념.",
+      "몸·감정·기억·판단은 여러 조건에 따라 변합니다. 일상의 사람이나 책임이 완전히 사라진다는 주장으로 단순화하지 않습니다.",
+      "어제와 오늘의 내가 달라져도 책임이 이어진다고 말할 수 있는 이유를 탐구해 보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘무아’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-17",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "고대·근대",
+    "era": "고대·근대",
+    "title": "실체",
+    "level": 3,
+    "kind": "concept",
+    "summary": "다른 성질이나 변화의 바탕이 되는 존재를 설명하는 개념.",
+    "explanation": [
+      "다른 성질이나 변화의 바탕이 되는 존재를 설명하는 개념.",
+      "철학자마다 뜻이 달라 한 정의를 모든 문헌에 그대로 적용할 수 없습니다. 아리스토텔레스와 스피노자의 실체론도 서로 다릅니다.",
+      "사과의 색이 바뀌어도 같은 사과라고 부르는 이유를 출발점으로 삼을 수 있습니다."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘실체’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-18",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "근대",
+    "era": "근대",
+    "title": "방법적 회의",
+    "level": 2,
+    "kind": "concept",
+    "summary": "확실한 지식의 토대를 찾기 위해 믿음들을 체계적으로 의심하는 방법.",
+    "explanation": [
+      "확실한 지식의 토대를 찾기 위해 믿음들을 체계적으로 의심하는 방법.",
+      "데카르트의 의심은 모든 일을 영원히 믿지 않겠다는 생활 태도와 다릅니다. 의심을 견디는 근거를 찾으려는 탐구 절차입니다.",
+      "우연한 오답 경험이 어떤 지식 전체를 의심하게 만드는지 생각해 보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘방법적 회의’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-19",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "근대",
+    "era": "근대",
+    "title": "코기토",
+    "level": 3,
+    "kind": "concept",
+    "summary": "생각하고 의심하는 활동 속에서 자기 존재의 확실성을 찾는 데카르트의 논점.",
+    "explanation": [
+      "생각하고 의심하는 활동 속에서 자기 존재의 확실성을 찾는 데카르트의 논점.",
+      "외부 세계를 의심하더라도 지금 의심이 일어나고 있다는 점은 그 과정에서 확인됩니다. 단순히 머리가 좋으면 존재 가치가 있다는 말은 아닙니다.",
+      "주장의 문구만 외우기보다 무엇을 의심해도 남는지 순서대로 추적해 보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘코기토’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-20",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "근대",
+    "era": "근대",
+    "title": "선험과 경험",
+    "level": 3,
+    "kind": "concept",
+    "summary": "경험에 의존하지 않는 정당화와 경험에 의존하는 정당화의 구별.",
+    "explanation": [
+      "경험에 의존하지 않는 정당화와 경험에 의존하는 정당화의 구별.",
+      "선험적이라는 말은 시간상 태어나기 전부터 안다는 뜻과 같지 않습니다. 어떤 근거로 주장을 정당화하느냐의 구분입니다.",
+      "계산의 타당성을 보이는 방법과 오늘 비가 오는지 아는 방법을 비교해 보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘선험과 경험’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-21",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "근대",
+    "era": "근대",
+    "title": "정언명령",
+    "level": 3,
+    "kind": "concept",
+    "summary": "특정한 욕망의 달성 여부와 상관없이 따라야 할 도덕 법칙의 형식.",
+    "explanation": [
+      "특정한 욕망의 달성 여부와 상관없이 따라야 할 도덕 법칙의 형식.",
+      "칸트는 행동의 규칙을 누구에게나 적용해도 되는지, 사람을 단지 수단으로만 대하는지 등을 물었습니다.",
+      "좋은 점수를 받기 위해 정직하라는 조건부 조언과 정직의 도덕적 의무를 구분해 보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy · Kant’s Moral Philosophy",
+        "url": "https://plato.stanford.edu/entries/kant-moral/"
+      },
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘정언명령’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-22",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "근대·현대",
+    "era": "근대·현대",
+    "title": "자율",
+    "level": 2,
+    "kind": "concept",
+    "summary": "스스로 이유를 검토하고 자신에게 적용할 원칙에 따라 행동하는 능력.",
+    "explanation": [
+      "스스로 이유를 검토하고 자신에게 적용할 원칙에 따라 행동하는 능력.",
+      "하고 싶은 대로 충동을 따르는 것과 같지 않습니다. 정보·교육·강압의 부재 같은 사회적 조건도 실제 자율성에 영향을 줍니다.",
+      "자신이 세운 학습 계획을 지키는 일과 외부의 압력에 복종하는 일의 이유를 비교해 보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy · Kant’s Moral Philosophy",
+        "url": "https://plato.stanford.edu/entries/kant-moral/"
+      },
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘자율’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-23",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "근대·현대",
+    "era": "근대·현대",
+    "title": "공리",
+    "level": 2,
+    "kind": "concept",
+    "summary": "공리주의에서 행위나 제도가 가져오는 복리·행복 등의 가치를 뜻하는 말.",
+    "explanation": [
+      "공리주의에서 행위나 제도가 가져오는 복리·행복 등의 가치를 뜻하는 말.",
+      "개인의 이익만 더하는 계산과 사회의 모두를 동등하게 고려하려는 원칙을 구별해야 합니다. 복리를 측정하는 방식도 논쟁적입니다.",
+      "정책이 주는 이익과 피해가 서로 다른 사람에게 어떻게 나뉘는지 살펴보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘공리’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-24",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "근대·현대",
+    "era": "근대·현대",
+    "title": "소외",
+    "level": 3,
+    "kind": "concept",
+    "summary": "사람이 자신의 활동·산물·타인과 맺는 관계를 낯설고 통제하기 어렵게 경험하는 문제.",
+    "explanation": [
+      "사람이 자신의 활동·산물·타인과 맺는 관계를 낯설고 통제하기 어렵게 경험하는 문제.",
+      "마르크스의 노동 소외는 개인의 외로움만이 아니라 생산관계와 연결됩니다. 자신의 노동 결과와 과정에서 주도권을 잃는 상태가 쟁점입니다.",
+      "좋아하던 일이 어떤 조건에서 자기 것이 아닌 것처럼 느껴지는지 생각해 보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘소외’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-25",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "근대·현대",
+    "era": "근대·현대",
+    "title": "변증법",
+    "level": 4,
+    "kind": "concept",
+    "summary": "개념이나 현실 안의 긴장·대립·관계를 통해 변화를 이해하려는 여러 방법.",
+    "explanation": [
+      "개념이나 현실 안의 긴장·대립·관계를 통해 변화를 이해하려는 여러 방법.",
+      "플라톤·헤겔·마르크스에서 같은 뜻으로 쓰이지 않습니다. 정반합을 모든 사례에 억지로 대입하는 방식은 정확한 이해를 방해합니다.",
+      "어떤 대립이 외부에서 붙인 것이고 어떤 대립이 대상 자체에서 생기는지 구분해 보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘변증법’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-26",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "현대",
+    "era": "현대",
+    "title": "지향성",
+    "level": 3,
+    "kind": "concept",
+    "summary": "의식이나 생각이 어떤 대상을 향하고 있다는 경험의 성격.",
+    "explanation": [
+      "의식이나 생각이 어떤 대상을 향하고 있다는 경험의 성격.",
+      "무서워함은 무엇인가를 무서워하고 기억은 무엇인가를 기억합니다. 단순히 목표를 향해 노력한다는 일상적 뜻과 다릅니다.",
+      "지금 보이지 않는 사람을 떠올릴 때 생각이 무엇을 대상으로 삼는지 살펴보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘지향성’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-27",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "현대",
+    "era": "현대",
+    "title": "실존",
+    "level": 2,
+    "kind": "concept",
+    "summary": "추상적인 정의로 다 담기지 않는 구체적인 개인의 살아 있음과 선택의 문제.",
+    "explanation": [
+      "추상적인 정의로 다 담기지 않는 구체적인 개인의 살아 있음과 선택의 문제.",
+      "실존주의는 불안·죽음·타인·책임처럼 개인이 직접 마주하는 조건에 주목합니다. 학파마다 종교와 자유에 대한 입장은 다릅니다.",
+      "남이 정해 준 역할과 내가 책임지는 선택 사이의 긴장을 적어 보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘실존’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-28",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "현대",
+    "era": "현대",
+    "title": "언어게임",
+    "level": 3,
+    "kind": "concept",
+    "summary": "말의 의미를 다양한 생활 속 사용 방식과 규칙의 맥락에서 보는 개념.",
+    "explanation": [
+      "말의 의미를 다양한 생활 속 사용 방식과 규칙의 맥락에서 보는 개념.",
+      "약속·명령·농담·설명은 서로 다른 역할을 합니다. 같은 낱말이라도 쓰이는 활동이 다르면 의미를 이해하는 방식이 달라집니다.",
+      "괜찮다는 말이 위로·허락·거절로 쓰이는 장면을 각각 만들어 보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘언어게임’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-29",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "현대",
+    "era": "현대",
+    "title": "무지의 베일",
+    "level": 3,
+    "kind": "concept",
+    "summary": "사회에서 자신이 차지할 위치를 모른다고 가정하여 공정한 원칙을 고르는 사고실험.",
+    "explanation": [
+      "사회에서 자신이 차지할 위치를 모른다고 가정하여 공정한 원칙을 고르는 사고실험.",
+      "능력·재산·출신의 우연을 협상에 쓰지 못하게 하는 장치입니다. 실제로 모든 지식을 잊으라는 요구는 아닙니다.",
+      "내가 가장 불리한 위치에 태어나도 받아들일 규칙인지 시험해 보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘무지의 베일’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-30",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "근대·현대",
+    "era": "근대·현대",
+    "title": "인정",
+    "level": 3,
+    "kind": "concept",
+    "summary": "타인이 나를 권리와 능력을 가진 주체로 대하고 나 역시 그를 그렇게 대하는 관계.",
+    "explanation": [
+      "타인이 나를 권리와 능력을 가진 주체로 대하고 나 역시 그를 그렇게 대하는 관계.",
+      "단순히 칭찬을 받는 것보다 사회적 지위와 존중의 문제를 포함합니다. 헤겔과 후대 사회철학에서 중요하게 다뤄집니다.",
+      "성적은 칭찬받지만 의견은 무시당하는 경우에 무엇이 부족한지 생각해 보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘인정’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-31",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "현대",
+    "era": "현대",
+    "title": "타자",
+    "level": 3,
+    "kind": "concept",
+    "summary": "나와 다르며 내 관점만으로 완전히 환원할 수 없는 다른 존재.",
+    "explanation": [
+      "나와 다르며 내 관점만으로 완전히 환원할 수 없는 다른 존재.",
+      "타인을 단지 나의 목적을 위한 도구나 나와 똑같은 복사본으로 보는 태도를 돌아보게 합니다. 철학자마다 구체적인 뜻은 다릅니다.",
+      "상대의 말을 내 경험에 곧바로 끼워 맞추지 않고 이해할 방법을 찾아보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘타자’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  },
+  {
+    "id": "phi-concept-32",
+    "subject": "philosophy",
+    "section": "철학개념",
+    "group": "기초",
+    "era": "기초",
+    "title": "사고실험",
+    "level": 2,
+    "kind": "concept",
+    "summary": "상상한 상황의 조건을 통해 개념과 판단의 일관성을 점검하는 방법.",
+    "explanation": [
+      "상상한 상황의 조건을 통해 개념과 판단의 일관성을 점검하는 방법.",
+      "전차 문제·테세우스의 배·무지의 베일 등이 예입니다. 실제 경험을 모두 대신하기보다 원칙이 드러나도록 조건을 단순화합니다.",
+      "상상 속 조건 하나를 바꾸면 판단이 달라지는지 확인하고 이유를 설명해 보세요."
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/"
+      },
+      {
+        "title": "OpenStax · Introduction to Philosophy 목차",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/index",
+        "note": "사조의 시대 구분은 학습용이며 여러 전통이 동시에 존재합니다."
+      }
+    ],
+    "practice": "‘사고실험’을 자신의 말로 설명한 뒤 적용 사례와 적용하기 어려운 사례를 하나씩 만드세요."
+  }
+]

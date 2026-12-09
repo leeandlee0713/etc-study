@@ -1,0 +1,246 @@
+{
+  "checkedAtKorea": "2026-12-04",
+  "method": "Web search and individual-page open for SkillCorner and two archival IWF columns; publisher-discovered URLs and HTTP 200 HTML title/date/byline checks for 15 further IWF columns. No invented URLs. Editorial link pool, not a live feed; availability may change.",
+  "groups": [
+    {
+      "group": "en-skc",
+      "source": "SkillCorner",
+      "verifiedIndividualLinks": 17,
+      "fallbackLinks": 0,
+      "dateRange": "2026-05-07 through 2026-12-01",
+      "note": "Football articles only; basketball and American football articles excluded."
+    },
+    {
+      "group": "en-iwf",
+      "source": "Inside World Football",
+      "verifiedIndividualLinks": 17,
+      "fallbackLinks": 0,
+      "dateRange": "2014-04-09 through 2026-10-26",
+      "note": "15 additional columns discovered directly from the publisher columnists listing and verified with HTTP200, matching h1, article:published_time and body author/signature. Metadata uploader names were corrected to visible writers where applicable. The two older archival columns are retained as historical reading; the other fifteen are from2025–2026."
+    },
+    {
+      "group": "en-ath",
+      "source": "The Athletic",
+      "verifiedIndividualLinks": 0,
+      "fallbackLinks": 1,
+      "dateRange": null,
+      "note": "Publisher page blocked by robots policy and direct HTTP 403. No unverifiable individual URLs included. Exact user-supplied football landing URL retained only as list-navigation fallback, without verifiedAt; paywall true."
+    }
+  ],
+  "verifiedSources": [
+    {
+      "id": "en-skc-01",
+      "ref": "turn561103101view1"
+    },
+    {
+      "id": "en-skc-02",
+      "ref": "turn561103101view2"
+    },
+    {
+      "id": "en-skc-03",
+      "ref": "turn455575101view0"
+    },
+    {
+      "id": "en-skc-04",
+      "ref": "turn499012898view1"
+    },
+    {
+      "id": "en-skc-05",
+      "ref": "turn455575101view1"
+    },
+    {
+      "id": "en-skc-06",
+      "ref": "turn660232696view4"
+    },
+    {
+      "id": "en-skc-07",
+      "ref": "turn455575101view2"
+    },
+    {
+      "id": "en-skc-08",
+      "ref": "turn455575101view3"
+    },
+    {
+      "id": "en-skc-09",
+      "ref": "turn455575101view4"
+    },
+    {
+      "id": "en-skc-10",
+      "ref": "turn660232696view5"
+    },
+    {
+      "id": "en-skc-11",
+      "ref": "turn899813215view0"
+    },
+    {
+      "id": "en-skc-12",
+      "ref": "turn899813215view1"
+    },
+    {
+      "id": "en-skc-13",
+      "ref": "turn899813215view2"
+    },
+    {
+      "id": "en-skc-14",
+      "ref": "turn565800300view0"
+    },
+    {
+      "id": "en-skc-15",
+      "ref": "turn565800300view1"
+    },
+    {
+      "id": "en-skc-16",
+      "ref": "turn899813215view3"
+    },
+    {
+      "id": "en-skc-17",
+      "ref": "turn899813215view4"
+    },
+    {
+      "id": "en-iwf-01",
+      "ref": "turn660232696view1"
+    },
+    {
+      "id": "en-iwf-02",
+      "ref": "turn637040835view2"
+    },
+    {
+      "id": "en-iwf-03",
+      "url": "https://www.insideworldfootball.com/2026/10/26/inside-insight-gianni-reckons-he-is-home-and-hosed-is-he/",
+      "title": "Inside Insight: Gianni reckons he is home and hosed. Is he?",
+      "publishedAt": "2026-10-26",
+      "author": "Paul Nicholson",
+      "method": "HTTP200; publisher h1 and publication metadata; article body author where present",
+      "discoveredAt": "https://www.insideworldfootball.com/category/columnists/"
+    },
+    {
+      "id": "en-iwf-04",
+      "url": "https://www.insideworldfootball.com/2026/10/14/inside-insight-now-or-never-for-fifa-council/",
+      "title": "Now or never for FIFA Council",
+      "publishedAt": "2026-10-14",
+      "author": "Paul Nicholson",
+      "method": "HTTP200; publisher h1 and publication metadata; article body author where present",
+      "discoveredAt": "https://www.insideworldfootball.com/category/columnists/"
+    },
+    {
+      "id": "en-iwf-05",
+      "url": "https://www.insideworldfootball.com/2026/09/23/inside-insight-ted-lasso-said-believe-he-never-had-to-deal-with-infantino-speak/",
+      "title": "Ted Lasso said ‘Believe’. He never had to deal with Infantino-speak",
+      "publishedAt": "2026-09-23",
+      "author": "Paul Nicholson",
+      "method": "HTTP200; publisher h1 and publication metadata; article body author where present",
+      "discoveredAt": "https://www.insideworldfootball.com/category/columnists/"
+    },
+    {
+      "id": "en-iwf-06",
+      "url": "https://www.insideworldfootball.com/2026/09/14/analysis-infantino-continues-to-evade-the-law-fifas-and-the-usas/",
+      "title": "Infantino continues to evade the ‘law’ – FIFA’s and the USA’s",
+      "publishedAt": "2026-09-14",
+      "author": "Paul Nicholson",
+      "method": "HTTP200; publisher h1 and publication metadata; article body author where present",
+      "discoveredAt": "https://www.insideworldfootball.com/category/columnists/"
+    },
+    {
+      "id": "en-iwf-07",
+      "url": "https://www.insideworldfootball.com/2026/08/21/comment-20-questions-the-cfu-presidents-should-ask-infantino-on-behalf-of-the-rest-of-the-world-this-weekend/",
+      "title": "20 questions the CFU presidents should ask Infantino on behalf of the rest of the world this weekend",
+      "publishedAt": "2026-08-21",
+      "author": "Paul Nicholson",
+      "method": "HTTP200; publisher h1 and publication metadata; article body author where present",
+      "discoveredAt": "https://www.insideworldfootball.com/category/columnists/"
+    },
+    {
+      "id": "en-iwf-08",
+      "url": "https://www.insideworldfootball.com/2026/08/07/comment-im-sorry-but-im-not-really-infantinos-apology-is-as-hollow-as-his-good-intentions/",
+      "title": "I’m sorry… but I’m not really. Infantino’s apology is as hollow as his good intentions",
+      "publishedAt": "2026-08-07",
+      "author": "Paul Nicholson",
+      "method": "HTTP200; publisher h1 and publication metadata; article body author where present",
+      "discoveredAt": "https://www.insideworldfootball.com/category/columnists/"
+    },
+    {
+      "id": "en-iwf-09",
+      "url": "https://www.insideworldfootball.com/2026/08/06/james-dostoyevsky-the-art-of-the-kneel/",
+      "title": "The Art of the Kneel",
+      "publishedAt": "2026-08-06",
+      "author": "James Dostoyevsky",
+      "method": "HTTP200; publisher h1 and publication metadata; article body author where present",
+      "discoveredAt": "https://www.insideworldfootball.com/category/columnists/"
+    },
+    {
+      "id": "en-iwf-10",
+      "url": "https://www.insideworldfootball.com/2026/07/31/andrew-warshaw-infantinos-10-year-journey-from-hero-to-zero/",
+      "title": "Infantino’s 10-year journey from hero to zero",
+      "publishedAt": "2026-07-31",
+      "author": "Andrew Warshaw",
+      "method": "HTTP200; publisher h1 and publication metadata; article body author where present",
+      "discoveredAt": "https://www.insideworldfootball.com/category/columnists/"
+    },
+    {
+      "id": "en-iwf-11",
+      "url": "https://www.insideworldfootball.com/2026/07/16/half-time-concert-breaks-fifa-rules-nick-webster/",
+      "title": "Opinion: World Cup half-time concert shows rules don’t matter to FIFA",
+      "publishedAt": "2026-07-16",
+      "author": "Nick Webster",
+      "method": "HTTP200; publisher h1 and publication metadata; article body author where present",
+      "discoveredAt": "https://www.insideworldfootball.com/category/columnists/"
+    },
+    {
+      "id": "en-iwf-12",
+      "url": "https://www.insideworldfootball.com/2025/12/10/op-ed-instead-kicking-balls-fifa-now-sucking/",
+      "title": "‘Instead of kicking balls, FIFA is now sucking them’",
+      "publishedAt": "2025-12-10",
+      "author": "James Dostoyevsky",
+      "method": "HTTP200; publisher h1 and publication metadata; article body author where present",
+      "discoveredAt": "https://www.insideworldfootball.com/category/columnists/"
+    },
+    {
+      "id": "en-iwf-13",
+      "url": "https://www.insideworldfootball.com/2025/12/08/sketch-world-cup-draw-gets-ball-rolling/",
+      "title": "Sketch: World Cup draw gets the ball rolling",
+      "publishedAt": "2025-12-08",
+      "author": "Paul Nicholson",
+      "method": "HTTP200; publisher h1 and publication metadata; article body author where present",
+      "discoveredAt": "https://www.insideworldfootball.com/category/columnists/"
+    },
+    {
+      "id": "en-iwf-14",
+      "url": "https://www.insideworldfootball.com/2025/11/06/alexander-arnold-mural-defaced-prior-liverpools-ucl-clash-real-madrid/",
+      "title": "Alexander-Arnold mural defaced prior to Liverpool’s UCL clash with Real Madrid",
+      "publishedAt": "2025-11-06",
+      "author": "Nick Webster",
+      "method": "HTTP200; publisher h1 and publication metadata; article body author where present",
+      "discoveredAt": "https://www.insideworldfootball.com/category/columnists/"
+    },
+    {
+      "id": "en-iwf-15",
+      "url": "https://www.insideworldfootball.com/2025/10/14/opinion-past-like-arse-really-behind-us-fifa-needs-guillotine/",
+      "title": "The past is like my arse, but is it really behind us? FIFA needs the guillotine",
+      "publishedAt": "2025-10-14",
+      "author": "James Dostoyevsky",
+      "method": "HTTP200; publisher h1 and publication metadata; article body author where present",
+      "discoveredAt": "https://www.insideworldfootball.com/category/columnists/"
+    },
+    {
+      "id": "en-iwf-16",
+      "url": "https://www.insideworldfootball.com/2025/07/15/leader-glitters-not-football-gold/",
+      "title": "All that glitters is not football gold",
+      "publishedAt": "2025-07-15",
+      "author": "Paul Nicholson",
+      "method": "HTTP200; publisher h1 and publication metadata; article body author where present",
+      "discoveredAt": "https://www.insideworldfootball.com/category/columnists/"
+    },
+    {
+      "id": "en-iwf-17",
+      "url": "https://www.insideworldfootball.com/2025/05/23/oped-class-enemy-wengers-comments-highlight-fifa-uefa-disconnect/",
+      "title": "Class enemy Wenger’s comments highlight FIFA-UEFA disconnect",
+      "publishedAt": "2025-05-23",
+      "author": "Andrew Warshaw",
+      "method": "HTTP200; publisher h1 and publication metadata; article body author where present",
+      "discoveredAt": "https://www.insideworldfootball.com/category/columnists/"
+    }
+  ],
+  "fallbackVerification": {
+    "en-ath-list": "Navigation URL is user supplied; page not accessible in validation environment."
+  }
+}

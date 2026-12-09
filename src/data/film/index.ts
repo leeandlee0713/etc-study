@@ -1,0 +1,14 @@
+import {movementQuestions,personWorkQuestions,personMisconceptionQuestions} from '../music/assessment';
+import {filmPersonAssessment} from './personAssessment';
+import {applicationQuestions} from '../music/assessmentFinal';
+import {filmApplicationAssessment,filmFinalSources} from './assessmentFinal';
+import {filmMovementAssessment} from './movementAssessment';
+import {artsTopics,artsMedia} from '../arts';
+import {lessons,people,mergeLegacy,buildQuestionBank,coverage} from '../music/curriculumEngine';
+import {filmPeople} from './people';
+import {filmMovements,filmConcepts} from './lessons';
+const source={title:'BFI · 영화 교육과 영화사',url:'https://www.bfi.org.uk/education-research',note:'영화 언어·역사·비평의 확장 학습 자료'};
+export const subjectTopics=mergeLegacy('film',artsTopics,[...lessons('film','movement',filmMovements,source,artsMedia),...lessons('film','concept',filmConcepts,source,artsMedia)],people('film',filmPeople,source,artsMedia)).map(t=>({...t,sources:[...(filmFinalSources[t.title]??[]),...t.sources]}));
+export const subjectQuestions=[...buildQuestionBank(subjectTopics),...movementQuestions(subjectTopics,filmMovementAssessment),...personWorkQuestions(subjectTopics),...personMisconceptionQuestions(subjectTopics,filmPersonAssessment),...applicationQuestions(subjectTopics,filmApplicationAssessment)];
+export const subjectCoverage=coverage('film',subjectTopics,subjectQuestions);
+export {subjectTopics as filmTopics,subjectQuestions as filmQuestions,subjectCoverage as filmCoverage};

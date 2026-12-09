@@ -1,0 +1,16 @@
+import {artAdditionalMedia} from './images';
+import {movementQuestions,personWorkQuestions,personMisconceptionQuestions} from '../music/assessment';
+import {artPersonAssessment} from './personAssessment';
+import {applicationQuestions} from '../music/assessmentFinal';
+import {artApplicationAssessment,artFinalSources} from './assessmentFinal';
+import {artMovementAssessment} from './movementAssessment';
+import {artsTopics,artsMedia} from '../arts';
+import {lessons,people,mergeLegacy,buildQuestionBank,coverage} from '../music/curriculumEngine';
+import {artPeople} from './people';
+import {artMovements,artConcepts} from './lessons';
+const media={...artsMedia,...artAdditionalMedia};
+const source={title:'The Metropolitan Museum of Art · 미술사 주제·시대 자료',url:'https://www.metmuseum.org/essays/timeline-of-art-history',note:'작품·시대·재료에 관한 박물관의 확장 자료'};
+export const subjectTopics=mergeLegacy('art',artsTopics,[...lessons('art','movement',artMovements,source,media),...lessons('art','concept',artConcepts,source,media)],people('art',artPeople,source,media)).map(t=>({...t,sources:[...(artFinalSources[t.title]??[]),...t.sources]}));
+export const subjectQuestions=[...buildQuestionBank(subjectTopics),...movementQuestions(subjectTopics,artMovementAssessment),...personWorkQuestions(subjectTopics),...personMisconceptionQuestions(subjectTopics,artPersonAssessment),...applicationQuestions(subjectTopics,artApplicationAssessment)];
+export const subjectCoverage=coverage('art',subjectTopics,subjectQuestions);
+export {subjectTopics as artTopics,subjectQuestions as artQuestions,subjectCoverage as artCoverage};

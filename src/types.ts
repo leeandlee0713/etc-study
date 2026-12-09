@@ -1,0 +1,21 @@
+export type SubjectId = 'korean'|'english'|'history'|'philosophy'|'business'|'science'|'music'|'art'|'film'|'architecture';
+export type Level = 1|2|3|4;
+export interface Reference {title:string; url:string; note?:string}
+export interface Media {url:string; title:string; credit:string; sourceUrl:string; license:string; related?:boolean}
+export interface Example {text:string; translation?:string}
+export interface QuestionMode {prompt:string;options:string[];answer:number;explanation:string;optionExplanations?:string[]}
+export interface PastExam {exam:string;year:number;area:string;number:number;pdfUrl:string;verified:boolean;question?:Question;note?:string}
+export interface Question {id:string; subject:SubjectId; section:string; group?:string; level?:Level; prompt:string; options:string[]; answer:number; explanation:string; topicId?:string; image?:Media; transcript?:string; part?:number; accepted?:string[]; modes?:Record<string,QuestionMode>;optionExplanations?:string[];tag?:string;evidence?:{passageId:string;text:string}[];quizKind?:'concept'|'example';fineField?:string;era?:string;logicDifficulty?:'기초'|'PSAT형'|'LEET형';theoryIds?:string[];scenarioId?:string;provenance?:'official'|'original'|'user';pastExam?:PastExam}
+export interface Topic {id:string; subject:SubjectId; section:string; group:string; title:string; subtitle?:string; level:Level; kind?:'concept'|'person'|'timeline'|'word'|'grammar'|'movement'; year?:string; era?:string; summary:string; explanation:string[]; examples?:Example[]; synonyms?:string[]; related?:string[]; tags?:string[]; image?:Media; sources:Reference[]; practice?:string; quiz?:Omit<Question,'id'|'subject'|'section'>;easyMeaning?:string;advancedSynonyms?:string[];antonyms?:string[];idiomaticExpressions?:string[];nuance?:string;context?:string;accepted?:string[];application?:string;applicationKind?:'illustrative'|'documented';coreDetails?:string[];biographyDetails?:string[];fineField?:string;evidenceType?:'고고학'|'문헌 기록'|'전승·신화';pastExams?:PastExam[]}
+export type ArticleGroup = 'ko-A-cha'|'ko-A-lee'|'ko-B-sci'|'ko-B-lit'|'en-iwf'|'en-skc'|'en-ath';
+export interface Article {id:string;group:ArticleGroup;source:string;author:string;title:string;url:string;publishedAt:string;lang:'ko'|'en';paywall:boolean;fallback?:boolean;verifiedAt?:string;availableFrom?:string;addedAt?:string;fetchedAt?:string}
+export interface Attachment {name:string;type:string;data:string;size:number}
+export interface Archive {id:string;lang:'ko'|'en';title:string;source:string;body:string;url?:string;createdAt:string;attachments:Attachment[]}
+export interface DailyRecommendation {date:string;slots:Record<string,string>;rerolls:number;versions?:Record<string,string>[];snapshots?:Record<string,Article>}
+export interface AnswerRecord {id:string;prompt:string;correct:string;given:string;explanation:string;ok:boolean;topicId?:string;assessedTopicIds?:string[];learningItemId?:string;group?:string;tag?:string;optionExplanations?:string[];hintUsed?:boolean}
+export interface Result {id:string;subject:SubjectId;section:string;date:string;score:number;total:number;wrongIds:string[];answers:AnswerRecord[]}
+export interface PersonalWord {id:string;word:string;meaning:string;example:string;createdAt:string}
+export interface ReviewItem {questionId:string;topicId:string;subject:SubjectId;section:string;group:string;wrongAt:string;dueAt:string;step:0|1|2|3;correctCount:number}
+export interface UserExam {id:string;topicId:string;exam:string;year:string;area:string;number:string;pdfUrl:string;question:Question;attachments:Attachment[];createdAt:string}
+export interface FreshArticleStatus {attemptedAt:string;updatedAt?:string;failedGroups:string[];error?:string}
+export interface AppData {version:1;completed:string[];bookmarks:string[];results:Result[];archives:Archive[];words:PersonalWord[];images:Record<string,string>;customArticles:Article[];hiddenArticleIds:string[];recommendations:DailyRecommendation[];seen:Record<string,string[]>;read:string[];pin?:{salt:string;hash:string};lastView?:{subject:SubjectId;section:string};dailyGoal:number;reviews?:ReviewItem[];mastery?:Record<string,number>;userExams?:UserExam[];freshArticles?:Article[];freshStatus?:FreshArticleStatus}
